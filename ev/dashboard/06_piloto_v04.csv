@@ -1,0 +1,10 @@
+perfil,metrica,unidad,nativo,v04,variacion_pct
+P2,FPS global,fps,24.98,20.58,-17.65
+P3,FPS global,fps,19.87,10.28,-48.28
+P2,FPS en inspección,fps,25.16,19.09,
+P3,FPS en inspección,fps,26.2,8.76,
+P2,RTP recibido,MB,7.82,8.16,4.27
+P3,RTP recibido,MB,3.59,3.67,2.35
+P2,Intervalos de inspección a 720p,de 45,0,35,
+P3,Intervalos de inspección a 720p,de 45,0,35,
+P3,Recuperación tras corte,s,12.99,4.98,

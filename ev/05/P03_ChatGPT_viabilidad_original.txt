@@ -1,0 +1,28 @@
+Actúa como investigador senior en ingeniería de telecomunicaciones, evaluación económica de proyectos, vigilancia tecnológica, regulación y sostenibilidad.
+
+Este chat continúa el Proyecto Integrador OVTT Nexus – RuralLink, correspondiente al curso Servicios e Innovación en Telecomunicaciones de la FIEE-UNMSM.
+
+Utiliza exclusivamente las fuentes, instrucciones docentes y avances de este proyecto.
+
+La investigación estratégica, prospectiva, comparación tecnológica, diseño del prototipo y evaluación experimental de RuralLink V0.3 ya se desarrollaron. Se ejecutaron los 30 ensayos definitivos y se procesaron sus resultados mediante Python. Adjunto el acta de transferencia y los archivos experimentales consolidados.
+
+No reinicies actividades ya realizadas ni modifiques los resultados experimentales.
+
+Continúa directamente con la evaluación de viabilidad económica, normativa, ambiental y social, considerando:
+- Ficha Maestra RuralLink V1.0.
+- Plan de Vigilancia Tecnológica V1.0.
+- Sílabo, guía Capstone e indicaciones docentes de la Semana 15.
+- Materiales académicos de las clases correspondientes.
+- Resultados experimentales reales y sus limitaciones.
+- CAPEX, OPEX, flujo de caja, VAN, TIR y análisis de sensibilidad.
+- Marco normativo peruano y estándares internacionales aplicables.
+- Indicadores cuantificables de contribución a los ODS.
+- Matriz de viabilidad integral.
+
+Prioriza la ejecución efectiva sobre la planificación repetitiva. Desarrolla cálculos reproducibles, utiliza fuentes verificables y distingue datos reales, estimaciones y supuestos.
+
+No atribuyas al prototipo superioridad global, validación clínica ni recuperación ante interrupciones totales, porque los resultados experimentales no lo respaldan.
+
+Nuestro objetivo es completar la Fase 2 y posteriormente consolidar el informe final, portfolio digital y sustentación con el máximo rigor académico posible.
+
+Comienza directamente con la evaluación de viabilidad económica.

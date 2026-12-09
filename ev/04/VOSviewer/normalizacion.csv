@@ -1,0 +1,240 @@
+campo,variante_original,termino_normalizado,frecuencia_variante
+IEEE mixed,5G,5g,1
+IEEE mixed,5G mobile communication,5g,2
+IEEE mixed,Bandwidth,bandwidth,3
+IEEE mixed,Bit rate,bit rate,2
+IEEE mixed,Broadcasting,broadcasting,1
+IEEE mixed,Cellular networks,cellular network,1
+IEEE mixed,Circuits,circuits,1
+IEEE mixed,Communication systems,communication systems,1
+IEEE mixed,Computer networks,computer networks,1
+IEEE mixed,Cross-layer protocol,cross-layer protocol,1
+IEEE mixed,Dataset,dataset,1
+IEEE mixed,Degradation,degradation,1
+IEEE mixed,Delays,delays,1
+IEEE mixed,Estimation,estimation,2
+IEEE mixed,Feedback,feedback,1
+IEEE mixed,Feeds,feeds,1
+IEEE mixed,Fluctuations,fluctuations,1
+IEEE mixed,Internet,internet,2
+IEEE mixed,Joining processes,joining processes,1
+IEEE mixed,LEO,leo satellite networks,1
+IEEE mixed,Low earth orbit satellites,leo satellite networks,1
+IEEE mixed,Measurement,measurement,1
+IEEE mixed,Mobile networks,mobile networks,1
+IEEE mixed,Networking,networking,1
+IEEE mixed,Open-RAN,open-ran,1
+IEEE mixed,Printing,printing,1
+IEEE mixed,QoE,qoe,1
+IEEE mixed,QoS,qos,1
+IEEE mixed,Quality of experience,qoe,1
+IEEE mixed,Radio access networks,radio access networks,1
+IEEE mixed,Real-time communications,real-time communication,1
+IEEE mixed,Real-time systems,real-time systems,2
+IEEE mixed,Regional area networks,regional area networks,1
+IEEE mixed,Satellite constellations,satellite constellations,1
+IEEE mixed,Scheduling,scheduling,1
+IEEE mixed,Streaming media,streaming media,1
+IEEE mixed,Streams,streams,1
+IEEE mixed,TWAMP,twamp,1
+IEEE mixed,Timing,timing,2
+IEEE mixed,Video on demand,video on demand,1
+IEEE mixed,Videos,videos,3
+IEEE mixed,Web sites,web sites,1
+IEEE mixed,WebRTC,webrtc,4
+IEEE mixed,autonomous ferry,autonomous ferry,1
+IEEE mixed,congestion control,congestion control,1
+IEEE mixed,maritime,maritime,1
+IEEE mixed,rate adaptation,rate adaptation,1
+IEEE mixed,real-time communications,real-time communication,1
+IEEE mixed,reinforcement learning,reinforcement learning,1
+IEEE mixed,remote control,remote control,1
+Scopus author,4G and 5G Measurements,4g and 5g measurements,1
+Scopus author,5G,5g,4
+Scopus author,5G networks,5g,2
+Scopus author,AI Agent,ai agent,1
+Scopus author,AI/ML,ai/ml,1
+Scopus author,ATSSS,atsss,1
+Scopus author,AV Drift,av drift,1
+Scopus author,Access Networks,access networks,1
+Scopus author,Adaptive Bitrate,adaptive bitrate,2
+Scopus author,Adaptive Video Streaming,adaptive video streaming,1
+Scopus author,Adaptive bitrate streaming,adaptive bitrate streaming,1
+Scopus author,Additional Key Words and PhrasesQuality of Experience,qoe,1
+Scopus author,Application-layer reward,application-layer reward,1
+Scopus author,Bandwidth Recovery,bandwidth recovery,1
+Scopus author,Benchmark,benchmark,1
+Scopus author,Bitrate adaptation,adaptive bitrate,1
+Scopus author,CMAF,cmaf,1
+Scopus author,CPU Usage,cpu usage,1
+Scopus author,CTE,cte,1
+Scopus author,Cloud Gaming,cloud gaming,2
+Scopus author,Cloud computing,cloud computing,1
+Scopus author,Co-simulation,co-simulation,1
+Scopus author,Congestion Control,congestion control,4
+Scopus author,Congestion control,congestion control,1
+Scopus author,DASH,dash,1
+Scopus author,Data Fusion.,data fusion,1
+Scopus author,Deep Reinforcement Learning,deep reinforcement learning,1
+Scopus author,Deep learning,deep learning,1
+Scopus author,Deep reinforcement learning,deep reinforcement learning,1
+Scopus author,ECN,ecn,1
+Scopus author,Encrypted traffic,encrypted traffic,1
+Scopus author,FEC/RTX,fec/rtx,1
+Scopus author,Facial Expressions,facial expressions,1
+Scopus author,Facial expressions,facial expressions,1
+Scopus author,Forward Error Correction,fec,1
+Scopus author,Frame Rate Stability,frame rate stability,1
+Scopus author,GCC,gcc,2
+Scopus author,HESP,hesp,1
+Scopus author,HLS,hls,1
+Scopus author,HTTP adaptive streaming,http adaptive streaming,1
+Scopus author,HTTP-FLV,http-flv,1
+Scopus author,HTTP/3,http/3,1
+Scopus author,Heterogeneous wireless access,heterogeneous wireless access,1
+Scopus author,In-band Telemetry,in-band telemetry,1
+Scopus author,In-network Content Replacement,in-network content replacement,1
+Scopus author,Jitter Buffer,jitter buffer,1
+Scopus author,L4S,l4s,4
+Scopus author,LEO satellite networks,leo satellite networks,1
+Scopus author,LL-DASH,ll-dash,1
+Scopus author,LL-HLS,ll-hls,1
+Scopus author,LLL,lll,1
+Scopus author,LSTM,lstm,1
+Scopus author,Latency Management,latency management,1
+Scopus author,Live Streaming,live streaming,1
+Scopus author,Live Video Streaming,live video streaming,1
+Scopus author,Low latency,low latency,1
+Scopus author,Low-latency live streaming,low-latency live streaming,1
+Scopus author,MOQ,moq,1
+Scopus author,MOS,mos,1
+Scopus author,MP-DCCP,mp-dccp,1
+Scopus author,Machine Learning,machine learning,2
+Scopus author,Machine learning,machine learning,1
+Scopus author,Mobile network,mobile network,1
+Scopus author,Multi-path transport layer tunneling,multi-path transport layer tunneling,1
+Scopus author,Multipath redundant communication,multipath redundant communication,1
+Scopus author,Network Measurement,network measurement,1
+Scopus author,Network impairments,network impairments,1
+Scopus author,OTT,ott,1
+Scopus author,Organic computing,organic computing,1
+Scopus author,P2P,p2p,1
+Scopus author,PHY/MAC layers,phy/mac layers,1
+Scopus author,PSNR,psnr,1
+Scopus author,Packet scheduling,packet scheduling,1
+Scopus author,Performance Optimization,performance optimization,1
+Scopus author,Programmable switches,programmable switches,1
+Scopus author,QUIC,quic,3
+Scopus author,QoE,qoe,15
+Scopus author,QoS,qos,2
+Scopus author,Qoe,qoe,1
+Scopus author,Quality of Experience,qoe,4
+Scopus author,Quality of Experience (QoE),qoe,2
+Scopus author,Quality of experience,qoe,1
+Scopus author,Quality of experience (QoE),qoe,1
+Scopus author,RFC 8888,rfc 8888,1
+Scopus author,RTP,rtp,2
+Scopus author,Real Time Video Streaming,real-time video streaming,1
+Scopus author,Real-Time,real-time,1
+Scopus author,Real-Time Communication,real-time communication,1
+Scopus author,Real-Time Uplink Video Streaming,real-time uplink video streaming,1
+Scopus author,Real-time Communication,real-time communication,1
+Scopus author,Real-time communication,real-time communication,3
+Scopus author,Reinforcement Learning,reinforcement learning,1
+Scopus author,Remote-controlled device,remote-controlled device,1
+Scopus author,Rural Connectivity,rural connectivity,1
+Scopus author,SFU,sfu,1
+Scopus author,SSIM,ssim,1
+Scopus author,Selective Forwarding Unit,sfu,1
+Scopus author,Shapley additive explanation (SHAP),shapley additive explanation (shap),1
+Scopus author,Soft Actor-Critic,soft actor-critic,1
+Scopus author,Speech,speech,2
+Scopus author,Super-resolution,super-resolution,2
+Scopus author,TensorFlow.js,tensorflow.js,1
+Scopus author,Transport layer,transport layer,1
+Scopus author,Transport protocols,transport protocols,1
+Scopus author,UDP streaming,udp streaming,2
+Scopus author,Unmanned Aerial Vehicles,unmanned aerial vehicles,1
+Scopus author,Unreliable traffic,unreliable traffic,1
+Scopus author,User Engagement,user engagement,1
+Scopus author,VQA,vqa,1
+Scopus author,Vehicular communication,vehicular communication,1
+Scopus author,Video Calling,video conferencing,1
+Scopus author,Video Conferencing,video conferencing,2
+Scopus author,Video Quality Assessment,vqa,1
+Scopus author,Video conferencing,video conferencing,1
+Scopus author,Video streaming,video streaming,1
+Scopus author,Web Applications,web applications,1
+Scopus author,Web Real-Time Communication,webrtc,1
+Scopus author,WebGL,webgl,1
+Scopus author,WebGPU,webgpu,2
+Scopus author,WebRTC,webrtc,28
+Scopus author,WebRTC-internals,webrtc-internals,1
+Scopus author,WebTransport,webtransport,1
+Scopus author,Webrtc,webrtc,2
+Scopus author,Wi-Fi,wi-fi,1
+Scopus author,adaptive bitrate,adaptive bitrate,1
+Scopus author,adaptive bitrate streaming,adaptive bitrate streaming,1
+Scopus author,adaptive streaming,adaptive streaming,1
+Scopus author,adaptive video streaming,adaptive video streaming,1
+Scopus author,autonomous vehicles,autonomous vehicles,1
+Scopus author,bitrate adaptation,adaptive bitrate,1
+Scopus author,cellular network,cellular network,2
+Scopus author,chunked transfer encoding,chunked transfer encoding,1
+Scopus author,congestion control,congestion control,5
+Scopus author,data channels,data channels,1
+Scopus author,data transmission,data transmission,1
+Scopus author,deep reinforcement learning,deep reinforcement learning,2
+Scopus author,ecn,ecn,1
+Scopus author,explainable AI,explainable ai,1
+Scopus author,frame-level control,frame-level control,1
+Scopus author,google congestion control,gcc,1
+Scopus author,interactive video streaming,interactive video streaming,1
+Scopus author,l4s,l4s,1
+Scopus author,large-scale deployment,large-scale deployment,1
+Scopus author,latency,latency,1
+Scopus author,load testing,load testing,1
+Scopus author,loose coupling,loose coupling,1
+Scopus author,loss recovery,loss recovery,1
+Scopus author,low-bandwidth network optimization,low-bandwidth network optimization,1
+Scopus author,low-latency live streaming,low-latency live streaming,1
+Scopus author,low-latency video communication,low-latency video communication,1
+Scopus author,machine learning,machine learning,1
+Scopus author,mean opinion score,mos,1
+Scopus author,measurement,measurement,2
+Scopus author,mixed reality,mixed reality,1
+Scopus author,mobile network,mobile network,1
+Scopus author,multi-head network,multi-head network,1
+Scopus author,multi-view deep learning,multi-view deep learning,1
+Scopus author,multipath redundant communication,multipath redundant communication,1
+Scopus author,multiplexing,multiplexing,1
+Scopus author,network simulator,network simulator,1
+Scopus author,packet loss resilience,packet loss resilience,1
+Scopus author,performance,performance,1
+Scopus author,point cloud quality,point cloud quality,1
+Scopus author,propagation fault modeling,propagation fault modeling,1
+Scopus author,quality of experience,qoe,1
+Scopus author,quality of experience (QOE),qoe,1
+Scopus author,real-time communication,real-time communication,4
+Scopus author,real-time communications,real-time communication,1
+Scopus author,real-time streaming protocols,real-time streaming protocols,1
+Scopus author,real-time video,real-time video,2
+Scopus author,rtcp,rtcp,1
+Scopus author,rtp,rtp,1
+Scopus author,satellite network,satellite network,1
+Scopus author,starlink,starlink,1
+Scopus author,stress testing,stress testing,1
+Scopus author,teleoperation,teleoperation,1
+Scopus author,telerobotics,telerobotics,1
+Scopus author,testing framework,testing framework,1
+Scopus author,tight feedback loop,tight feedback loop,1
+Scopus author,transport protocols,transport protocols,1
+Scopus author,vehicular communication,vehicular communication,1
+Scopus author,video conferencing,video conferencing,2
+Scopus author,video rate control,video rate control,1
+Scopus author,video streaming,video streaming,1
+Scopus author,virtual conferencing,virtual conferencing,1
+Scopus author,virtual reality,virtual reality,1
+Scopus author,volumetric video,volumetric video,1
+Scopus author,web application,web application,1
+Scopus author,webrtc,webrtc,2

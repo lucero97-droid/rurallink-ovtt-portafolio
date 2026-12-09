@@ -1,0 +1,15 @@
+﻿Flujo proveedor (S/ constantes),,,,
+Concepto,2026,2027,2028,2029
+Ingresos,0,4800,4800,4800
+CAPEX,-6000,0,0,0
+OPEX,0,-1836.792,-1836.792,-1836.792
+Neto,-6000,2963.208,2963.208,2963.208
+Descontado,-6000,2645.7214285714285,2362.251275510204,2109.1529245626816
+Acumulado,-6000,-3036.792,-73.58399999999983,2889.6240000000003
+,,,,
+VAN (S/),1117.125628644314,,,
+TIR,0.2256076301142363,,,
+Recuperación simple (años; interpolada),2.024832546348417,,,
+Recuperación descontada (años; interpolada),2.470343939676189,,,
+Ingreso mínimo mensual (S/),361.2404902797535,,,
+Ahorro acreditado (S/),0,,,

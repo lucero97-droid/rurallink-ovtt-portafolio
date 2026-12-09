@@ -1,0 +1,45 @@
+id	label	weight<Occurrences>
+1	5g	8
+2	adaptive bitrate	5
+3	adaptive bitrate streaming	2
+4	adaptive video streaming	2
+5	bandwidth	3
+6	bit rate	2
+7	cellular network	3
+8	cloud gaming	2
+9	congestion control	11
+10	deep reinforcement learning	4
+11	ecn	2
+12	estimation	2
+13	facial expressions	2
+14	gcc	3
+15	internet	2
+16	l4s	5
+17	leo satellite networks	2
+18	low-latency live streaming	2
+19	machine learning	4
+20	measurement	3
+21	mobile network	2
+22	mos	2
+23	multipath redundant communication	2
+24	qoe	28
+25	qos	3
+26	quic	3
+27	real-time communication	12
+28	real-time systems	2
+29	real-time video	2
+30	reinforcement learning	2
+31	rtp	3
+32	sfu	2
+33	speech	2
+34	super-resolution	2
+35	timing	2
+36	transport protocols	2
+37	udp streaming	2
+38	vehicular communication	2
+39	video conferencing	6
+40	video streaming	2
+41	videos	3
+42	vqa	2
+43	webgpu	2
+44	webrtc	36

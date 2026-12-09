@@ -1,0 +1,62 @@
+"""Reproduce pilot CSV/JSON and compute interval resolution and controller replay.
+Usage: python auditar_piloto.py [pilot.zip] ; outputs to resultados/ beside script.
+Only standard library. No network or WebRTC experiment is executed."""
+import csv,json,sys,zipfile,tempfile,hashlib
+from pathlib import Path
+from collections import Counter
+import analizar_piloto as ap
+from candidato_v05.controlador_v05 import Controller
+base=Path(__file__).resolve().parent
+archive=Path(sys.argv[1]) if len(sys.argv)>1 else next((base/'evidencia').glob('RL_V04_piloto*.zip'))
+dest=base/'resultados';dest.mkdir(exist_ok=True)
+def save(name,rows):
+    with (dest/name).open('w',newline='',encoding='utf-8') as f:
+        w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+with zipfile.ZipFile(archive) as z, tempfile.TemporaryDirectory() as td:
+    assert z.testzip() is None
+    names=z.namelist()
+    get=lambda s:z.read(next(n for n in names if n.endswith(s)))
+    assert get('estado_ejecucion.txt').strip()==b'exit=0'
+    files=sorted(n for n in names if n.endswith('.jsonl'))
+    assert len(files)==4
+    old=sys.argv;sys.argv=['analizar_piloto',td]
+    for n in files:(Path(td)/Path(n).name).write_bytes(z.read(n))
+    try:assert ap.main()==0
+    finally:sys.argv=old
+    for f in ['metricas_piloto.csv','auditoria_piloto.json']:
+        actual=(Path(td)/f).read_bytes()
+        assert actual==get(f),f
+        (dest/f).write_bytes(actual)
+    resolutions=[]; controls=[]; replay=[]; seeds={}
+    for n in files:
+        rr=[json.loads(l) for l in z.read(n).splitlines()]
+        p,policy,rep=(rr[0][x] for x in ('profile','policy','repetition'))
+        seeds[(p,policy)]=(rr[0]['seed_tx'],rr[0]['seed_rx'])
+        assert len(rr)==121
+        for seg,a,b in [('global',0,120),('conversation',0,75),('inspection',75,120)]+([('pre',0,20),('outage',20,40),('post',40,120)] if p=='P3' else []):
+            hist=Counter()
+            for x,y in zip(rr[a:b],rr[a+1:b+1]):
+                v=ap.media(y,'video'); f=ap.delta(ap.media(x,'video'),v,'framesDecoded')
+                if f is not None and f>0:hist[(v.get('frameWidth'),v.get('frameHeight'))]+=1
+            total=sum(hist.values()); hd=hist[(1280,720)]
+            resolutions.append(dict(profile=p,policy=policy,rep=rep,segment=seg,intervals=b-a,active_intervals=total,hd720_intervals=hd,hd720_pct_active=100*hd/total if total else '',hd720_pct_all=100*hd/(b-a),resolution_hist=json.dumps({str(k):v for k,v in sorted(hist.items())})))
+        if policy=='v04':
+            c=Controller(); hist=Counter(); live=0; rows=[]
+            for i,x in enumerate(rr):
+                t=ap.media(x,'video'); tr=next((a for a in x['sender'] if a['type']=='transport'),{}); pair=next((a for a in x['sender'] if a.get('id')==tr.get('selectedCandidatePairId')), {})
+                a=x['control']; b=c.step(x)
+                if tr.get('iceState')=='connected' and pair.get('state')=='in-progress':
+                    hist['connected_in_progress']+=1
+                    if i and (ap.delta(ap.media(rr[i-1],'video'),t,'framesDecoded') or 0)>0:live+=1
+                for label, q in [('v04',a),('v05_replay',b)]:
+                    hist[label+'_changes']+=bool(q['changed'])
+                    hist[label+'_missing']+=q['reason']=='feedback_missing'
+                    hist[label+'_degraded']+=q['config']['mode']=='degraded'
+                    hist[label+'_cap']+=q['config']['bitrate'] is not None
+                hist['v04_applied']+='applied_parameters' in a
+                if 'applied_parameters' in a:assert a['applied_parameters']['encodings'][0]['active']
+                replay.append(dict(profile=p,sample=i,transport=tr.get('iceState'),pair_state=pair.get('state'),v04_mode=a['config']['mode'],v04_preference=a['config']['preference'],v04_changed=a['changed'],v05_mode=b['config']['mode'],v05_preference=b['config']['preference'],v05_changed=b['changed'],v05_cap=b['config']['bitrate'],v05_reason=b['reason']))
+            controls.append(dict(profile=p,rep=rep,connected_in_progress=hist['connected_in_progress'],connected_in_progress_with_new_frames=live,v04_changes=hist['v04_changes'],v04_applied=hist['v04_applied'],v04_missing=hist['v04_missing'],v04_degraded=hist['v04_degraded'],v04_cap=hist['v04_cap'],v05_replay_changes=hist['v05_replay_changes'],v05_replay_missing=hist['v05_replay_missing'],v05_replay_degraded=hist['v05_replay_degraded'],v05_replay_cap=hist['v05_replay_cap']))
+    assert all(seeds[p,'native']==seeds[p,'v04'] for p in ('P2','P3'))
+    save('resolucion_intervalos.csv',resolutions);save('diagnostico_control.csv',controls);save('replay_v05.csv',replay)
+    print('ZIP, 4 JSONL, CSV/JSON exactos, semillas emparejadas: OK')

@@ -1,0 +1,25 @@
+ROL: Analista de vigilancia tecnológica e inteligencia competitiva en telecomunicaciones.
+
+CONTEXTO: Proyecto Integrador OVTT Nexus – RuralLink, FIEE-UNMSM. Sistema de transmisión audiovisual adaptativa mediante WebRTC para telemedicina rural, con horizonte 2026–2030.
+
+OBJETIVO: Identificar evidencia reciente que permita contrastar tres señales débiles candidatas previamente identificadas mediante vigilancia científica, patentaria y NotebookLM.
+
+Investiga exclusivamente:
+1. Adaptación de comunicaciones audiovisuales en tiempo real sobre redes satelitales LEO, especialmente Starlink y WebRTC.
+2. Aplicación experimental de L4S al control de congestión y las comunicaciones multimedia interactivas.
+3. Adaptación audiovisual dependiente del contexto o modo de interacción, especialmente en teleasistencia y telesalud.
+
+Prioriza publicaciones de 2024–2026, artículos científicos, estándares, patentes y resultados de experimentos documentados.
+
+Presenta una tabla con:
+• Señal débil candidata.
+• Acontecimiento concreto.
+• Fecha.
+• Evidencia técnica verificable.
+• Fuente primaria y DOI, número de patente o URL.
+• Fuente independiente de contraste.
+• Limitación.
+• Posible implicación para RuralLink hacia 2030.
+• Indicador que debería monitorear el OVTT.
+
+Distingue una señal débil de una tendencia consolidada. No inventes resultados, referencias ni cifras. Si no existe evidencia suficiente para una señal, indícalo expresamente.

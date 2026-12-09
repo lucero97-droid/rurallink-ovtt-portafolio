@@ -1,0 +1,17 @@
+--- controlador_v04.py
++++ controlador_v05.py
+@@ -1,4 +1,4 @@
+-"""RuralLink V0.4 candidate: application supervisor, not a congestion controller."""
++"""RuralLink V0.5 candidate (selected-pair gate correction): application supervisor, not a congestion controller."""
+ from dataclasses import dataclass, asdict
+ from math import isfinite
+ 
+@@ -17,7 +17,7 @@
+         dt=t-self.last_t if self.last_t is not None else None; self.last_t=t
+         s=record['sender']; r=record['receiver']; v=pick(r,'inbound-rtp','video'); a=pick(r,'inbound-rtp','audio'); tr=pick(s,'transport'); pair=next((x for x in s if x.get('id')==tr.get('selectedCandidatePairId') and tr.get('selectedCandidatePairId')), {})
+         bw=pair.get('availableOutgoingBitrate'); bw=bw/1000 if number(bw) and bw>0 else None
+-        connected=tr.get('iceState') in ('connected','completed') and pair.get('state')=='succeeded'; pid=pair.get('id')
++        connected=(tr.get('iceState') in ('connected','completed') and bool(pair.get('id')) and pair.get('state') in ('succeeded','in-progress')); pid=pair.get('id')
+         fresh=dt is not None and 0<dt<=2.5 and self.prev is not None and connected and self.prev[2]==pid and self.prev[3]
+         def delta(x,y,k):
+             if not x.get('id') or x.get('id')!=y.get('id') or not number(x.get(k)) or not number(y.get(k)) or x[k]<y[k]: return None

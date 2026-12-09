@@ -1,0 +1,16 @@
+test_counter_reset (__main__.Test.test_counter_reset) ... ok
+test_disconnected_in_progress (__main__.Test.test_disconnected_in_progress) ... ok
+test_failed_pair (__main__.Test.test_failed_pair) ... ok
+test_gap (__main__.Test.test_gap) ... ok
+test_healthy (__main__.Test.test_healthy) ... ok
+test_hysteresis_and_release (__main__.Test.test_hysteresis_and_release) ... ok
+test_ice (__main__.Test.test_ice) ... ok
+test_inspection (__main__.Test.test_inspection) ... ok
+test_missing (__main__.Test.test_missing) ... ok
+test_pair_change (__main__.Test.test_pair_change) ... ok
+test_selected_pair_in_progress (__main__.Test.test_selected_pair_in_progress) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.001s
+
+OK

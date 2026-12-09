@@ -1,0 +1,5 @@
+tipo,senal,prioridad,accion,fuente
+Señal débil,Variabilidad LEO,Alta,Vigilar transitorios y recuperación,Fries et al. (2026)
+Tendencia,Respuesta del codificador,Alta,Evaluar FPS y detalle juntos,Meng et al. (2026)
+Hallazgo propio,Feedback ICE,Alta,Confirmar V0.5 en campaña independiente,Piloto V0.4
+Señal débil,SCReAMv2 / L4S,Media,Vigilar interoperabilidad cada mes,IETF 127 (nov. 2026)

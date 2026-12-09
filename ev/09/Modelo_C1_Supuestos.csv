@@ -1,0 +1,26 @@
+﻿RuralLink C1 — parámetros,,,
+Variable,Valor,Unidad,Procedencia / naturaleza
+CAPEX horas tarifa,40,S/ por hora,"R5 p.9; estimación, no cotización"
+Horas desarrollo,145,h,R5 p.9; estimación
+Reserva inicial,200,S/,R5 p.9; supuesto
+Servidor,6,USD/mes,R5 p.9; referencia histórica no cotización
+TC,3.6,S/ por USD,R5 p.9; supuesto fijo
+RTP nativo anual R5,246.25,GB/año,"R5 p.12; proyección V0.3 comparador; reserva sin ahorro, no pronóstico V0.4"
+Factor bidireccional,2,factor,R5 p.9; supuesto
+Overhead,1.15,factor,R5 p.9; supuesto
+Relay,0.2,fracción,R5 p.9; supuesto
+TURN São Paulo,0.8,USD/GB,Twilio https://www.twilio.com/en-us/stun-turn/pricing (08/12/2026); tarifa publicada sin impuestos
+Mantenimiento,2,h/mes,R5 p.9; supuesto
+Monitoreo y respaldo,20,S/mes,R5 p.9; estimación
+Reserva operación,4.28,S/mes,R5 p.9; supuesto
+Ingreso mensual,400,S/mes,R5 p.9; hipótesis no contrato
+COK real,0.12,fracción,R5 p.10; supuesto
+Meses por año,12,meses,Convención
+Sesiones/mes,120,sesiones,R5 p.12; supuesto
+Duración,20,min,R5 p.12; supuesto
+Ahorro acreditado V0.4,0,S/mes,Excluido por falta de evidencia; no equivale a medir cero
+RTP estrés P2,0.0427,fracción,"A V0.4, piloto +4,27%; aplicado como estrés, no extrapolación"
+CAPEX total,6000,S/,Calculado
+TURN mensual,27.185999999999996,S/mes,Calculado: reserva nativa R5 sin descuento
+OPEX mensual,153.066,S/mes,Calculado
+Ingreso mínimo,361.2404902797535,S/mes,"VAN=0, 3 años"

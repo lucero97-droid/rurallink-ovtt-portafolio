@@ -1,0 +1,12 @@
+﻿Escenarios docentes; no medición,,,,,
+Variable,Valor,Unidad,Fuente,,
+Horas/año,480,h,"120 sesiones/mes, 20 min, R5",,
+Factor carbono,0.2,kgCO2e/kWh,"R5 p.12; didáctico, no oficial",Delta kWh,Delta kgCO2e
+Delta potencia -5 W,-5,W,Escenario,-2.4,-0.48
+Delta potencia 0 W,0,W,Escenario,0,0
+Delta potencia +5 W,5,W,Escenario,2.4,0.48
+Acceso,Potencia W,kWh en sesión/año,kgCO2e ilustrativo,,
+FTTH,8,3.84,0.768,,
+HFC,12,5.76,1.152,,
+FWA,20,9.6,1.92,,
+LEO,75,36,7.2,,

@@ -1,0 +1,73 @@
+"""RuralLink V0.5 candidate (selected-pair gate correction): application supervisor, not a congestion controller."""
+from dataclasses import dataclass, asdict
+from math import isfinite
+
+def number(x): return isinstance(x,(int,float)) and not isinstance(x,bool) and isfinite(x)
+def pick(stats,typ,kind=None):
+    return next((x for x in stats if x.get('type')==typ and (kind is None or x.get('kind')==kind)),{})
+@dataclass(frozen=True)
+class Config:
+    mode: str; bitrate: int|None; fps: int; scale: int; preference: str
+
+class Controller:
+    def __init__(self):
+        self.prev=None; self.last_t=None; self.bad=0; self.good=0; self.degraded=False; self.episode=None; self.filtered=None; self.pair_id=None; self.last_cfg=None
+    def step(self,record):
+        t=record['elapsed_s']; req=record['mode']; assert req in ('conversation','inspection'); assert number(t) and (self.last_t is None or t>self.last_t)
+        dt=t-self.last_t if self.last_t is not None else None; self.last_t=t
+        s=record['sender']; r=record['receiver']; v=pick(r,'inbound-rtp','video'); a=pick(r,'inbound-rtp','audio'); tr=pick(s,'transport'); pair=next((x for x in s if x.get('id')==tr.get('selectedCandidatePairId') and tr.get('selectedCandidatePairId')), {})
+        bw=pair.get('availableOutgoingBitrate'); bw=bw/1000 if number(bw) and bw>0 else None
+        connected=(tr.get('iceState') in ('connected','completed') and bool(pair.get('id')) and pair.get('state') in ('succeeded','in-progress')); pid=pair.get('id')
+        fresh=dt is not None and 0<dt<=2.5 and self.prev is not None and connected and self.prev[2]==pid and self.prev[3]
+        def delta(x,y,k):
+            if not x.get('id') or x.get('id')!=y.get('id') or not number(x.get(k)) or not number(y.get(k)) or x[k]<y[k]: return None
+            return x[k]-y[k]
+        conceal=fps=None
+        if fresh:
+            total=delta(a,self.prev[0],'totalSamplesReceived'); bad=delta(a,self.prev[0],'concealedSamples'); frames=delta(v,self.prev[1],'framesDecoded')
+            if total and bad is not None and bad<=total: conceal=bad/total
+            if frames is not None: fps=frames/dt
+        self.prev=(a,v,pid,connected)
+        if pid!=self.pair_id or not connected or bw is None:
+            self.filtered=None; self.pair_id=pid
+        if bw is not None and connected:
+            self.filtered=bw if self.filtered is None else .35*bw+.65*self.filtered
+        # No reaction to RTT or loss alone (profiles contain propagation delay/random loss).
+        bad_audio=conceal is not None and conceal>.10
+        low_video=self.filtered is not None and self.filtered<220 and fps is not None and fps<10
+        bad=connected and fresh and (bad_audio or low_video)
+        good=connected and fresh and conceal is not None and conceal<.03 and fps is not None and fps>=10 and self.filtered is not None and self.filtered>=300
+        if not connected or not fresh:
+            self.bad=self.good=0
+            if not connected: self.degraded=False; self.episode=None
+        else:
+            self.bad=self.bad+1 if bad else 0; self.good=self.good+1 if good else 0
+            if not self.degraded and self.bad>=3: self.degraded=True; self.episode=t; self.good=0
+            if self.degraded and self.good>=5: self.degraded=False; self.episode=None; self.bad=0
+        # Fail open to native control on missing feedback/disconnect; never disable video.
+        if not connected or not fresh or self.filtered is None or conceal is None:
+            cfg=Config(req,None,30,1,'balanced')
+        elif self.degraded:
+            # At most 5 seconds of bitrate limit per episode; no repetitive self-starvation.
+            cap=None
+            if bad_audio and self.episode is not None and t-self.episode<5:
+                cap=int(max(100,min(300,.85*self.filtered-48))*1000)
+            cfg=Config('degraded',cap,15,2,'maintain-framerate')
+        elif req=='inspection':
+            cfg=Config(req,None,24,1,'maintain-resolution')
+        else:
+            cfg=Config(req,None,30,1,'maintain-framerate')
+        changed=cfg!=self.last_cfg; self.last_cfg=cfg
+        return dict(config=asdict(cfg),changed=changed,bw_kbps=bw,filtered_kbps=self.filtered,concealment=conceal,fps=fps,connected=connected,bad_samples=self.bad,good_samples=self.good,reason='feedback_missing' if not fresh or self.filtered is None or conceal is None else ('disconnected' if not connected else 'observed'))
+
+APPLY_JS=r'''async cfg => {
+  const sender=window.rlPC.getSenders().find(s=>s.track?.kind==='video');
+  if(!sender) throw Error('No video sender');
+  const p=sender.getParameters();
+  if(p.encodings?.length!==1) throw Error('V0.4 requires one encoding');
+  const e=p.encodings[0]; e.active=true; e.scaleResolutionDownBy=cfg.scale; e.maxFramerate=cfg.fps;
+  if(cfg.bitrate===null) delete e.maxBitrate; else e.maxBitrate=cfg.bitrate;
+  p.degradationPreference=cfg.preference;
+  await sender.setParameters(p);
+  const q=sender.getParameters(); return {encodings:q.encodings,degradationPreference:q.degradationPreference};
+}'''

@@ -1,0 +1,17 @@
+id,dimension,indicador,valor,unidad,valor_texto,referencia,meta,fuente_informe
+I01,Vigilancia,Registros científicos encontrados,96,registros,96,IEEE 31 + Scopus 65,,Ecuación 1
+I02,Vigilancia,Registros científicos únicos,67,registros,67,"−28 DOI comunes, −1 duplicado",,Ecuación 1
+I03,Vigilancia,Registros pertinentes tras cribado,60,registros,60,25 A + 35 B,,Sección 2.3
+I04,Vigilancia,Fuentes clave evaluadas con CRAAP,12,fuentes,12,"3 artículos, 3 patentes, 2 estándares, 4 contexto",,Sección 2.3
+I05,Vigilancia,Solicitudes de patente únicas,344,solicitudes,344,Lens 301 + WIPO 294 − 251,,Ecuación 2
+I06,Vigilancia,Solicitudes candidatas (precribado),81,solicitudes,81,"35 insuficientes, 228 no priorizadas",,Figura 4
+I07,Vigilancia,Reivindicaciones cotejadas,7,documentos,7,Reivindicación 1,,Tabla 2
+I08,Vigilancia,Señales débiles verificadas,3,señales,3,S1 LEO · S2 L4S · S3 tarea,,Sección 2.2
+I09,Prototipo,Inspección a 720p con V0.4,77.8,%,35/45,Nativo 0/45,≥ 75 % con FPS mínimo,Tabla 5
+I10,Prototipo,Variación de FPS global (P2),-17.65,%,"−17,65 %","Nativo 24,98 → V0.4 20,58",,Tabla 5
+I11,Prototipo,Variación de RTP recibido (P2),4.27,%,"+4,27 %","Nativo 7,82 MB → 8,16 MB",≤ 0 %,Tabla 5
+I12,Prototipo,Recuperación tras corte (P3),4.98,s,"4,98 s","Nativo 12,99 s",≥ 19/20 cortes,Tabla 5
+I13,Prototipo,Nivel de madurez tecnológica,3,TRL,TRL 3,V0.3 (30 ensayos) y V0.4 (4),TRL 4 en G1 (2027),Tabla 7
+I14,Viabilidad,VAN a 3 años (COK 12 %),1117.13,S/,"S/ 1 117,13",> 0,,Ecuación 5
+I15,Viabilidad,TIR,22.56,%,"22,56 %",COK 12 %,,Ecuación 6
+I16,Viabilidad,Precio de equilibrio mensual,361.24,S/,"S/ 361,24","Supuesto S/ 400 (margen 9,69 %)",,Ecuación 7

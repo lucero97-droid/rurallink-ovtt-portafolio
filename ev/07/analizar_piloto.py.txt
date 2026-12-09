@@ -1,0 +1,58 @@
+"""Análisis descriptivo por ensayo. Sin inferencia de superioridad en pilotos."""
+import argparse,csv,json,math,statistics as st
+from pathlib import Path
+from collections import Counter
+
+def media(r,kind):return next((x for x in r['receiver'] if x['type']=='inbound-rtp' and x.get('kind')==kind),{})
+def delta(a,b,key):
+    if not a.get('id') or a.get('id')!=b.get('id'):return None
+    x,y=a.get(key),b.get(key)
+    if not all(isinstance(v,(int,float)) and math.isfinite(v) for v in (x,y)) or y<x:return None
+    return y-x
+
+def summarize(rr,a,b):
+    r=rr[a:b+1]; dur=r[-1]['elapsed_s']-r[0]['elapsed_s']; ds=[]; durations=[]
+    for x,y in zip(r,r[1:]):
+        dt=y['elapsed_s']-x['elapsed_s']; durations.append(dt)
+        v0,v1=media(x,'video'),media(y,'video'); a0,a1=media(x,'audio'),media(y,'audio')
+        ds.append(dict(dt=dt,frames=delta(v0,v1,'framesDecoded'),video=delta(v0,v1,'bytesReceived'),audio=delta(a0,a1,'bytesReceived'),received=delta(a0,a1,'totalSamplesReceived'),concealed=delta(a0,a1,'concealedSamples'),audio_packets=delta(a0,a1,'packetsReceived')))
+    def known(k):return [d for d in ds if d[k] is not None]
+    def rate(k,mult=1):
+        v=known(k);den=sum(d['dt'] for d in v);return (sum(d[k] for d in v)*mult/den if den else None,100*den/dur)
+    fps,fc=rate('frames');v,vc=rate('video',.008);au,ac=rate('audio',.008)
+    no=sum(d['dt'] for d in known('frames') if d['frames']==0)
+    knownframes=sum(d['dt'] for d in known('frames'))
+    aud=[d for d in ds if d['received'] is not None and d['concealed'] is not None and d['concealed']<=d['received']];total=sum(d['received'] for d in aud)
+    qs=[x['visual_quality']['ssim'] for x in r[1:] if x['visual_quality'].get('valid') and -1<=x['visual_quality']['ssim']<=1]
+    return dict(duration_s=dur,fps=fps,video_kbps=v,audio_kbps=au,frames_coverage_pct=fc,video_bytes_coverage_pct=vc,audio_bytes_coverage_pct=ac,no_video_pct_known=100*no/knownframes if knownframes else None,concealment_pct=100*sum(d['concealed'] for d in aud)/total if total else None,concealment_time_coverage_pct=100*sum(d['dt'] for d in aud)/dur,ssim_valid_mean=st.mean(qs) if qs else None,ssim_coverage_pct=100*len(qs)/(b-a),rtp_MB_complete=(sum(d['video']+d['audio'] for d in ds)/1e6 if all(d['video'] is not None and d['audio'] is not None for d in ds) else None),max_interval_s=max(durations))
+
+def recovery(rr):
+    restore=next((r['network_event']['effective_elapsed_s'] for r in rr if r.get('network_event') and r['sample']==40),None)
+    if restore is None:return None,None
+    streak=0
+    for a,b in zip(rr,rr[1:]):
+        if a['elapsed_s']<restore:continue
+        v=delta(media(a,'video'),media(b,'video'),'framesDecoded');au=delta(media(a,'audio'),media(b,'audio'),'packetsReceived')
+        ok=v is not None and v>0 and au is not None and au>0 and 0<b['elapsed_s']-a['elapsed_s']<=2.5
+        streak=streak+1 if ok else 0
+        if streak>=3:return True,b['elapsed_s']-restore
+    return False,None
+
+def main():
+    p=argparse.ArgumentParser();p.add_argument('folder',type=Path);args=p.parse_args(); rows=[]; audit=[]
+    for path in sorted(args.folder.glob('*.jsonl')):
+        try:
+            rr=[json.loads(l) for l in path.read_text().splitlines()]; assert rr,'vacío'; k=tuple(rr[0][x] for x in ('profile','policy','repetition')); assert all(tuple(r[x] for x in ('profile','policy','repetition'))==k for r in rr)
+            assert [r['sample'] for r in rr]==list(range(121)), 'muestras incompletas'; assert all(b['elapsed_s']>a['elapsed_s'] for a,b in zip(rr,rr[1:])), 'reloj no monótono';assert all(r.get('bench_version')=='original-integrado-v04.1' for r in rr)
+            errors=sum(bool(r.get('control',{}).get('apply_error')) for r in rr); events=Counter(r['ice_recovery']['event'] for r in rr if r['ice_recovery']['event']);recovered,delay=recovery(rr)
+            codecs={kind:sorted({next((x.get('mimeType','unknown') for x in r['receiver'] if x.get('id')==media(r,kind).get('codecId')),'unknown') for r in rr}) for kind in ('video','audio')}
+            audit.append(dict(file=path.name,metadata=k,control_errors=errors,restart_events=dict(events),codecs=codecs,max_schedule_lag_s=max(r['schedule_lag_s'] for r in rr),recovered=recovered,recovery_confirmed_s=delay))
+            segs=[('global',0,120),('conversation',0,75),('inspection',75,120)]
+            if k[0]=='P3':segs += [('pre',0,20),('outage',20,40),('post',40,120)]
+            for seg,a,b in segs:rows.append(dict(file=path.name,profile=k[0],policy=k[1],rep=k[2],segment=seg,**summarize(rr,a,b)))
+        except Exception as e:audit.append(dict(file=path.name,error=str(e)))
+    (args.folder/'auditoria_piloto.json').write_text(json.dumps(audit,indent=2),encoding='utf-8')
+    if rows:
+        with (args.folder/'metricas_piloto.csv').open('w',newline='') as f:w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+    print(json.dumps(audit,indent=2)); return int(not rows or any('error' in x for x in audit))
+if __name__=='__main__':raise SystemExit(main())

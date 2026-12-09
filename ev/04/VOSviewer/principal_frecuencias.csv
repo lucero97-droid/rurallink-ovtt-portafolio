@@ -1,0 +1,146 @@
+termino,documentos
+webrtc,32
+qoe,26
+congestion control,10
+real-time communication,10
+5g,6
+video conferencing,6
+adaptive bitrate,5
+l4s,5
+deep reinforcement learning,4
+machine learning,4
+gcc,3
+quic,3
+rtp,3
+adaptive bitrate streaming,2
+adaptive video streaming,2
+cellular network,2
+cloud gaming,2
+ecn,2
+facial expressions,2
+low-latency live streaming,2
+measurement,2
+mobile network,2
+mos,2
+multipath redundant communication,2
+qos,2
+real-time video,2
+sfu,2
+speech,2
+super-resolution,2
+transport protocols,2
+udp streaming,2
+vehicular communication,2
+video streaming,2
+vqa,2
+webgpu,2
+4g and 5g measurements,1
+access networks,1
+adaptive streaming,1
+ai agent,1
+ai/ml,1
+application-layer reward,1
+atsss,1
+autonomous vehicles,1
+av drift,1
+bandwidth recovery,1
+benchmark,1
+chunked transfer encoding,1
+cloud computing,1
+cmaf,1
+co-simulation,1
+cpu usage,1
+cte,1
+dash,1
+data channels,1
+data fusion,1
+data transmission,1
+deep learning,1
+encrypted traffic,1
+explainable ai,1
+fec,1
+fec/rtx,1
+frame rate stability,1
+frame-level control,1
+hesp,1
+heterogeneous wireless access,1
+hls,1
+http adaptive streaming,1
+http-flv,1
+http/3,1
+in-band telemetry,1
+in-network content replacement,1
+interactive video streaming,1
+jitter buffer,1
+large-scale deployment,1
+latency,1
+latency management,1
+leo satellite networks,1
+live streaming,1
+live video streaming,1
+ll-dash,1
+ll-hls,1
+lll,1
+load testing,1
+loose coupling,1
+loss recovery,1
+low latency,1
+low-bandwidth network optimization,1
+low-latency video communication,1
+lstm,1
+mixed reality,1
+moq,1
+mp-dccp,1
+multi-head network,1
+multi-path transport layer tunneling,1
+multi-view deep learning,1
+multiplexing,1
+network impairments,1
+network measurement,1
+network simulator,1
+organic computing,1
+ott,1
+p2p,1
+packet loss resilience,1
+packet scheduling,1
+performance,1
+performance optimization,1
+phy/mac layers,1
+point cloud quality,1
+programmable switches,1
+propagation fault modeling,1
+psnr,1
+real-time,1
+real-time streaming protocols,1
+real-time uplink video streaming,1
+real-time video streaming,1
+reinforcement learning,1
+remote-controlled device,1
+rfc 8888,1
+rtcp,1
+rural connectivity,1
+satellite network,1
+shapley additive explanation (shap),1
+soft actor-critic,1
+ssim,1
+starlink,1
+stress testing,1
+teleoperation,1
+telerobotics,1
+tensorflow.js,1
+testing framework,1
+tight feedback loop,1
+transport layer,1
+unmanned aerial vehicles,1
+unreliable traffic,1
+user engagement,1
+video rate control,1
+virtual conferencing,1
+virtual reality,1
+volumetric video,1
+web application,1
+web applications,1
+webgl,1
+webrtc-internals,1
+webtransport,1
+wi-fi,1

@@ -1,0 +1,38 @@
+import unittest
+from controlador_v05 import Controller
+
+def rec(t,bw=600,concealed=0,frames=25,ice='connected',mode='conversation',pair='p'):
+    return {'elapsed_s':t,'mode':mode,'sender':[{'type':'transport','iceState':ice,'selectedCandidatePairId':pair},{'type':'candidate-pair','id':pair,'state':'succeeded','availableOutgoingBitrate':None if bw is None else bw*1000}],'receiver':[{'id':'a','type':'inbound-rtp','kind':'audio','totalSamplesReceived':48000*t,'concealedSamples':concealed},{'id':'v','type':'inbound-rtp','kind':'video','framesDecoded':frames}]}
+class Test(unittest.TestCase):
+ def test_healthy(self):
+  c=Controller(); c.step(rec(0)); q=c.step(rec(1,frames=50)); self.assertEqual(q['config']['fps'],30);self.assertIsNone(q['config']['bitrate'])
+ def test_inspection(self):
+  c=Controller();c.step(rec(0));q=c.step(rec(1,frames=50,mode='inspection'));self.assertEqual(q['config']['preference'],'maintain-resolution');self.assertEqual(q['config']['fps'],24)
+ def test_hysteresis_and_release(self):
+  c=Controller();c.step(rec(0,frames=0));
+  for t in range(1,4):q=c.step(rec(t,concealed=9600*t,frames=25*t))
+  self.assertEqual(q['config']['mode'],'degraded');self.assertIsNotNone(q['config']['bitrate'])
+  for t in range(4,9):q=c.step(rec(t,concealed=9600*t,frames=25*t))
+  self.assertIsNone(q['config']['bitrate']);self.assertEqual(q['config']['mode'],'degraded')
+  for t in range(9,14):q=c.step(rec(t,concealed=9600*8,frames=25*t))
+  self.assertEqual(q['config']['mode'],'conversation')
+ def test_missing(self):
+  c=Controller();c.step(rec(0));q=c.step(rec(1,bw=None,frames=50));self.assertIsNone(q['config']['bitrate']);self.assertEqual(q['config']['scale'],1)
+ def test_ice(self):
+  c=Controller();c.step(rec(0));q=c.step(rec(1,ice='failed'));self.assertFalse(q['connected']);self.assertIsNone(q['config']['bitrate'])
+ def test_counter_reset(self):
+  c=Controller();c.step(rec(0,frames=100));q=c.step(rec(1,frames=0));self.assertIsNone(q['fps'])
+ def test_pair_change(self):
+  c=Controller();c.step(rec(0));q=c.step(rec(1,pair='new'));self.assertIsNone(q['concealment'])
+ def test_gap(self):
+  c=Controller();c.step(rec(0));q=c.step(rec(5));self.assertIsNone(q['concealment'])
+ def test_selected_pair_in_progress(self):
+  c=Controller();c.step(rec(0));r=rec(1,frames=50);r['sender'][1]['state']='in-progress';q=c.step(r)
+  self.assertTrue(q['connected']);self.assertEqual(q['config']['preference'],'maintain-framerate');self.assertEqual(q['fps'],25)
+ def test_failed_pair(self):
+  c=Controller();c.step(rec(0));r=rec(1,frames=50);r['sender'][1]['state']='failed';q=c.step(r)
+  self.assertFalse(q['connected']);self.assertIsNone(q['config']['bitrate'])
+ def test_disconnected_in_progress(self):
+  c=Controller();c.step(rec(0));r=rec(1,ice='disconnected');r['sender'][1]['state']='in-progress';q=c.step(r)
+  self.assertFalse(q['connected']);self.assertEqual(q['config']['preference'],'balanced')
+if __name__=='__main__':unittest.main(verbosity=2)

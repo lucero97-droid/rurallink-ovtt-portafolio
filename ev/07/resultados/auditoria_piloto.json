@@ -1,0 +1,96 @@
+[
+  {
+    "file": "v04_P2_native_r101_20261208_134642_855.jsonl",
+    "metadata": [
+      "P2",
+      "native",
+      101
+    ],
+    "control_errors": 0,
+    "restart_events": {},
+    "codecs": {
+      "video": [
+        "video/VP8"
+      ],
+      "audio": [
+        "audio/opus"
+      ]
+    },
+    "max_schedule_lag_s": 0.0020899070000268694,
+    "recovered": null,
+    "recovery_confirmed_s": null
+  },
+  {
+    "file": "v04_P2_v04_r101_20261208_134848_1286.jsonl",
+    "metadata": [
+      "P2",
+      "v04",
+      101
+    ],
+    "control_errors": 0,
+    "restart_events": {},
+    "codecs": {
+      "video": [
+        "video/VP8"
+      ],
+      "audio": [
+        "audio/opus"
+      ]
+    },
+    "max_schedule_lag_s": 0.0006145199999991746,
+    "recovered": null,
+    "recovery_confirmed_s": null
+  },
+  {
+    "file": "v04_P3_native_r102_20261208_135259_2299.jsonl",
+    "metadata": [
+      "P3",
+      "native",
+      102
+    ],
+    "control_errors": 0,
+    "restart_events": {
+      "restart_begin": 1,
+      "offer_ready": 1,
+      "answer_ready": 1,
+      "restart_signaled": 1
+    },
+    "codecs": {
+      "video": [
+        "video/VP8"
+      ],
+      "audio": [
+        "audio/opus"
+      ]
+    },
+    "max_schedule_lag_s": 0.01615829799993662,
+    "recovered": true,
+    "recovery_confirmed_s": 12.985272670999848
+  },
+  {
+    "file": "v04_P3_v04_r102_20261208_135054_1789.jsonl",
+    "metadata": [
+      "P3",
+      "v04",
+      102
+    ],
+    "control_errors": 0,
+    "restart_events": {
+      "restart_begin": 1,
+      "offer_ready": 1,
+      "answer_ready": 1,
+      "restart_signaled": 1
+    },
+    "codecs": {
+      "video": [
+        "video/VP8"
+      ],
+      "audio": [
+        "audio/opus"
+      ]
+    },
+    "max_schedule_lag_s": 0.020419843000013316,
+    "recovered": true,
+    "recovery_confirmed_s": 4.982826107000051
+  }
+]

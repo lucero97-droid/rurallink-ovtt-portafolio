@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portafolio RuralLink OVTT</title>
+<meta name="claude:search" content="Portafolio digital del proyecto RuralLink, Capstone de Servicios e Innovación en Telecomunicaciones: vigilancia tecnológica, patentes, prospectiva, piloto WebRTC, viabilidad económica, dashboard y bitácora de IA, con descargas de evidencias verificables. Diseño por etapas de color sobre una escena andina nocturna con enlace satelital, con gráficas interactivas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE confident project showcase for a jury: bold, didactic, every number sourced
+   IDEA a signal route from the network to a rural clinic, travelled in five coloured stations
+   PICTURE night Andes scene with a LEO satellite and a lit clinic; then a chart per finding
+   COLOUR petrol night #06323a, white, coral #ff6f59; stations blue, teal, purple, orange, green
+   TYPE Space Grotesk 700 + Inter
+   LAYOUT full-bleed hero, route strip, one colour chapter per stage, dark dashboard band, registry */
+:root{color-scheme:light;--bg:#ffffff;--ink:#10202a;--mut:#51616b;--rule:#dbe3e6;--soft:#f3f7f8;--night:#06323a;--night2:#0a454f;--coral:#ff6f59;--lime:#e6f5c8;
+--s1:#2f6fd0;--s2:#0f9a8f;--s3:#7b3fa0;--s4:#e8771e;--s5:#23955a;--bad:#d64541;--ok:#23955a;--mid:#c99a06}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.2vw,48px)}
+h3{font-size:clamp(20px,2.2vw,24px);margin:0 0 10px}
+h4{font-size:17px;margin:0 0 6px;letter-spacing:-.01em}
+p{margin:0 0 10px;max-width:68ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.w{max-width:1240px;margin:0 auto}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.mut{color:var(--mut)}
+.sm{font-size:14px}
+nav.top{position:sticky;top:0;z-index:9;background:var(--night);color:#fff}
+nav.top .scroll{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding:0 max(5vw,16px);max-width:1240px;margin:0 auto}
+nav.top .scroll::-webkit-scrollbar{display:none}
+nav.top a{flex:none;text-decoration:none;font-size:14px;font-weight:600;padding:14px 10px;border-bottom:3px solid transparent;display:flex;align-items:center;gap:7px}
+nav.top a i{width:10px;height:10px;border-radius:50%;display:inline-block}
+nav.top a:hover{border-bottom-color:var(--coral)}
+/* hero */
+.hero{position:relative;background:var(--night);color:#fff;overflow:hidden}
+.hero svg.scene{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{position:relative;padding:clamp(24px,4vw,48px) max(5vw,16px) 28px;max-width:1240px;margin:0 auto;display:grid;gap:22px}
+.inst{font-size:14px;color:#cfe3e6;max-width:70ch}
+.hero h1{font-size:clamp(56px,10vw,124px);letter-spacing:-.04em;line-height:.9}
+.hero h1 span{color:var(--coral)}
+.hero .sub{font-size:clamp(18px,2.2vw,24px);max-width:34ch;line-height:1.25;margin-top:14px;font-weight:500}
+.hero .team{font-size:15px;color:#cfe3e6;margin-top:14px;max-width:60ch}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:rgb(255 255 255/.18);border:1px solid rgb(255 255 255/.18);border-radius:14px;overflow:hidden;backdrop-filter:blur(2px)}
+.kpis div{background:rgb(6 50 58/.82);padding:14px 16px}
+.kpis b{display:block;font:700 clamp(26px,3vw,36px)/1 "Space Grotesk",sans-serif;color:#fff;white-space:nowrap}
+.kpis span{font-size:13.5px;color:#cfe3e6}
+.verdict{display:inline-flex;gap:10px;align-items:center;background:var(--coral);color:#1b0d0a;font-weight:700;padding:8px 14px;border-radius:999px;font-size:15px;margin-top:16px}
+/* route */
+.route{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;position:relative}
+.route:before{content:"";position:absolute;left:8%;right:8%;top:28px;height:4px;background:linear-gradient(90deg,var(--s1),var(--s2),var(--s3),var(--s4),var(--s5));border-radius:4px}
+.st{position:relative;text-decoration:none;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.st .dot{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 24px "Space Grotesk";box-shadow:0 0 0 6px #fff}
+.st b{font:700 18px/1.1 "Space Grotesk"}
+.st q{font-size:14px;color:var(--mut);quotes:none}
+.st em{font-style:normal;font-size:14px;font-weight:600;padding:4px 9px;border-radius:6px;color:#fff}
+/* chapter */
+.ch{color:#fff}
+.ch .w{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,.9fr);gap:28px;align-items:end}
+.ch .num{font:700 clamp(80px,12vw,150px)/.8 "Space Grotesk";opacity:.35}
+.ch p{color:#f2f6f7;font-size:18px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chips span{font-size:13.5px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgb(255 255 255/.16);border:1px solid rgb(255 255 255/.35);white-space:nowrap}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);align-items:start}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.g4{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.box{border:1px solid var(--rule);border-radius:14px;padding:18px;background:#fff}
+.box.soft{background:var(--soft);border-color:transparent}
+.big{font:700 clamp(34px,4vw,52px)/1 "Space Grotesk";letter-spacing:-.03em}
+.dec{border-left:5px solid currentColor;padding:10px 14px;background:var(--soft);border-radius:0 10px 10px 0;font-weight:600;margin-top:14px}
+.dec span{color:var(--ink)}
+.sec{margin-top:clamp(32px,4vw,56px)}
+/* bars */
+.bars .r{display:grid;grid-template-columns:var(--lw,9em) minmax(0,1fr) 4.2em;gap:10px;align-items:center;margin:7px 0;font-size:15px}
+.bars .t{height:20px;border-radius:5px;background:var(--soft)}
+.bars .t i{display:block;height:100%;border-radius:5px;background:var(--c,var(--s1))}
+.bars .r b{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bars .r.hl span{font-weight:700}
+#ddb pre{white-space:pre-wrap;background:#eef3fb;border-radius:8px;padding:8px 10px;font-size:12.5px}
+.win{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:4px 0 16px;font-size:14px}
+.win span{background:#eef3fb;border-radius:99px;padding:5px 12px}.win span.mut{background:none;padding:0;font-size:13px}
+.lanes{display:grid;grid-template-columns:1.15fr 1.15fr .8fr;gap:16px}
+.lane{border-radius:16px;padding:16px;background:color-mix(in srgb,var(--c) 7%,#fff);border-top:6px solid var(--c)}
+.lane h4{margin:0 0 10px;color:var(--c);font:700 15px "Space Grotesk";text-transform:uppercase;letter-spacing:.05em}
+.lane .fs{display:flex;gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px dashed color-mix(in srgb,var(--c) 35%,#fff)}
+.lane .fs.last{border:0}.lane .fs>b{font:700 28px/1 "Space Grotesk";color:var(--c);min-width:2.2em}
+.lane .fs.last>b{background:var(--c);color:#fff;border-radius:10px;padding:4px 10px}
+.lane .fs.big>b{font-size:48px}
+.lane .fs>span{font-size:14px}
+.lane .src{flex:1;background:#fff;border-radius:10px;padding:8px 10px}.lane .src span{display:block;font-size:12.5px;color:#55616b}.lane .src b{font:700 26px/1.1 "Space Grotesk";color:var(--c)}.lane .src i{display:block;font-size:12px;font-style:normal;color:#55616b}
+.lane .mix{list-style:none;padding:0;margin:8px 0 0;font-size:14px}.lane .mix li{padding:4px 0}.lane .mix b{color:var(--c);font-family:"Space Grotesk";margin-right:6px}
+.mts{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.mt{background:var(--c);color:#fff;padding:14px 26px 14px 18px;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,0 100%,16px 50%)}
+.mt:first-child{clip-path:polygon(0 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,0 100%)}
+.mt .k{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;opacity:.9;margin-bottom:6px}
+.mt b{display:block;font:600 15px/1.35 "Space Grotesk"}
+.mt:not(:first-child){padding-left:28px}
+@media (max-width:820px){.lanes,.mts{grid-template-columns:1fr}.mt,.mt:first-child{clip-path:none;padding-left:18px;border-radius:10px;margin-bottom:6px}}
+.funnel div{margin:0 auto 6px;border-radius:10px;padding:10px 14px;color:#fff;text-align:center}
+.funnel b{font:700 30px/1 "Space Grotesk";display:block}
+.funnel span{font-size:13.5px;opacity:.95}
+.sig{border-radius:14px;padding:18px;color:#fff;display:flex;flex-direction:column;gap:8px}
+.sig svg{width:54px;height:54px}
+.claims{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.claim{border:1px solid var(--rule);border-radius:12px;padding:12px 14px;border-top:4px solid var(--s2)}
+.claim .id{font:600 13px ui-monospace,Menlo,monospace;color:var(--mut)}
+.claim .vs{display:grid;grid-template-columns:auto 1fr;gap:2px 8px;font-size:14px;margin-top:6px}
+.claim .vs b{color:var(--s2)}
+.matrix{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:6px;font-size:13.5px}
+.matrix .c{border-radius:10px;padding:8px;min-height:74px;background:var(--soft)}
+.matrix .c span{display:block;font-weight:600;line-height:1.3;margin-bottom:3px}
+.matrix .ax{font-size:12.5px;color:var(--mut);font-weight:600;display:flex;align-items:center;justify-content:center;text-align:center}
+.card{border:1px solid var(--rule);border-radius:14px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.card img{width:100%;height:190px;object-fit:cover;object-position:top;cursor:zoom-in;background:#fff;border-bottom:1px solid var(--rule)}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tag{display:inline-block;font:600 12.5px ui-monospace,Menlo,monospace;padding:2px 7px;border-radius:5px;background:var(--soft);color:var(--ink);white-space:nowrap}
+.btn{font:inherit;font-size:14px;font-weight:600;min-height:40px;padding:8px 14px;border:0;border-radius:999px;background:var(--ink);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;align-self:flex-start}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.s{min-height:34px;padding:5px 12px;font-size:13.5px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.caps{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.caps figure{margin:0;cursor:zoom-in}
+.caps img{width:100%;height:118px;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--rule)}
+.caps figcaption{font-size:13px;color:var(--mut);margin-top:4px}
+/* anticipar */
+.speet{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.speet div{border-radius:12px;padding:14px;background:#f4edf8}
+.speet b{display:block;font:700 34px/1 "Space Grotesk";color:var(--s3)}
+.speet h4{margin-top:4px}
+.speet p{font-size:14px;margin:0}
+.ice{display:flex;flex-direction:column;align-items:center;gap:5px}
+.ice div{color:#fff;text-align:center;padding:10px 14px;clip-path:polygon(7% 0,93% 0,100% 100%,0 100%)}
+.ice b{display:block;font:700 16px "Space Grotesk"}
+.ice span{font-size:14px}
+.quad{display:grid;grid-template-columns:2em repeat(2,minmax(0,1fr));grid-template-rows:auto repeat(2,minmax(0,1fr));gap:8px}
+.quad .q{border-radius:12px;padding:14px;border:2px solid transparent}
+.quad .q h4{font-size:16px}
+.quad .q p{font-size:14px;margin:0}
+.quad .ax{font-size:13px;font-weight:600;color:var(--mut);text-align:center;align-self:center}
+.quad .ax.v{writing-mode:vertical-rl;transform:rotate(180deg)}
+.road{display:grid;grid-template-columns:7.5em repeat(5,minmax(0,1fr));gap:6px;font-size:14px}
+.road .y{background:var(--s3);color:#fff;text-align:center;font:700 16px "Space Grotesk";padding:8px;border-radius:8px}
+.road .y.now{background:var(--coral)}
+.road .l{font-weight:700;align-self:center}
+.road .c{border-radius:8px;padding:8px;text-align:center;display:flex;align-items:center;justify-content:center;line-height:1.3}
+.trl{display:flex;flex-direction:column-reverse;gap:4px}
+.trl div{display:grid;grid-template-columns:2.2em 1fr;gap:8px;align-items:center;padding:6px 10px;border-radius:8px;background:var(--soft);font-size:14px;color:var(--mut)}
+.trl div b{font:700 18px "Space Grotesk"}
+.trl .done{background:#dff2e7;color:var(--ink)}
+.trl .now{background:var(--coral);color:#fff;font-weight:700}
+.stack3 div{display:grid;grid-template-columns:10em minmax(0,1fr);gap:10px;padding:9px 12px;border-radius:10px;margin-bottom:5px;font-size:14px;align-items:center}
+.stack3 b{font-family:"Space Grotesk"}
+/* diseñar */
+.arch{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2.4fr) minmax(0,1.5fr) minmax(0,.9fr) minmax(0,.9fr);gap:10px;align-items:stretch}
+.arch>div{border-radius:12px;padding:12px;font-size:14px;display:flex;flex-direction:column;justify-content:center;gap:6px;text-align:center}
+.arch .sup{border:2.5px dashed var(--s4);background:#fff6ee;text-align:left}
+.arch .sup h4{color:var(--s4)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.steps span{background:var(--s4);color:#fff;border-radius:8px;padding:8px;font-weight:600;text-align:center;font-size:13.5px}
+.arch .nat{border:2px solid var(--s1);background:#eef3fc}
+.arch .gr{border:2px solid #b8c4c9;background:#fff}
+.loop{text-align:center;font-size:13.5px;color:var(--s1);font-weight:600;margin:8px 0 0;border-top:2px dotted var(--s1);padding-top:6px}
+.acc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px}
+.acc div{border-radius:10px;background:#e3f4f2;padding:10px;text-align:center;font-size:13.5px}
+.acc b{display:block;color:var(--s2);font-family:"Space Grotesk";font-size:17px}
+.modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.mode{border-radius:14px;padding:16px;color:#fff}
+.tl{position:relative;height:56px;border-radius:10px;overflow:hidden;display:flex;font-size:13.5px;font-weight:600;color:#fff}
+.tl div{display:flex;align-items:center;justify-content:center;text-align:center}
+.tl .cut{position:absolute;top:0;bottom:0;background:repeating-linear-gradient(45deg,rgb(0 0 0/.45) 0 6px,rgb(0 0 0/.2) 6px 12px);display:flex;align-items:center;justify-content:center}
+.ticks{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mut);margin-top:4px}
+.duel{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.duel .box h4{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.duel .box h4 em{font-style:normal;font:700 15px Inter;white-space:nowrap}
+.pair{display:grid;grid-template-columns:5.6em minmax(0,1fr) 4.4em;gap:8px;align-items:center;font-size:14px;margin:6px 0}
+.pair .t{height:16px;border-radius:4px;background:var(--soft)}
+.pair .t i{display:block;height:100%;border-radius:4px}
+.pair b{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.lean{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.lean div{border-radius:12px;padding:12px;border:2px solid;background:#fff}
+.lean b{font:700 22px "Space Grotesk";display:block}
+.lean em{font-style:normal;font-weight:700;font-size:14px}
+.chev{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.chev div{padding:10px 18px 10px 22px;color:#fff;font-size:13.5px;clip-path:polygon(0 0,90% 0,100% 50%,90% 100%,0 100%,10% 50%)}
+.chev b{display:block;font:700 15px "Space Grotesk"}
+/* viabilidad */
+.fig{position:relative;min-height:320px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.tor .r{display:grid;grid-template-columns:11em minmax(0,1fr) minmax(0,1fr) 9.5em;gap:0 8px;align-items:center;margin:5px 0;font-size:14px}
+.tor .n,.tor .p{height:20px;display:flex}
+.tor .n{justify-content:flex-end;border-right:2px solid var(--ink)}
+.tor .n i,.tor .p i{display:block;height:100%}
+.tor .n i{background:var(--bad);border-radius:5px 0 0 5px}
+.tor .p i{background:var(--s5);border-radius:0 5px 5px 0}
+.tor b{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:13.5px}
+.tor .r.ref span{font-weight:700}
+.cost{display:flex;height:34px;border-radius:8px;overflow:hidden;margin:6px 0 4px}
+.cost i{display:block;height:100%}
+.leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13.5px}
+.leg span{display:flex;align-items:center;gap:6px;white-space:nowrap}
+.leg i{width:11px;height:11px;border-radius:3px;display:inline-block}
+.ods{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.ods>div{border-radius:14px;padding:14px;color:#fff;display:flex;flex-direction:column;gap:8px}
+.ods .n{font:700 30px/1 "Space Grotesk"}
+.ods ul{list-style:none;margin:0;padding:0;font-size:13.5px;display:flex;flex-direction:column;gap:6px}
+.ods li{background:rgb(255 255 255/.16);border-radius:8px;padding:6px 8px}
+.ods li b{display:block}
+.dict{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.dict div{border-radius:12px;padding:12px;border-top:6px solid}
+.dict b{display:block;font:700 16px "Space Grotesk"}
+.dict em{font-style:normal;font-weight:700;font-size:14px}
+.dict p{font-size:13.5px;margin:6px 0 0}
+.reg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.reg div{border-radius:12px;padding:12px;background:var(--soft);font-size:14px}
+.reg b{display:block;font-family:"Space Grotesk";font-size:15px;margin-bottom:3px}
+.av{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.avc{border-radius:16px;padding:16px;background:#fff;border:1px solid var(--rule);display:flex;flex-direction:column;gap:8px;position:relative}
+.avc .wk{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:var(--mut)}
+.avc h4{font-size:19px}
+.avc ul{margin:0;padding-left:18px;font-size:14px;display:flex;flex-direction:column;gap:3px}
+.avc a.go{font-size:13.5px;font-weight:700;color:var(--ink)}
+.avc .bar5{height:6px;border-radius:3px}
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.five div{border-radius:12px;padding:12px;background:#fff;border:1px solid var(--rule);font-size:14px}
+.five b{display:block;font:700 16px "Space Grotesk";color:var(--coral);margin-bottom:4px}
+.oe{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.oe div{border-radius:12px;padding:12px;color:#fff;font-size:14px}
+.oe b{display:block;font:700 18px "Space Grotesk"}
+.def{display:flex;border-radius:10px;overflow:hidden;font-size:13px;font-weight:600;color:#fff;margin-top:6px}
+.def a{padding:8px 6px;text-align:center;text-decoration:none;display:flex;align-items:center;justify-content:center}
+@media(max-width:1000px){.av{grid-template-columns:repeat(2,minmax(0,1fr))}.five{grid-template-columns:repeat(3,minmax(0,1fr))}.oe{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.av,.five,.oe{grid-template-columns:minmax(0,1fr)}}
+.rub{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.rub a{text-decoration:none;border-radius:16px;padding:16px;color:#fff;display:flex;flex-direction:column;gap:6px}
+.rub b{font:700 30px/1 "Space Grotesk"}
+.rub h4{font-size:17px}
+.rub span{font-size:13.5px;opacity:.95}
+.kit{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.kit div{border-radius:14px;padding:12px;border-top:6px solid}
+.kit h4{font-size:15px;margin-bottom:8px}
+.kit p{display:flex;flex-wrap:wrap;gap:4px;margin:0}
+.kit p span{font-size:12.5px;font-weight:600;padding:3px 8px;border-radius:999px;background:var(--soft);white-space:nowrap}
+.kit p.t span{background:transparent;border:1px solid var(--rule)}
+.canvas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:auto auto auto;gap:6px;font-size:13.5px}
+.canvas div{border-radius:10px;padding:10px;background:#eaf6ef}
+.canvas b{display:block;font-family:"Space Grotesk";color:var(--s5);font-size:14.5px;margin-bottom:2px}
+@media(max-width:1000px){.rub{grid-template-columns:repeat(2,minmax(0,1fr))}.kit{grid-template-columns:repeat(2,minmax(0,1fr))}.canvas{grid-template-columns:repeat(2,minmax(0,1fr))}.canvas div{grid-area:auto!important}}
+@media(max-width:600px){.rub,.kit,.canvas{grid-template-columns:minmax(0,1fr)}}
+.cover{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-bottom:1px solid rgb(255 255 255/.25);padding-bottom:16px}
+.crest{display:flex;flex-direction:column;gap:2px;font-size:14px;color:#cfe3e6}
+.crest b{font:700 26px "Space Grotesk";color:#fff;letter-spacing:.02em}
+.crest.r{text-align:right;align-items:flex-end}
+.team2{display:grid;grid-template-columns:repeat(2,minmax(0,max-content));gap:18px 48px;background:rgb(6 50 58/.7);border:1px solid rgb(255 255 255/.2);border-radius:14px;padding:16px 20px;align-self:start;max-width:760px}
+.team2 .lab{display:block;font-size:12.5px;font-weight:700;color:var(--coral);margin-top:6px}
+.team2 ul{margin:4px 0 0;padding:0;list-style:none;font:600 17px/1.5 Inter}
+.team2 p{margin:0;font-weight:600}
+.doc h2{font-size:28px;margin-bottom:6px}.doc h3{font-size:18px;margin:16px 0 6px;color:var(--s2)}.doc table{margin:6px 0}.doc .meta{font-size:13.5px;color:var(--mut)}
+.doc .part{display:flex;gap:10px;align-items:baseline}.doc .part b{font:700 13px Inter;background:var(--s2);color:#fff;border-radius:50%;width:22px;height:22px;display:inline-grid;place-items:center;flex:none}
+@media(max-width:600px){.crest.r{text-align:left;align-items:flex-start}.team2{grid-template-columns:minmax(0,1fr)}}
+/* dashboard */
+.dash{background:var(--night);color:#fff}
+.dash .box{background:var(--night2);border-color:rgb(255 255 255/.12);color:#fff}
+.dash .bars .t,.dash .pair .t{background:rgb(255 255 255/.1)}
+.dash .mut{color:#b9d0d4}
+.dash table td,.dash table th{border-color:rgb(255 255 255/.15)}
+.dash .kpis div{background:var(--night2)}
+select,input[type=search]{font:inherit;font-size:16px;min-height:42px;padding:6px 12px;border:1.5px solid currentColor;border-radius:10px;background:transparent;color:inherit}
+select option{color:#10202a}
+input[type=search]{width:min(100%,360px)}
+label{font-size:14px;font-weight:600}
+.seg{display:inline-flex;border:1.5px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;font-size:14px;font-weight:600;background:transparent;color:inherit;border:0;padding:8px 14px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--coral);color:#1b0d0a}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{border-bottom:1px solid var(--rule);padding:8px 8px;text-align:left;vertical-align:top}
+th{font-weight:700;font-size:13.5px}
+.tw{overflow-x:auto}
+/* IA */
+.tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.tool{border-radius:14px;padding:16px;border:1px solid var(--rule);display:flex;flex-direction:column;gap:8px}
+.tool .flow{display:grid;gap:4px;font-size:13.5px}
+.tool .flow span{background:var(--soft);border-radius:8px;padding:6px 8px}
+.tool .flow b{font-size:12.5px;color:var(--mut);display:block}
+details{border:1px solid var(--rule);border-radius:12px;padding:12px 16px;margin:8px 0}
+summary{cursor:pointer;font-weight:700}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13.5px/1.55 ui-monospace,Menlo,Consolas,monospace;background:var(--soft);border-radius:10px;padding:12px;margin:10px 0 0;max-height:420px;overflow:auto}
+.sha{font:12.5px ui-monospace,Menlo,monospace;color:var(--mut)}
+td.n,th.n{text-align:right;white-space:nowrap}
+.refs p{padding-left:2em;text-indent:-2em;font-size:14.5px;max-width:none;overflow-wrap:anywhere}
+footer{background:var(--night);color:#cfe3e6;font-size:14px}
+dialog{border:0;padding:0;max-width:min(1100px,96vw);width:96vw;border-radius:14px;overflow:hidden}
+dialog::backdrop{background:rgb(3 20 24/.82)}
+dialog .bar{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:10px 14px;border-bottom:1px solid var(--rule);flex-wrap:wrap}
+dialog .img{max-height:80vh;overflow:auto;background:#fff}
+dialog .img img{display:block;width:100%;height:auto}
+#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:8px 14px;border-radius:999px;font-size:14px;display:none;z-index:20}
+@media(max-width:1000px){.ch .w{grid-template-columns:auto minmax(0,1fr)}.ch .w>.chipsbox{grid-column:1/-1}.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.ods,.dict{grid-template-columns:repeat(3,minmax(0,1fr))}.speet{grid-template-columns:repeat(3,minmax(0,1fr))}.arch{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.arch .sup{grid-column:1/-1;order:-1}}
+@media(max-width:760px){.g2,.g3{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:minmax(0,1fr)}.route:before{left:28px;right:auto;top:8px;bottom:8px;width:4px;height:auto;background:linear-gradient(180deg,var(--s1),var(--s2),var(--s3),var(--s4),var(--s5))}.st{display:grid;grid-template-columns:60px minmax(0,1fr);gap:2px 14px}.st .dot{grid-row:span 3}.lean{grid-template-columns:repeat(2,minmax(0,1fr))}.chev{grid-template-columns:minmax(0,1fr)}.chev div{clip-path:none;border-radius:8px}.reg{grid-template-columns:minmax(0,1fr)}.road{grid-template-columns:5.5em repeat(5,minmax(7.5em,1fr));overflow-x:auto}.roadw{overflow-x:auto}.acc{grid-template-columns:repeat(2,minmax(0,1fr))}.modes{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.ods,.dict,.speet{grid-template-columns:minmax(0,1fr)}.tools{grid-template-columns:minmax(0,1fr)}.arch{grid-template-columns:minmax(0,1fr)}.tor .r{grid-template-columns:7.5em minmax(0,1fr) minmax(0,1fr);}.tor .r b{grid-column:2/-1;font-size:12.5px}.bars .r{grid-template-columns:var(--lws,6.5em) minmax(0,1fr) 3.6em}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;font-weight:700;color:var(--mut)}.stack td:empty{display:none}.matrix{font-size:12.5px}}
+@media(prefers-reduced-motion:no-preference){.sat{animation:orbit 14s ease-in-out infinite alternate}@keyframes orbit{from{transform:translateX(-40px)}to{transform:translateX(40px)}}.pulse{animation:pulse 2.4s ease-out infinite}@keyframes pulse{0%{opacity:.9}100%{opacity:0}}}
+
+dialog#dd{max-width:min(980px,96vw)}
+#ddb.pzw{padding:0!important;max-height:86vh!important;background:#f5f7f9}
+.pz-cov{position:relative;overflow:hidden;background:linear-gradient(130deg,var(--c),var(--c2));color:#fff;padding:26px 34px 28px}
+.pz-orn{position:absolute;right:-30px;top:-30px;width:260px;height:260px}
+.pz-top{display:flex;justify-content:space-between;font:600 11.5px "Space Grotesk";letter-spacing:.12em;opacity:.85;position:relative}
+.pz-kind{margin-top:22px;font:600 14px "Space Grotesk";display:flex;gap:10px;align-items:center;flex-wrap:wrap;position:relative}
+.pz-code{background:#fff;color:var(--c2);border-radius:6px;padding:3px 9px;font-size:12.5px;letter-spacing:.04em}
+.pz-cov h1{font:700 clamp(26px,3.6vw,38px)/1.1 "Space Grotesk";margin:12px 0 10px;max-width:22em;position:relative}
+.pz-lead{font-size:16.5px;max-width:44em;margin:0 0 14px;opacity:.95;position:relative}
+.pz-meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13.5px;opacity:.9;position:relative}
+.pz-meta span:before{content:"●";margin-right:6px;font-size:8px;vertical-align:2px;opacity:.7}
+.pz-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;position:relative}
+.pz-chips span{border:1.5px solid rgb(255 255 255/.55);border-radius:99px;padding:3px 11px;font:600 12.5px "Space Grotesk"}
+.pz-body{padding:24px 34px 30px;color:#18252b;font-size:15px;line-height:1.55}
+.pz-body p{margin:0 0 10px}
+.pz-kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:-44px 0 8px;position:relative}
+.pz-kp div{background:#fff;border-radius:12px;padding:12px 14px;box-shadow:0 6px 18px rgb(6 50 58/.12);border-bottom:4px solid var(--c)}
+.pz-kp b{display:block;font:700 30px/1 "Space Grotesk";color:var(--c)}.pz-kp span{font-size:13px;color:#4a5961}
+.pz-h{display:flex;align-items:center;gap:12px;font:700 20px "Space Grotesk";margin:26px 0 12px;color:#0c2a31}
+.pz-h b{width:32px;height:32px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-size:15px;flex:none}
+.pz-g2{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}.pz-g3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.pz-g4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.pz-card{--c:#2f6fd0;background:#fff;border-radius:12px;padding:12px 14px;border-top:5px solid var(--c);box-shadow:0 2px 8px rgb(6 50 58/.06)}
+.pz-card h4{margin:0 0 6px;font:700 15px "Space Grotesk";color:var(--c)}.pz-card h4 small{float:right;color:#7a868d;font-weight:600}.pz-card p{font-size:14px;margin:0}
+.pz-fcv{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.pz-fcv div{background:#fff;border-radius:12px;padding:12px;position:relative;box-shadow:0 2px 8px rgb(6 50 58/.06)}
+.pz-fcv small{color:#7a868d;font:600 11.5px "Space Grotesk"}.pz-fcv h4{margin:2px 0 4px;font:700 15px "Space Grotesk"}.pz-fcv p{font-size:13px;color:#4a5961;margin:0}
+.pz-pill{display:inline-block;border-radius:99px;padding:2px 9px;font:700 11px "Space Grotesk";color:#fff;background:#e2483a}.pz-pill.md{background:#e8a21e}
+.pz-fcv .pz-pill{position:absolute;right:10px;top:10px}
+.pz-flow{display:grid;gap:8px}
+.pz-flow div{display:grid;grid-template-columns:70px 1.1fr 2fr 1.4fr;gap:12px;align-items:center;background:#fff;border-radius:10px;padding:10px 12px}
+.pz-flow b{font:700 13px "Space Grotesk";color:#fff;background:#2f6fd0;border-radius:6px;padding:4px 6px;text-align:center}
+.pz-flow .k{font:700 14.5px "Space Grotesk"}.pz-flow .q{font-size:14px;color:#33434b}.pz-flow .d{font-size:13.5px;font-weight:600;color:#0f9a8f}.pz-flow .d:before{content:"→ "}
+.pz-src{list-style:none;margin:0;padding:0;font-size:14px}.pz-src li{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px dashed #dfe5e8}.pz-src li span{font-size:12px;color:#7a868d}
+.pz-q{display:grid;gap:8px}.pz-q div{display:grid;grid-template-columns:44px 150px 1fr;gap:10px;align-items:center;background:#0c2a31;color:#e7f2f4;border-radius:10px;padding:9px 12px}
+.pz-q b{font:700 14px "Space Grotesk";color:#ffb3a7}.pz-q span{font-size:13px;font-weight:600}.pz-q code{font:12.5px/1.45 ui-monospace,Menlo,monospace;color:#bfe3ea;word-break:break-word}
+.pz-call{background:#fff;border-left:6px solid var(--c);border-radius:0 12px 12px 0;padding:12px 16px;margin:14px 0}
+.pz-call span{font:700 12px "Space Grotesk";text-transform:uppercase;letter-spacing:.08em;color:var(--c)}.pz-call p{margin:4px 0 0!important;font-size:14.5px}
+.pz-roles{display:grid;gap:6px}.pz-roles div{display:flex;gap:10px;align-items:center;background:#fff;border-radius:10px;padding:8px 10px}
+.pz-roles b{width:38px;height:38px;border-radius:10px;background:#06323a;color:#fff;display:grid;place-items:center;font:700 14px "Space Grotesk";flex:none}.pz-roles span{font-size:13px;color:#4a5961}.pz-roles strong{display:block;color:#18252b;font-size:14px}
+.pz-mini{font:700 12px "Space Grotesk"!important;text-transform:uppercase;letter-spacing:.08em;color:#5b6b73;margin:0 0 8px!important}
+.pz-bars{display:grid;gap:7px}.pz-bars div{display:grid;grid-template-columns:minmax(90px,38%) 1fr 56px;gap:10px;align-items:center;font-size:13.5px}
+.pz-bars i{height:14px;background:#e6ecef;border-radius:99px;overflow:hidden}.pz-bars em{display:block;height:100%;background:var(--c);border-radius:99px}
+.pz-bars b{font:700 14px "Space Grotesk";text-align:right}
+.pz-note{font-size:12.5px!important;color:#6b7a82}
+.pz-gauge{background:#fff;border-radius:14px;padding:18px;text-align:center;border:3px solid var(--c)}.pz-gauge b{font:700 54px/1 "Space Grotesk";color:var(--c)}.pz-gauge small{font-size:22px;color:#7a868d}.pz-gauge span{display:block;margin-top:6px;font:700 14px "Space Grotesk";color:var(--c);text-transform:uppercase;letter-spacing:.1em}
+.pz-find div{background:linear-gradient(120deg,#eaf1fc,#fff);border-radius:14px;padding:16px 18px;border:1px solid #cfdcf3}.pz-find small{font:600 12px "Space Grotesk";color:#2f6fd0}.pz-find h4{font:700 18px "Space Grotesk";margin:4px 0 6px}
+.pz-big{background:#fff;border-radius:14px;padding:16px;border-left:8px solid var(--c)}.pz-big b{display:block;font:700 42px/1 "Space Grotesk";color:var(--c)}.pz-big span{font-size:14px;color:#33434b}
+.pz-fig{margin:0;background:#fff;border-radius:12px;padding:8px}.pz-fig img{width:100%;border-radius:8px;display:block}.pz-fig figcaption{font-size:12px;color:#6b7a82;margin-top:6px}
+.pz-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.pz-steps div{background:#fff;border-radius:12px;padding:14px;position:relative}.pz-steps b{font:700 34px/1 "Space Grotesk";color:#2f6fd0;opacity:.35}.pz-steps h4{margin:4px 0;font:700 16px "Space Grotesk"}.pz-steps p{font-size:13.5px;margin:0}
+.pz-refs{margin-top:26px;border-top:2px solid #dfe5e8;padding-top:12px}.pz-refs h4{font:700 13px "Space Grotesk";text-transform:uppercase;letter-spacing:.08em;color:#5b6b73;margin:0 0 8px}.pz-refs p{font-size:12.5px!important;padding-left:2em;text-indent:-2em;margin:0 0 5px!important;color:#33434b;word-break:break-word}
+.pz-foot{background:var(--c);color:#fff;font:600 12px "Space Grotesk";letter-spacing:.06em;padding:10px 34px}
+.pz-duel{display:grid;gap:6px}.pz-duel div{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:8px;align-items:center;background:#fff;border-radius:10px;padding:8px 12px}
+.pz-duel span{font-weight:600;font-size:14px}.pz-duel small{display:block;font-weight:400;font-size:12px;color:#7a868d}.pz-duel em{font-style:normal;font-size:12px;border-radius:8px;padding:5px 9px;text-align:center}.pz-duel em b{display:block;font:700 18px "Space Grotesk"}
+.pz-duel .n{background:#eef1f3;color:#4a5961}.pz-duel .v{background:#fff;color:#0c2a31;box-shadow:inset 0 0 0 2px #0f9a8f}
+.pz-agenda{display:grid;gap:6px;margin-top:8px}.pz-agenda div{display:grid;grid-template-columns:64px 1fr 1.6fr;gap:10px;align-items:center;background:#fff;border-radius:10px;padding:9px 12px;font-size:14px}.pz-agenda b{font-family:"Space Grotesk"}
+.pz-sem{display:grid;gap:8px}.pz-sem div{background:#fff;border-radius:10px;padding:10px 14px;display:flex;justify-content:space-between;font:700 16px "Space Grotesk"}.pz-sem div b{font:600 13px Inter;color:#7a868d}.pz-sem .on{background:#e2483a;color:#fff}.pz-sem .on b{color:#ffd9d4}
+.pz-check{list-style:none;padding:0;margin:0;display:grid;gap:6px}.pz-check li{background:#fff;border-radius:10px;padding:9px 12px 9px 40px;position:relative;font-size:14.5px}.pz-check li:before{content:"✓";position:absolute;left:12px;top:8px;width:20px;height:20px;border-radius:50%;background:#ff6f59;color:#fff;font-size:12px;display:grid;place-items:center}
+.pz-gl{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.pz-gl span{background:#fff;border-radius:99px;padding:4px 12px;font-size:12.5px}.pz-gl b{color:#e2483a}
+.pz-vs{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:14px;overflow:hidden;margin-bottom:14px}.pz-vs div{padding:14px 18px;color:#fff}.pz-vs .a{background:#f3a364}.pz-vs .b{background:#e8771e}.pz-vs h4{margin:0;font:700 20px "Space Grotesk"}.pz-vs small{opacity:.9}.pz-vs p{margin:6px 0 0!important;font-weight:600}
+.pz-plus{color:#23955a;font-weight:800;margin-right:4px}.pz-minus{color:#e2483a;font-weight:800;margin-right:6px}.pz-dec{margin-top:8px!important;font-weight:600;color:#a04a0c}
+.pz-stack{display:grid;gap:4px}.pz-stack div{display:grid;grid-template-columns:1fr 1.3fr 1.5fr;gap:10px;align-items:center;background:#fff;border-left:8px solid var(--c);border-radius:8px;padding:8px 12px;font-size:13.5px}.pz-stack span{font:700 13.5px "Space Grotesk";color:var(--c)}.pz-stack em{font-style:normal;color:#4a5961}
+@media(max-width:760px){.pz-g2,.pz-g3,.pz-g4,.pz-steps{grid-template-columns:1fr}.pz-flow div,.pz-q div,.pz-stack div,.pz-agenda div{grid-template-columns:1fr}.pz-body{padding:20px}.pz-cov{padding:22px 20px}}
+.pc{all:unset;cursor:pointer;display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 4px 14px rgb(6 50 58/.1);transition:transform .15s,box-shadow .15s}
+.pc:hover,.pc:focus-visible{transform:translateY(-3px);box-shadow:0 10px 24px rgb(6 50 58/.18)}.pc:focus-visible{outline:3px solid var(--coral)}
+.pc-top{background:linear-gradient(130deg,var(--c),var(--c2));color:#fff;padding:14px 16px 16px;min-height:104px;display:flex;flex-direction:column;gap:4px;position:relative}
+.pc-code{font:700 11.5px "Space Grotesk";letter-spacing:.08em;opacity:.9}.pc-t{font:700 20px/1.15 "Space Grotesk"}.pc-d{font-size:13px;opacity:.9;margin-top:auto}
+.pc-b{padding:12px 16px 14px;display:flex;flex-direction:column;gap:10px;flex:1}.pc-ch{display:flex;flex-wrap:wrap;gap:5px}.pc-ch i{font-style:normal;font-size:12px;background:#eef2f4;border-radius:99px;padding:3px 9px;color:#33434b}
+.pc-go{margin-top:auto;font:700 13.5px "Space Grotesk";color:var(--c)}
+
+.avp{all:unset;cursor:pointer;border-radius:18px;overflow:hidden;background:linear-gradient(150deg,var(--c),var(--c2));color:#fff;padding:18px;display:flex;flex-direction:column;gap:10px;min-height:210px;box-shadow:0 6px 18px rgb(6 50 58/.15);transition:transform .15s}
+.avp:hover,.avp:focus-visible{transform:translateY(-4px)}.avp:focus-visible{outline:3px solid #fff;outline-offset:-6px}
+.avp-t{display:flex;justify-content:space-between;align-items:flex-start}.avp-t b{font:700 52px/0.9 "Space Grotesk"}.avp-t span{font:600 12.5px "Space Grotesk";opacity:.9}
+.avp strong{font:700 21px/1.15 "Space Grotesk"}.avp-l{display:flex;flex-wrap:wrap;gap:5px}.avp-l i{font-style:normal;font-size:12px;border:1.5px solid rgb(255 255 255/.5);border-radius:99px;padding:2px 9px}
+.avp-go{margin-top:auto;font:700 14px "Space Grotesk"}
+@media(max-width:820px){.av{grid-template-columns:1fr 1fr}}
+.pz-five{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.pz-five div{background:#fff;border-radius:12px;padding:12px;border-top:5px solid #2f6fd0}.pz-five b{font:700 26px/1 "Space Grotesk";color:#2f6fd0;opacity:.4}.pz-five h4{margin:4px 0;font:700 15px "Space Grotesk"}.pz-five p{font-size:13.5px;margin:0}
+.pz-ods{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.pz-ods div{color:#fff;border-radius:10px;padding:12px;font-size:13.5px}.pz-ods b{display:block;font:700 18px "Space Grotesk"}
+.pz-arch{display:grid;grid-template-columns:repeat(4,1fr);gap:0}.pz-arch div{background:#fff;padding:14px 26px 14px 18px;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%);border-top:4px solid #e8771e}.pz-arch div:first-child{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%)}
+.pz-arch small{font:700 12px "Space Grotesk";color:#e8771e;text-transform:uppercase}.pz-arch b{display:block;font:700 16px "Space Grotesk";margin:3px 0}.pz-arch span{font-size:13px;color:#4a5961}
+.pz-link{text-decoration:none;color:inherit;display:block}.pz-link:hover{box-shadow:0 6px 16px rgb(6 50 58/.15)}
+.pz-time{display:grid;grid-template-columns:3fr 5fr 4fr 3fr;gap:6px}.pz-time a{background:var(--c);color:#fff;border-radius:12px;padding:14px;text-decoration:none;display:flex;flex-direction:column;gap:4px}.pz-time b{font:700 24px "Space Grotesk"}.pz-time strong{font:700 15px "Space Grotesk"}.pz-time span{font-size:13px;opacity:.9}
+.pz-qa{display:grid;gap:6px}.pz-qa details{background:#fff;border-radius:10px;padding:10px 14px}.pz-qa summary{cursor:pointer;font:700 15px "Space Grotesk";color:#0c2a31}.pz-qa summary::marker{color:#ff6f59}.pz-qa p{margin:8px 0 2px!important;font-size:14.5px}
+@media(max-width:760px){.pz-five,.pz-ods,.pz-arch,.pz-time{grid-template-columns:1fr}.pz-arch div{clip-path:none!important}}
+
+.pz-oe{display:grid;gap:8px}.pz-oe a{display:grid;grid-template-columns:64px 1fr 1.6fr 1.6fr;gap:12px;align-items:center;background:#fff;border-left:8px solid var(--c);border-radius:10px;padding:12px 14px;text-decoration:none;color:#18252b}
+.pz-oe b{font:700 20px "Space Grotesk";color:var(--c)}.pz-oe .n{font:700 15px "Space Grotesk"}.pz-oe .h{font-size:13.5px;color:#33434b}.pz-oe .d{font-size:13.5px;font-weight:600;color:var(--c)}
+@media(max-width:760px){.pz-oe a{grid-template-columns:1fr}}
+
+.dh{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}.dk{font:700 12px "Space Grotesk";letter-spacing:.1em;color:#ff8a75}
+.dfil{display:flex;align-items:center;gap:10px}.dl{font-size:13px;color:#b9d0d4}
+.dkp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:20px 0}
+.dkp div{background:var(--night2);border-radius:12px;padding:12px 14px;border-top:4px solid var(--c);display:flex;flex-direction:column;gap:2px}
+.dkp small{font:600 11px "Space Grotesk";color:var(--c);letter-spacing:.04em}.dkp b{font:700 26px/1.1 "Space Grotesk"}.dkp span{font-size:13.5px;font-weight:600}.dkp em{font-style:normal;font-size:12px;color:#b9d0d4}.dkp i{font-style:normal;font-size:11px;color:#7f9ea4;margin-top:auto}
+.dgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.dgrid .wide{grid-column:1/-1}.dgrid .box[hidden]{display:none}
+.bh{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}.bh h3{margin:0}
+.dash select{background:#0b3d46;color:#fff;border:1px solid rgb(255 255 255/.3);border-radius:8px;padding:6px 10px;font:inherit;font-size:14px}
+.seg.sm button{padding:5px 11px;min-height:32px;font-size:13px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.dsrc{display:flex;align-items:center;gap:8px;margin-bottom:8px}.dsrc span{flex:1;background:rgb(255 255 255/.08);border-radius:10px;padding:8px 10px}.dsrc small{display:block;font-size:12px;color:#b9d0d4}.dsrc b{font:700 24px "Space Grotesk"}.dsrc i{font-style:normal;font-weight:700;color:#b9d0d4}
+.dfr{display:flex;justify-content:center;margin-bottom:5px}.dfr div{border-radius:8px;padding:6px 10px;color:#06323a;display:flex;gap:10px;align-items:baseline;justify-content:center}.dfr b{font:700 20px "Space Grotesk"}.dfr span{font-size:13px;font-weight:600}
+.dcol{display:flex;gap:18px;align-items:flex-end;height:170px;padding:0 8px}.dcol div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}.dcol i{display:block;width:70%;background:#6fa3ff;border-radius:8px 8px 0 0}.dcol b{font:700 18px "Space Grotesk";margin-bottom:4px}.dcol span{font-size:13px;color:#b9d0d4;margin-top:6px}
+.dduo{display:grid;grid-template-columns:34px 1fr;gap:4px 10px;margin-bottom:10px}.dduo span{grid-row:span 2;font:700 15px "Space Grotesk";align-self:center}.dduo div{position:relative;height:24px;background:rgb(255 255 255/.07);border-radius:6px;overflow:hidden}.dduo i{position:absolute;left:0;top:0;bottom:0;border-radius:6px}.dduo i.n{background:#6c8790}.dduo i.v{background:#ffa45c}.dduo em{position:relative;font-style:normal;font-size:12.5px;padding-left:8px;line-height:24px;font-weight:600}
+.trlb{background:#ffa45c;color:#06323a;border-radius:99px;padding:3px 12px;font:700 13px "Space Grotesk"}
+.dgate{display:grid;gap:6px;grid-template-columns:repeat(5,minmax(0,1fr))}.dgate div{display:flex;flex-direction:column;gap:4px;background:rgb(255 255 255/.06);border-radius:10px;padding:8px 10px}.dgate b{font:700 15px "Space Grotesk";color:#c9a6e0}.dgate strong{font-size:14px}.dgate span{font-size:12.5px;color:#b9d0d4}.dgate em{align-self:flex-start;margin-top:auto;font-style:normal;font-size:12px;border:1px solid rgb(255 255 255/.3);border-radius:99px;padding:2px 9px}.dgate .ok em{background:#5fd49a;color:#06323a;border-color:#5fd49a}
+.dflu{display:flex;gap:14px;align-items:flex-end}.dflu>div{flex:1;text-align:center}.dflu .col{position:relative}.dflu .col i{position:absolute;left:18%;right:18%;border-radius:4px}.dflu i.neg{background:#ff8a75}.dflu i.pos{background:#5fd49a}.dflu hr{position:absolute;left:0;right:0;margin:0;border:0;border-top:1px dashed rgb(255 255 255/.4)}.dflu .v{font:700 13px "Space Grotesk"}.dflu .v.neg{color:#ff8a75}.dflu .v.pos{color:#5fd49a}.dflu small{font-size:12px;color:#b9d0d4}
+.dsr{display:grid;grid-template-columns:9.5em 1fr 1fr 4.5em;gap:6px;align-items:center;font-size:12.5px;margin-bottom:4px}.dsr .n{display:flex;justify-content:flex-end}.dsr .n i{background:#ff8a75;height:12px;border-radius:3px 0 0 3px;display:block}.dsr .p i{background:#5fd49a;height:12px;border-radius:0 3px 3px 0;display:block}.dsr b{text-align:right;font-family:"Space Grotesk"}.dsr.ref span,.dsr.ref b{color:#ffd36b;font-weight:700}
+.dtab td{font-size:14px}
+.dfoot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:14px;font-size:13px;color:#b9d0d4}.dfoot a{color:#9fd8e0}
+@media(max-width:820px){.dgate{grid-template-columns:1fr}.dkp{grid-template-columns:repeat(2,minmax(0,1fr))}.dgrid{grid-template-columns:1fr}.dsr{grid-template-columns:7em 1fr 1fr 4em}}
+.lkb{display:flex;flex-direction:column;background:#ff6f59;color:#1b0d0a;border-radius:12px;padding:9px 16px;text-decoration:none;margin-right:14px}.lkb b{font:700 15px "Space Grotesk"}.lkb span{font-size:12px}.lkb:hover{background:#ff8a75}.dfil{flex-wrap:wrap;row-gap:10px}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;const t=c.closest('table');c.dataset.l=(t.tHead||t).rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav class="top" aria-label="Secciones"><div class="scroll">
+<a href="#inicio">RuralLink</a><a href="#avances">Avances</a><a href="#e1"><i style="background:var(--s1)"></i>Vigilar</a><a href="#e2"><i style="background:var(--s2)"></i>Patentes</a><a href="#e3"><i style="background:var(--s3)"></i>Anticipar</a><a href="#e4"><i style="background:var(--s4)"></i>Diseñar y probar</a><a href="#e5"><i style="background:var(--s5)"></i>Viabilidad</a><a href="#productos">Productos OVTT</a><a href="#dashboard">Dashboard</a><a href="#ia">Human+AI</a><a href="#evidencias">Evidencias</a><a href="#referencias">Referencias</a>
+</div></nav>
+
+<header class="hero" id="inicio">
+<svg class="scene" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04252b"/><stop offset=".7" stop-color="#0a4a54"/><stop offset="1" stop-color="#136a70"/></linearGradient>
+<linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e5a62"/><stop offset="1" stop-color="#0a434b"/></linearGradient>
+<linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#08373f"/><stop offset="1" stop-color="#062a30"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd8a8" stop-opacity=".9"/><stop offset="1" stop-color="#ffd8a8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1440" height="760" fill="url(#sky)"/>
+<g fill="#fff" id="stars"></g>
+<path d="M0 520 L140 430 L250 480 L390 360 L520 450 L640 380 L760 470 L900 340 L1040 440 L1170 370 L1300 450 L1440 400 V760 H0Z" fill="#0b4f57" opacity=".7"/>
+<path d="M0 470 L110 520 L230 440 L340 540 L470 470 L600 560 L780 450 L960 560 L1100 480 L1240 560 L1440 470 V760 H0Z" fill="url(#m1)"/>
+<path d="M880 430 L900 340 L925 400Z" fill="#e6f5c8" opacity=".55"/>
+<path d="M370 380 L390 360 L410 392Z" fill="#e6f5c8" opacity=".45"/>
+<path d="M0 640 C220 560 420 600 620 610 C820 620 1000 560 1200 590 C1320 608 1400 600 1440 590 V760 H0Z" fill="url(#m2)"/>
+<g class="sat" transform="translate(0 0)"><g transform="translate(1110 120) rotate(-18)">
+<rect x="-46" y="-9" width="36" height="18" fill="#2f6fd0" stroke="#9fc0f5"/><rect x="10" y="-9" width="36" height="18" fill="#2f6fd0" stroke="#9fc0f5"/>
+<rect x="-10" y="-12" width="20" height="24" rx="3" fill="#e6ecee"/><rect x="-10" y="4" width="20" height="8" fill="#b7c3c7"/><circle cx="0" cy="18" r="4" fill="#ff6f59"/></g></g>
+<path d="M1110 150 Q 1080 380 1040 560" stroke="#ff6f59" stroke-width="3" fill="none" stroke-dasharray="2 10" stroke-linecap="round"/>
+<circle cx="1040" cy="560" r="60" fill="url(#glow)" class="pulse"/>
+<g transform="translate(985 520)">
+<path d="M0 50 L55 10 L110 50Z" fill="#c9533f"/><path d="M55 10 L110 50 L100 50Z" fill="#8f3a2c"/>
+<rect x="10" y="48" width="90" height="56" fill="#f2efe6"/><rect x="62" y="48" width="38" height="56" fill="#d9d3c3"/>
+<rect x="20" y="60" width="32" height="24" rx="3" fill="#ffd27a"/><rect x="24" y="64" width="24" height="16" rx="2" fill="#0a454f"/><circle cx="36" cy="70" r="3" fill="#e6f5c8"/><path d="M30 79 Q36 72 42 79" fill="#e6f5c8"/>
+<rect x="70" y="68" width="18" height="36" fill="#7a5a3a"/><path d="M47 30 h16 M55 22 v16" stroke="#fff" stroke-width="5"/>
+</g>
+<g transform="translate(1210 480)"><rect x="-3" y="0" width="6" height="140" fill="#9fb4b8"/><path d="M-22 140 L0 20 L22 140" stroke="#9fb4b8" stroke-width="3" fill="none"/><path d="M-14 6 a18 18 0 0 1 28 0 M-24 -4 a30 30 0 0 1 48 0" stroke="#e6f5c8" stroke-width="3" fill="none" opacity=".8"/></g>
+<path d="M1210 520 C1150 540 1110 560 1095 575" stroke="#e6f5c8" stroke-width="2" fill="none" stroke-dasharray="6 7" opacity=".7"/>
+</svg>
+<div class="in">
+<div class="cover">
+<div class="crest"><b>UNMSM</b><span>Universidad Nacional Mayor de San Marcos</span><span>Facultad de Ingeniería Electrónica y Eléctrica</span><span>Escuela Profesional de Ingeniería de Telecomunicaciones</span></div>
+<div class="crest r"><span>Curso</span><b style="font-size:16px">Servicios e Innovación en Telecomunicaciones (183S2268)</b><span>Semestre 2026-II · Capstone Project</span></div>
+</div>
+<div>
+<h1>Rural<span>Link</span></h1>
+<p class="sub">Transmisión audiovisual adaptativa orientada a QoS y QoE para telemedicina rural</p>
+<span class="verdict">Viabilidad condicionada · TRL 3</span>
+</div>
+<div class="team2">
+<div><span class="lab">Grupo 12 · OVTT Nexus</span><ul><li>Antonella Loayza Quispe</li><li>Edgardo Franco López Heredia</li><li>Ludwin Mijael Palomino Peña</li><li>Angie Roxana Sabrera Ortiz</li></ul></div>
+<div><span class="lab">Docente</span><p>Mg. Jesús Otto Villanueva Napurí</p><span class="lab">Caso de referencia</span><p>Marcas, Castrovirreyna (Huancavelica)</p><span class="lab">Fecha</span><p>Lima, diciembre de 2026</p></div>
+</div>
+<div class="kpis">
+<div><b>67</b><span>artículos científicos consolidados</span></div>
+<div><b>344</b><span>solicitudes de patente únicas</span></div>
+<div><b>35/45</b><span>intervalos a 720p en inspección (nativo 0/45)</span></div>
+<div><b>S/ 1 117</b><span>VAN a 3 años</span></div>
+<div><b>22,6 %</b><span>TIR frente a COK 12 %</span></div>
+</div>
+</div>
+</header>
+
+<section class="band" style="padding-bottom:24px"><div class="w">
+<h2 style="font-size:clamp(26px,3vw,36px);margin-bottom:8px">La pregunta</h2>
+<p style="font-size:19px;max-width:62ch">Tener cobertura no garantiza una videoconsulta útil. ¿Qué gana y qué pierde una política que adapta el video <b>según la tarea clínica</b> frente al control nativo de WebRTC, y bajo qué condiciones sería viable al 2030?</p>
+<div class="route" style="margin-top:30px">
+<a class="fs" href="#e1"><span class="dot" style="background:var(--s1)">1</span><b>Vigilar</b><q>¿Qué se investiga?</q><em style="background:var(--s1)">67 artículos · eje WebRTC–QoE</em></a>
+<a class="fs" href="#e2"><span class="dot" style="background:var(--s2)">2</span><b>Patentes</b><q>¿Quién protege qué?</q><em style="background:var(--s2)">344 solicitudes · 3 señales</em></a>
+<a class="fs" href="#e3"><span class="dot" style="background:var(--s3)">3</span><b>Anticipar</b><q>¿Qué futuro condiciona el diseño?</q><em style="background:var(--s3)">Escenario E2 · TRL 3</em></a>
+<a class="fs" href="#e4"><span class="dot" style="background:var(--s4)">4</span><b>Diseñar y probar</b><q>¿Qué compromiso logra?</q><em style="background:var(--s4)">+ detalle, − fluidez</em></a>
+<a class="fs" href="#e5"><span class="dot" style="background:var(--s5)">5</span><b>Viabilidad</b><q>¿Es viable y sostenible?</q><em style="background:var(--s5)">VAN &gt; 0, frágil al 20 %</em></a>
+</div>
+<div class="sec"><h3>Cómo responde a la rúbrica</h3><div class="rub">
+<a href="#e1" style="background:var(--s1)"><b>25 %</b><h4>OVTT y patentes</h4><span>Boletines · alerta · Lens/WIPO · señales débiles</span></a>
+<a href="#e3" style="background:var(--s3)"><b>25 %</b><h4>Diseño técnico y prospectiva</h4><span>Arquitectura · UIT/3GPP · roadmap · TRL</span></a>
+<a href="#e5" style="background:var(--s5)"><b>25 %</b><h4>Viabilidad y ODS</h4><span>VAN/TIR a 3 años · CAPEX/OPEX · metas ODS</span></a>
+<a href="#ia" style="background:var(--night)"><b>25 %</b><h4>APA 7 y ética IA</h4><span>Referencias · bitácora Human+AI · portafolio activo</span></a>
+</div></div>
+<div class="sec"><h3>Todo lo del curso, aplicado</h3><div class="kit">
+<div style="border-color:var(--s1);background:#eef3fc"><h4>1 Vigilar</h4><p><span>Ciclo OVTT</span><span>FCV · KIT · KIQ</span><span>CRAAP</span><span>Bibliometría</span><span>Megatendencias</span></p><p class="t" style="margin-top:6px"><span>Scopus</span><span>IEEE Xplore</span><span>VOSviewer</span></p></div>
+<div style="border-color:var(--s2);background:#e6f5f3"><h4>2 Patentes</h4><p><span>Patent landscaping</span><span>Inteligencia competitiva</span><span>Matriz de actores</span><span>Human+AI</span></p><p class="t" style="margin-top:6px"><span>Lens</span><span>WIPO</span><span>NotebookLM</span><span>Perplexity</span></p></div>
+<div style="border-color:var(--s3);background:#f4edf8"><h4>3 Anticipar</h4><p><span>SPEET-LC</span><span>CLA</span><span>Escenarios 2×2</span><span>Roadmap</span><span>TRL</span></p><p class="t" style="margin-top:6px"><span>Boletines</span><span>Alerta</span><span>Dashboard</span></p></div>
+<div style="border-color:var(--s4);background:#fff3e8"><h4>4 Diseñar y probar</h4><p><span>Design Thinking</span><span>Lean Startup</span><span>MoSCoW</span><span>UIT · 3GPP</span></p><p class="t" style="margin-top:6px"><span>WebRTC</span><span>tc/netem</span><span>Python</span></p></div>
+<div style="border-color:var(--s5);background:#eaf6ef"><h4>5 Viabilidad</h4><p><span>Canvas</span><span>CAPEX/OPEX</span><span>VAN · TIR</span><span>Sensibilidad</span><span>MTC · OSIPTEL</span><span>ODS</span></p><p class="t" style="margin-top:6px"><span>Modelo financiero</span></p></div>
+</div></div>
+</div></section>
+
+<section class="band" id="avances" style="background:var(--soft)"><div class="w">
+<h2>Los cuatro avances del Capstone</h2>
+<p style="font-size:17px;margin-top:8px">Cada avance construye sobre el anterior. Aquí está la versión final de cada uno.</p>
+<div class="av" style="margin-top:20px">
+<button type="button" class="avp" data-doc="av1" style="--c:var(--s1);--c2:var(--night)"><span class="avp-t"><b>A1</b><span>Semana 13 · 5 %</span></span><strong>Problema y oportunidad</strong><span class="avp-l"><i>5 preguntas</i><i>Objetivos</i><i>ODS</i></span><span class="avp-go">Abrir avance →</span></button>
+<button type="button" class="avp" data-doc="av2" style="--c:var(--s4);--c2:var(--s5)"><span class="avp-t"><b>A2</b><span>Semana 14 · 5 %</span></span><strong>Solución y viabilidad</strong><span class="avp-l"><i>Arquitectura</i><i>VAN · TIR</i><i>Normativa</i></span><span class="avp-go">Abrir avance →</span></button>
+<button type="button" class="avp" data-doc="av3" style="--c:var(--s5);--c2:var(--night)"><span class="avp-t"><b>A3</b><span>Semana 15 · 10 %</span></span><strong>Informe final y portafolio</strong><span class="avp-l"><i>15 páginas</i><i>APA 7</i><i>Portafolio</i></span><span class="avp-go">Abrir avance →</span></button>
+<button type="button" class="avp" data-doc="av4" style="--c:var(--coral);--c2:var(--night)"><span class="avp-t"><b>A4</b><span>Semana 16 · 5 %</span></span><strong>Sustentación</strong><span class="avp-l"><i>Resultados OE1–OE4</i><i>Conclusiones</i><i>Siguientes pasos</i></span><span class="avp-go">Abrir avance →</span></button>
+</div>
+<div id="av1" class="sec">
+<h3>Avance 1: el problema en cinco preguntas</h3>
+<div class="five">
+<div><b>¿Qué ocurre?</b>Tener cobertura no garantiza una videoconsulta útil: capacidad, retardo, pérdida y energía fluctúan.</div>
+<div><b>¿Dónde?</b>Zonas rurales andinas; referencia: Marcas, Castrovirreyna (Huancavelica).</div>
+<div><b>¿A quiénes afecta?</b>Personal sanitario en un control dermatológico no crítico, sus pacientes y la IPRESS.</div>
+<div><b>¿Por qué es un problema?</b>Conversar exige fluidez e inspeccionar exige detalle; el control nativo no distingue la tarea.</div>
+<div><b>¿Por qué ahora?</b>Marcas recibió internet satelital gratuito en noviembre de 2026 y el Plan Nacional de Telesalud 2026 prioriza la atención remota.</div>
+</div>
+<p class="sec" style="font-size:18px;margin-top:24px;max-width:none"><b>Objetivo general:</b> evaluar qué compromisos de calidad presenta una política contextual sobre WebRTC frente al control nativo en redes variables, y bajo qué condiciones sería viable al 2030.</p>
+<div class="oe">
+<div style="background:var(--s1)"><b>OE1</b>Identificar información científica, patentaria, actores y señales.</div>
+<div style="background:var(--s3)"><b>OE2</b>Caracterizar sistemas, estándares y futuros.</div>
+<div style="background:var(--s4)"><b>OE3</b>Diseñar el prototipo y compararlo con el nativo.</div>
+<div style="background:var(--s5)"><b>OE4</b>Evaluar su viabilidad económica, normativa y sostenible.</div>
+</div>
+<p class="sm mut" style="margin-top:10px">ODS vinculados: 3.8 salud, 9.1 infraestructura, 10.2 inclusión, 12.5 residuos y 13.2 clima, con metas medibles en la <a href="#e5">etapa 5</a>.</p>
+</div>
+</div></section>
+
+<!-- 1 VIGILAR -->
+<section class="band ch" id="e1" style="background:var(--s1)"><div class="w">
+<span class="num">01</span>
+<div><h2>Vigilar: el eje de la literatura es WebRTC + QoE</h2></div>
+<div class="chipsbox"><p>Ciclo OVTT con 7 factores críticos y 6 preguntas clave.</p><div class="chips"><span>FCV · KIT · KIQ</span><span>IEEE Xplore</span><span>Scopus</span><span>VOSviewer</span><span>CRAAP</span><span>NotebookLM</span><span>Perplexity</span></div></div>
+</div></section>
+<section class="band"><div class="w">
+<h3>¿Con cuántos documentos nos quedamos?</h3>
+<div class="win"><span>Ventana <b>2024–2026</b></span><span>Ejecución <b>06/12/2026</b></span><span>Ecuación: <b>WebRTC</b> + congestion control · adaptive video/bitrate · QoE</span><span class="mut">Plan V1.0 proponía 2020–2026; se acotó a 2024–2026 y los antecedentes fundamentales (RFC 8836, 2021) van aparte.</span></div>
+<div class="lanes">
+<div class="lane" style="--c:var(--s1)"><h4>Ciencia</h4>
+<div class="fs"><div class="src"><span>IEEE Xplore · Q01</span><b>31</b></div><div class="src"><span>Scopus · Q02</span><b>65</b></div></div>
+<div class="fs"><b>96</b><span>encontrados</span></div>
+<div class="fs"><b>67</b><span>únicos · −28 DOI comunes · −1 duplicado</span></div>
+<div class="fs"><b>60</b><span>pertinentes tras cribado · 25 A + 35 B (7 C fuera)</span></div>
+<div class="fs last"><b>52</b><span>en el mapa VOSviewer (palabras clave de autor)</span></div>
+</div>
+<div class="lane" style="--c:var(--s2)"><h4>Patentes</h4>
+<div class="fs"><div class="src"><span>Lens · Q05</span><b>363</b><i>publicaciones = 301 solicitudes</i></div><div class="src"><span>WIPO · Q04</span><b>294</b><i>solicitudes</i></div></div>
+<div class="fs"><b>344</b><span>solicitudes únicas · 251 en ambas</span></div>
+<div class="fs"><b>81</b><span>candidatas en el precribado</span></div>
+<div class="fs last"><b>7</b><span>cotejos de la reivindicación 1</span></div>
+</div>
+<div class="lane" style="--c:var(--night)"><h4>Evaluadas con CRAAP</h4>
+<div class="fs last big"><b>12</b><span>fuentes clave</span></div>
+<ul class="mix"><li><b>3</b> artículos 2026</li><li><b>3</b> patentes 2024–2025</li><li><b>2</b> estándares W3C · IETF</li><li><b>4</b> contexto: GORE, norma, tarifas, IA</li></ul>
+</div>
+</div>
+<p class="sm mut">Fuentes: exportaciones originales y capturas del 06/12/2026; Ecuación 1: 31 + 65 − 28 − 1 = 67; Ecuación 2: 301 + 294 − 251 = 344. Cribado por título y resumen, no lectura completa; precribado de patentes, no dictamen legal.</p>
+<div class="sec"><h3>Megatendencias → tendencias → señales débiles</h3>
+<div class="mts">
+<div class="mt" style="--c:#8fb3ea"><span class="k">3 megatendencias · contexto</span><b>Salud digital</b><b>Inclusión digital</b><b>Resiliencia climática y energética</b></div>
+<div class="mt" style="--c:#5d8fe0"><span class="k">2 tendencias · corpus 2024–2026</span><b>Codificador + control de congestión</b><b>QoE en tiempo real (26 docs)</b></div>
+<div class="mt" style="--c:#1d4685"><span class="k">3 señales débiles · verificadas</span><b>S1 LEO · 2026</b><b>S2 L4S · nov 2026</b><b>S3 adaptación por tarea</b></div>
+</div></div>
+<div class="g2 sec">
+<div>
+<h3>Términos más frecuentes (documentos)</h3>
+<div class="bars" id="terms" style="--lw:12em;--lws:9em"></div>
+<p class="sm mut">Red VOSviewer: 52 documentos, 35 términos, 126 enlaces.</p>
+</div>
+<div><h3>Registros únicos por año (n = 67)</h3><div class="bars" id="years" style="--lw:4em;--lws:4em"></div><p class="sm mut">IEEE 31 (2024: 11 · 2025: 7 · 2026: 13) y Scopus 65 (22 · 15 · 28) antes de deduplicar. Recuento, no tasa de crecimiento.</p></div>
+</div>
+<div class="g2 sec">
+<div><h3>Red de coocurrencia y densidad (VOSviewer)</h3><div class="caps" id="vos" style="grid-template-columns:repeat(2,minmax(0,1fr))"></div></div>
+<div><h3>Lectura del mapa</h3><p>WebRTC (32 docs) y QoE (26) forman el eje, con 18 coocurrencias; control de congestión y L4S quedan en la periferia.</p>
+<p class="dec" style="color:var(--s1)">Decisión: <span>medir juntos indicadores de red (QoS) y de calidad percibida (QoE).</span></p></div>
+</div>
+<div class="sec">
+<h3>Tres señales débiles, verificadas en la fuente primaria</h3>
+<div class="g3">
+<div class="sig" style="background:var(--s1)"><svg viewBox="0 0 54 54"><g transform="rotate(-20 27 27)"><rect x="4" y="22" width="16" height="10" fill="#9fc0f5"/><rect x="34" y="22" width="16" height="10" fill="#9fc0f5"/><rect x="20" y="18" width="14" height="18" rx="3" fill="#fff"/></g></svg><h4>S1 · Variabilidad LEO</h4><p>En Starlink, el objetivo de subida de 2,5 Mbps de Teams no se alcanzó hasta el 34,9 % del tiempo (Fries et al., 2026).</p></div>
+<div class="sig" style="background:#2558a8"><svg viewBox="0 0 54 54"><path d="M8 40 A20 20 0 0 1 46 40" stroke="#fff" stroke-width="5" fill="none"/><path d="M27 40 L38 22" stroke="#ff6f59" stroke-width="4" stroke-linecap="round"/><circle cx="27" cy="40" r="4" fill="#fff"/></svg><h4>S2 · SCReAMv2 y L4S</h4><p>Baja latencia y pruebas de interoperabilidad discutidas en IETF 127, noviembre de 2026.</p></div>
+<div class="sig" style="background:#1d4685"><svg viewBox="0 0 54 54"><rect x="6" y="10" width="42" height="28" rx="4" fill="#fff"/><circle cx="20" cy="24" r="6" fill="#2f6fd0"/><rect x="30" y="18" width="12" height="4" fill="#2f6fd0"/><rect x="30" y="26" width="9" height="4" fill="#2f6fd0"/><rect x="22" y="40" width="10" height="6" fill="#fff"/></svg><h4>S3 · Adaptación por tarea</h4><p>Telesalud que cambia la calidad según el momento clínico. Evidencia aún indirecta: es la oportunidad de RuralLink.</p></div>
+</div>
+</div>
+</div></section>
+
+<!-- 2 PATENTES -->
+<section class="band ch" id="e2" style="background:var(--s2)"><div class="w">
+<span class="num">02</span>
+<div><h2>Patentes: adaptar el video ya existe; adaptarlo por tarea clínica, no</h2></div>
+<div class="chipsbox"><p>Patent landscaping, cotejo de reivindicaciones e inteligencia competitiva.</p><div class="chips"><span>Lens</span><span>WIPO Patentscope</span><span>Matriz de actores</span><span>Boletines</span><span>Alerta</span></div></div>
+</div></section>
+<section class="band"><div class="w">
+<div class="g2">
+<div><h3>Lens ∪ WIPO = 344 solicitudes únicas</h3><div class="fig" id="venn" style="min-height:260px"></div><p class="sm mut">Unión por número de solicitud normalizado: 301 + 294 − 251 = 344. Precribado: 81 candidatas, 35 insuficientes, 228 no priorizadas; 7 cotejos focales.</p></div>
+<div><h3>¿Dónde se protege?</h3><div class="bars" id="juris" style="--lw:6.5em;--lws:6em;--c:var(--s2)"></div>
+<h3 class="sec" style="margin-top:22px">¿Quién lidera? (publicaciones en Lens)</h3><div class="bars" id="appl" style="--lw:10em;--lws:7em;--c:var(--s2)"></div><p class="sm mut">La clase G16H (salud) aparece solo en 12 de 363 publicaciones.</p></div>
+</div>
+<div class="sec"><h3>Siete patentes cercanas y en qué se diferencia RuralLink</h3><div class="claims" id="claims"></div>
+<p class="sm mut">Cotejo técnico de la reivindicación 1; no es dictamen de libertad de operación.</p>
+<p class="dec" style="color:var(--s2)">Decisión: <span>el aporte no es adaptar bitrate o FPS, sino la política por tarea clínica, terreno que los líderes no ocupan.</span></p></div>
+<div class="g2 sec">
+<div><h3>Matriz de actores</h3><div class="matrix" id="actors"></div><p class="sm mut">Valoración del equipo, sin entrevistas. Se gestionan de cerca MINSA-DIGTEL, DIRESA y el GORE.</p></div>
+<div><h3>Matriz de actores: decisión</h3><p>Gestión cercana de quienes deciden la adopción (MINSA-DIGTEL, DIRESA, GORE); seguimiento de reguladores y estándares (MTC, OSIPTEL, W3C/IETF); monitoreo de alternativas comerciales.</p></div>
+</div>
+<div class="sec"><h3>Búsquedas originales: capturas de las herramientas</h3><div class="caps" id="caps"></div><p class="sm mut">Capturas del 06/12/2026, sin datos de cuenta; resultados sin alterar. Pulse para ampliar.</p></div>
+</div></section>
+
+<!-- 3 ANTICIPAR -->
+<section class="band ch" id="e3" style="background:var(--s3)"><div class="w">
+<span class="num">03</span>
+<div><h2>Anticipar: diseñar para una red variable con alta adopción</h2></div>
+<div class="chipsbox"><p>Entorno, causas profundas y futuros posibles, hasta una hoja de ruta con puertas.</p><div class="chips"><span>SPEET-LC</span><span>CLA</span><span>Escenarios 2×2</span><span>Roadmap</span><span>TRL</span><span>UIT · 3GPP · IETF · W3C</span></div></div>
+</div></section>
+<section class="band"><div class="w">
+<h3>SPEET-LC: cinco incertidumbres, cinco respuestas</h3>
+<div class="speet">
+<div><b>S</b><h4>Social</h4><p>Acceso, formación y confianza → co-diseño y capacitación.</p></div>
+<div><b>P</b><h4>Política y legal</h4><p>Autorización y privacidad → IPRESS y base jurídica antes del piloto.</p></div>
+<div><b>E</b><h4>Económica</h4><p>Demanda y precio → no vender ahorro de datos.</p></div>
+<div><b>E</b><h4>Ecológica</h4><p>Clima y energía → medir potencia; no atribuir CO₂ evitado.</p></div>
+<div><b>T</b><h4>Tecnológica</h4><p>Enlace variable → vigilar RTT, pérdida, FPS y recuperación.</p></div>
+</div>
+<div class="g2 sec">
+<div><h3>CLA: lo que se ve y lo que lo causa</h3>
+<div class="ice">
+<div style="width:52%;background:#b996d0"><b>Letanía</b><span>Videollamadas que se degradan cuando la red fluctúa</span></div>
+<div style="width:68%;background:#9a6bbb"><b>Causas sistémicas</b><span>Capacidad variable, energía, códec, ICE y costos</span></div>
+<div style="width:84%;background:#7b3fa0"><b>Visión del mundo</b><span>Se asume que la conectividad basta</span></div>
+<div style="width:100%;background:#4f2368"><b>Mito / metáfora</b><span>«Estar conectado no es estar atendido»: la conexión es un puente, no una consulta</span></div>
+</div></div>
+<div><h3>Escenarios 2030 (sin probabilidades)</h3>
+<div class="quad">
+<span></span><span class="ax">Adopción baja</span><span class="ax">Adopción alta</span>
+<span class="ax v">Red estable</span>
+<div class="q" style="background:#eceff1"><h4>E3 · Infraestructura sin adopción</h4><p>Co-diseñar y validar demanda; no desplegar.</p></div>
+<div class="q" style="background:#dff2e7"><h4>E1 · Conexión útil</h4><p>Usar el nativo si basta; supervisor si aporta valor.</p></div>
+<span class="ax v">Red variable</span>
+<div class="q" style="background:#fbe1df"><h4>E4 · Brecha persistente</h4><p>No escalar; alternativa presencial.</p></div>
+<div class="q" style="background:#fff0e2;border-color:var(--s4)"><h4 style="color:var(--s4)">E2 · Adaptación esencial ★</h4><p><b>Escenario de diseño:</b> calibrar y probar por tarea.</p></div>
+</div></div>
+</div>
+<div class="g2 sec" style="grid-template-columns:minmax(0,2.3fr) minmax(0,1fr)">
+<div><h3>Roadmap 2026–2030 con puertas de decisión</h3>
+<div class="roadw"><div class="road">
+<span></span><div class="y now">2026</div><div class="y">2027</div><div class="y">2028</div><div class="y">2029</div><div class="y">2030</div>
+<span class="l" style="color:var(--s4)">Ingeniería</span><div class="c" style="background:var(--s4);color:#fff">Piloto V0.4 y V0.5 en pruebas</div><div class="c" style="background:#fbe6d3">Integrar V0.5; P1–P3, 5 pares</div><div class="c" style="background:#fbe6d3">Seguridad y datos; entorno representativo</div><div class="c" style="background:#fbe6d3">Piloto autorizado</div><div class="c" style="background:#fbe6d3">Replicabilidad y mantenimiento</div>
+<span class="l" style="color:var(--s3)">Puerta</span><div class="c" style="background:var(--s3);color:#fff">Cierre académico</div><div class="c" style="background:#ecdff3">G1 validación integrada</div><div class="c" style="background:#ecdff3">G2 privacidad, costos, energía</div><div class="c" style="background:#ecdff3">G3 convenio y formación</div><div class="c" style="background:#ecdff3">G4 escalar, rediseñar o parar</div>
+<span class="l" style="color:var(--s2)">Vigilancia</span><div class="c" style="background:var(--s2);color:#fff">Boletines y alerta LEO/L4S</div><div class="c" style="background:#d6efec">Alertas mensuales</div><div class="c" style="background:#d6efec">Patentes trimestral</div><div class="c" style="background:#d6efec">Costos y actores</div><div class="c" style="background:#d6efec">Revisión E1–E4</div>
+</div></div>
+<p class="sm mut">Las fechas posteriores a 2026 son metas condicionadas, no compromisos financiados.</p></div>
+<div><h3>Madurez: TRL 3</h3><div class="trl" id="trl"></div></div>
+</div>
+<div class="sec"><h3>Estándares por capa</h3>
+<div class="stack3">
+<div style="background:#eef3fc"><b>Aplicación</b><span>W3C WebRTC y WebRTC Stats: APIs de envío y estadísticas</span></div>
+<div style="background:#e8eefb"><b>Transporte y control</b><span>IETF RFC 8834, 8835, 8836: RTP/RTCP, coexistir con el control nativo</span></div>
+<div style="background:#e2e9fa"><b>Conectividad y seguridad</b><span>RFC 8445 (ICE) y RFC 8827: reinicio ICE; seguridad por completar</span></div>
+<div style="background:#f4edf8"><b>Calidad percibida</b><span>UIT-T P.910 como referencia (sin estudio subjetivo)</span></div>
+<div style="background:#e3f4f2"><b>Acceso móvil</b><span>3GPP TS 36.300 / 38.300; UIT-R M.2134 (IMT-Avanzadas) y M.2410 (IMT-2020)</span></div>
+<div style="background:#d6efec"><b>Acceso fijo</b><span>UIT-T G.984 (GPON) y DOCSIS: FTTH/HFC según el sitio</span></div>
+</div><p class="sm mut">Referencias de diseño, no certificación ni homologación.</p></div>
+</div></section>
+
+<!-- 4 DISEÑAR -->
+<section class="band ch" id="e4" style="background:var(--s4)"><div class="w">
+<span class="num">04</span>
+<div><h2>Diseñar y probar: más detalle cuando importa, a costa de fluidez</h2></div>
+<div class="chipsbox"><p>Prototipo sobre WebRTC probado en red emulada con dos perfiles rurales.</p><div class="chips"><span>Design Thinking</span><span>Lean Startup</span><span>MoSCoW</span><span>WebRTC</span><span>tc/netem</span><span>Python</span></div></div>
+</div></section>
+<section class="band"><div class="w">
+<h3>Arquitectura: un supervisor que se suma al control nativo, sin reemplazarlo</h3>
+<div class="arch">
+<div class="gr"><b>Terminal emisor</b>cámara y micrófono</div>
+<div class="sup"><h4>Supervisor RuralLink</h4><div class="steps"><span>getStats() lee métricas</span><span>Valida feedback (ICE, deltas)</span><span>Modo por tarea + histéresis</span></div><span style="border:2px solid var(--s4);border-radius:8px;padding:6px;text-align:center;font-weight:600">setParameters(): resolución · FPS · preferencia</span></div>
+<div class="nat"><b style="color:var(--s1)">WebRTC nativo (se conserva)</b>Congestión RFC 8836 · RTP/RTCP · ICE · DTLS-SRTP · VP8/Opus</div>
+<div class="gr"><b>Red IP</b>emulada P2 / P3</div>
+<div class="gr"><b>Receptor</b>FPS · SSIM · RTP · 720p</div>
+</div>
+<p class="loop">↺ retroalimentación RTCP y estadísticas hacia el supervisor</p>
+<div class="acc"><div><b>FTTH</b>UIT-T G.984</div><div><b>HFC</b>DOCSIS</div><div><b>FWA 4G/5G</b>3GPP · IMT</div><div><b>LEO</b>señal en vigilancia</div></div>
+<div class="g2 sec">
+<div><h3>Dos modos, según la tarea clínica</h3>
+<div class="modes"><div class="mode" style="background:var(--s1)"><h4>Conversación</h4><p style="margin:0">Prioriza fluidez: diálogo con el paciente.</p></div><div class="mode" style="background:var(--s4)"><h4>Inspección</h4><p style="margin:0">Prioriza detalle: observar una lesión dermatológica.</p></div></div>
+<h3 class="sec" style="margin-top:22px">Ensayo de 120 s</h3>
+<div class="tl"><div style="width:62.5%;background:var(--s1)">Conversación 0–75 s</div><div style="width:37.5%;background:var(--s4)">Inspección 75–120 s</div><div class="cut" style="left:16.7%;width:16.6%">corte P3</div></div>
+<div class="ticks"><span>0 s</span><span>20</span><span>40</span><span>75</span><span>120 s</span></div>
+<p class="sm mut" style="margin-top:8px"><b>P2:</b> 800/3 000 kbps, 100 ms, jitter 15 ms, 2 % pérdida. <b>P3:</b> 500/2 000 kbps, 125 ms, jitter 25 ms, 4 % pérdida y corte de 20 a 40 s. 4 ensayos pareados, 484 muestras.</p></div>
+<div><h3>Nativo frente a RuralLink V0.4</h3>
+<div class="row" style="margin-bottom:10px"><span class="seg" role="group" aria-label="Perfil de red"><button type="button" data-p="P2" aria-pressed="true">Perfil P2</button><button type="button" data-p="P3" aria-pressed="false">Perfil P3 (con corte)</button></span></div>
+<div id="duel"></div>
+<div class="leg"><span><i style="background:#9aa8ae"></i>WebRTC nativo</span><span><i style="background:var(--s4)"></i>RuralLink V0.4</span></div>
+<p class="sm mut">Un ensayo por celda, sin inferencia estadística. RTP es carga útil, no tráfico facturado.</p></div>
+</div>
+<div class="sec"><h3>Lean Startup: qué hipótesis quedaron en pie</h3>
+<div class="lean">
+<div style="border-color:var(--bad)"><b style="color:var(--bad)">✗ Ahorro de datos</b>RTP +4,27 % (P2) y +2,35 % (P3)<br><em style="color:var(--bad)">Retirada</em></div>
+<div style="border-color:var(--ok)"><b style="color:var(--ok)">✓ Detalle en inspección</b>720p en 35/45 intervalos frente a 0/45<br><em style="color:var(--ok)">Se conserva</em></div>
+<div style="border-color:var(--mid)"><b style="color:var(--mid)">≈ Recuperación</b>4,98 s frente a 12,99 s, con reinicio ICE en ambos<br><em style="color:var(--mid)">No atribuible</em></div>
+<div style="border-color:#8a979c"><b style="color:#6b787d">? Ingreso S/ 400/mes</b>Sin contrato ni entrevistas<br><em style="color:#6b787d">Por validar</em></div>
+</div></div>
+<div class="g2 sec">
+<div><h3>Design Thinking</h3>
+<div class="chev">
+<div style="background:#f3b37f;color:#3a1d05"><b>Empatizar</b>Marcas, telesalud y actores</div>
+<div style="background:#ef9e5c;color:#3a1d05"><b>Definir</b>Conversar e inspeccionar</div>
+<div style="background:#ec8a3c"><b>Idear</b>Supervisor sobre WebRTC</div>
+<div style="background:#e8771e"><b>Prototipar</b>V0.4 en red emulada</div>
+<div style="background:#c25f0f"><b>Evaluar</b>Ensayos pareados</div>
+</div>
+<p class="sm mut" style="margin-top:8px">Empatía documental, sin entrevistas. MoSCoW: HU01–HU03 Must ejecutadas, HU04 parcial y HU05 para la siguiente etapa.</p></div>
+<div><h3>Siguiente paso: V0.5 reduce los cambios de modo</h3><div class="bars" id="replay" style="--lw:6em;--lws:5em"></div><p class="sm mut">Replay sobre las mismas muestras y 11/11 pruebas unitarias; falta su campaña en red antes de reemplazar a V0.4.</p></div>
+</div>
+<p class="dec" style="color:var(--s4)">Decisión: <span>la propuesta de valor es el detalle en inspección, no el ahorro de datos; validar V0.5 en una campaña independiente y mantener TRL 3.</span></p>
+</div></section>
+
+<!-- 5 VIABILIDAD -->
+<section class="band ch" id="e5" style="background:var(--s5)"><div class="w">
+<span class="num">05</span>
+<div><h2>Viabilidad: rentable sobre el papel, frágil ante un 20&nbsp;% de desviación</h2></div>
+<div class="chipsbox"><p>Software como servicio para una IPRESS, a S/&nbsp;400 al mes (supuesto).</p><div class="chips"><span>Canvas</span><span>CAPEX/OPEX</span><span>VAN · TIR</span><span>Sensibilidad</span><span>MTC · OSIPTEL</span><span>ODS</span></div></div>
+</div></section>
+<section class="band"><div class="w">
+<h3>Modelo de negocio (Canvas)</h3>
+<div class="canvas">
+<div style="grid-area:1/1/3/2"><b>Socios</b>IPRESS, operador autorizado, proveedores de infraestructura, UNMSM</div>
+<div style="grid-area:1/2/2/3"><b>Actividades</b>Integración, seguridad, pruebas, formación, monitoreo</div>
+<div style="grid-area:1/3/3/4;background:#23955a;color:#fff"><b style="color:#fff">Propuesta de valor</b>Calidad adaptada a la tarea: fluidez al conversar, detalle al inspeccionar, métricas transparentes</div>
+<div style="grid-area:1/4/2/5"><b>Relaciones</b>Capacitación, soporte y acuerdos de servicio</div>
+<div style="grid-area:1/5/3/6"><b>Segmentos</b>IPRESS, redes de salud, DIRESA y GORE</div>
+<div style="grid-area:2/2/3/3"><b>Recursos</b>Código, servidor, TURN, personal técnico</div>
+<div style="grid-area:2/4/3/5"><b>Canales</b>Demostración, coordinación TI-salud, compras públicas</div>
+<div style="grid-area:3/1/4/4"><b>Costos</b>CAPEX S/ 6 000 · OPEX S/ 153,07 al mes · privacidad y cumplimiento</div>
+<div style="grid-area:3/4/4/6"><b>Ingresos</b>Suscripción institucional S/ 400 al mes (hipótesis); sin cobro al paciente ni uso de datos</div>
+</div>
+<div class="kpis sec" style="background:var(--rule);border-color:var(--rule)" id="fk"></div>
+<div class="g2 sec">
+<div><h3>Flujo a 3 años y VAN acumulado</h3><div class="fig" id="cash"></div><div class="leg"><span><i style="background:var(--s5)"></i>Flujo neto anual</span><span><i style="background:var(--coral)"></i>VAN acumulado (12 %)</span></div></div>
+<div><h3>Sensibilidad del VAN por escenario</h3><div class="tor" id="tor"></div><p class="sm mut">Sin impuestos, deuda ni valor residual. COK real 12 % (supuesto).</p></div>
+</div>
+<div class="g2 sec">
+<div><h3>Inversión: S/ 6 000 (145 h × S/ 40)</h3><div class="cost" id="capex"></div><div class="leg" id="capexL"></div></div>
+<div><h3>Operación: S/ 153,07 al mes</h3><div class="cost" id="opex"></div><div class="leg" id="opexL"></div><p class="sm mut">Relay TURN a USD 0,80/GB (Twilio), tipo de cambio 3,60, sin descontar ahorro.</p></div>
+</div>
+<div class="sec"><h3>Metas ODS medibles al 2029</h3><div class="ods" id="ods"></div><p class="sm mut">Indicadores propios alineados a las metas ODS, no oficiales. Energía incremental acotada en ±2,4 kWh/año (±0,48 kg CO₂e) hasta medir potencia.</p></div>
+<div class="sec"><h3>Qué exige la regulación antes de un piloto</h3><div class="reg" id="reg"></div><p class="sm mut">Análisis preliminar, no dictamen legal.</p></div>
+<div class="sec"><h3>Dictamen integral</h3><div class="dict" id="dict"></div></div>
+<p class="dec" style="color:var(--s5)">Decisión: <span>VAN &gt; 0 y TIR &gt; COK, pero el margen sobre el precio de equilibrio es de solo 9,69 %; no invertir sin contrato ni costos reales.</span></p>
+</div></section>
+
+<section class="band" id="productos" style="background:var(--soft)"><div class="w">
+<h2>Productos semanales OVTT</h2>
+<p style="font-size:17px;margin-top:8px">Plan OVTT, boletines 1 y 2, alerta, fichas, roadmap, matriz TRL, matriz de actores y dashboard.</p>
+<div class="g4" id="prods" style="margin-top:18px"></div>
+</div></section>
+
+<!-- DASHBOARD -->
+<section class="band dash" id="dashboard"><div class="w">
+<div class="dh"><div><span class="dk">RL-DASH-001 · Observatorio RuralLink</span><h2>Dashboard OVTT</h2><p class="mut" style="font-size:17px;margin:6px 0 0">16 indicadores de seguimiento: vigilancia, prototipo y viabilidad, con metas ODS al 2029.</p></div>
+<div class="dfil"><span id="dlk"></span><span class="dl">Dimensión</span><span class="seg" role="group" aria-label="Dimensión" id="ddim"><button type="button" data-d="Todas" aria-pressed="true">Todas</button><button type="button" data-d="Vigilancia" aria-pressed="false">Vigilancia</button><button type="button" data-d="Prototipo" aria-pressed="false">Prototipo</button><button type="button" data-d="Viabilidad" aria-pressed="false">Viabilidad</button></span></div></div>
+<div class="dkp" id="dkp"></div>
+<div class="dgrid">
+<div class="box" data-dim="Vigilancia"><div class="bh"><h3>Embudo de la vigilancia</h3><span class="seg sm" role="group" aria-label="Frente" id="dfun"><button type="button" data-f="Ciencia" aria-pressed="true">Ciencia</button><button type="button" data-f="Patentes" aria-pressed="false">Patentes</button></span></div><div id="dfn"></div></div>
+<div class="box" data-dim="Vigilancia"><div class="bh"><h3>Registros por año</h3><label class="sr" for="dyb">Base</label><select id="dyb"><option>Únicos</option><option>IEEE Xplore</option><option>Scopus</option></select></div><div class="dcol" id="dyc"></div><p class="sm mut" id="dyt" aria-live="polite"></p></div>
+<div class="box" data-dim="Vigilancia"><div class="bh"><h3>Patentes</h3><span class="seg sm" role="group" aria-label="Vista" id="dpat"><button type="button" data-p="jur" aria-pressed="true">Jurisdicción</button><button type="button" data-p="app" aria-pressed="false">Solicitantes</button></span></div><div class="bars" id="dpb" style="--lw:7.5em;--lws:6em;--c:#3fd0c3"></div></div>
+<div class="box" data-dim="Prototipo"><div class="bh"><h3>Piloto V0.4 frente al nativo</h3><label class="sr" for="dpm">Métrica</label><select id="dpm"></select></div><div id="dpd"></div><p class="sm mut">Red emulada; un ensayo por celda.</p></div>
+<div class="box wide" data-dim="Prototipo"><div class="bh"><h3>Roadmap y madurez</h3><span class="trlb">TRL 3</span></div><div class="dgate" id="dgt"></div></div>
+<div class="box" data-dim="Viabilidad"><div class="bh"><h3>Flujo acumulado descontado (S/)</h3></div><div class="dflu" id="dfl"></div><p class="sm mut">COK 12 % · recuperación descontada en 2,47 años.</p></div>
+<div class="box" data-dim="Viabilidad"><div class="bh"><h3>Sensibilidad del VAN</h3></div><div id="dsn"></div></div>
+<div class="box wide" data-dim="Viabilidad"><div class="bh"><h3>Metas ODS 2029</h3><label class="sr" for="dods">ODS</label><select id="dods"><option value="">Todos los ODS</option></select></div><div class="tw"><table class="stack dtab"><thead><tr><th>ODS</th><th>Indicador</th><th>Línea base</th><th>Meta 2029</th></tr></thead><tbody id="dob"></tbody></table></div></div>
+<div class="box wide" data-dim="Vigilancia"><div class="bh"><h3>Agenda de vigilancia</h3><label class="sr" for="prio">Prioridad</label><select id="prio"><option>Todas</option><option>Alta</option><option>Media</option></select></div><div class="tw"><table class="stack dtab"><thead><tr><th>Tipo</th><th>Señal</th><th>Prioridad</th><th>Acción</th><th>Fuente</th></tr></thead><tbody id="ds"></tbody></table></div></div>
+</div>
+<div class="dfoot"><span>Datos abiertos (CSV): <span id="dcsv"></span></span><span id="dlook"></span></div>
+</div></section>
+
+<!-- IA -->
+<section class="band" id="ia"><div class="w">
+<h2>Human+AI: la IA propuso, el equipo verificó y decidió</h2>
+<p style="font-size:17px;margin-top:10px">Los autores declaran el uso de herramientas de IA en el marco de inteligencia aumentada del curso (Villanueva Napurí, 2026, sección 7, p. 17) y asumen toda la responsabilidad sobre el contenido final.</p>
+<h3 class="sec" style="margin-top:24px">Registro de cada uso de IA</h3><p class="sm mut">Campos de registro del material del curso: herramienta, objetivo, prompt, resultado, fuente de verificación, correcciones y decisión final.</p><div class="tw"><table class="stack" id="iareg"><thead><tr><th>Herramienta</th><th>Objetivo</th><th>Prompt</th><th>Resultado obtenido</th><th>Fuente de verificación</th><th>Correcciones</th><th>Decisión final del equipo</th></tr></thead><tbody></tbody></table></div>
+<p class="sm mut">Python y VOSviewer no son IA generativa.</p>
+<div class="g2 sec">
+<div><h3>Prompts completos</h3><p class="sm mut">Estructura: rol, contexto, objetivo, tarea, formato y restricciones.</p><div id="prompts"></div></div>
+<div><h3>Sesiones completas</h3><div class="g4" id="sessions" style="grid-template-columns:repeat(2,minmax(0,1fr))"></div></div>
+</div>
+</div></section>
+
+<!-- EVIDENCIAS -->
+<section class="band" id="evidencias" style="background:var(--soft)"><div class="w">
+<h2>Evidencias verificables</h2>
+<p style="margin-top:10px"><span id="ncount"></span> archivos originales con identificador y huella SHA-256. Los <code>.py</code>, <code>.bib</code> y <code>.diff</code> se sirven como <code>.txt</code>; las hojas de cálculo, en CSV con la huella del original; los PDF, página por página.</p>
+<div class="row" style="margin:14px 0"><label for="q">Buscar</label><input type="search" id="q" placeholder="RL-BUS-003, VOSviewer, P01…"><label for="sec">Etapa</label><select id="sec"><option value="">Todas</option></select></div>
+<div class="tw" style="background:#fff;border-radius:14px;padding:4px 12px"><table class="stack" id="dl"><thead><tr><th>Identificador</th><th>Evidencia</th><th>Etapa</th><th class="n">Tamaño</th><th>SHA-256</th><th>Acceso</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band refs" id="referencias"><div class="w">
+<h2 style="margin-bottom:16px">Referencias (APA 7)</h2>
+<p>Barrak, A. S., Hussein, A. A., Safey, H. y Meftin, N. K. (2026). Optimizing WebRTC protocol for seamless video conferencing in rural areas. Proceedings of the International Conference on Applied Innovations in IT, 14(1), 1213–1219. <a href="https://doi.org/10.25673/123721" target="_blank" rel="noopener">https://doi.org/10.25673/123721</a></p>
+<p>Carter, C. R. y Vizgaitis, A. (2025). Hybrid media distribution for telehealth sessions (Patente de EE. UU. N.º 12,316,886). USPTO. <a href="https://patents.google.com/patent/US12316886B2/en" target="_blank" rel="noopener">https://patents.google.com/patent/US12316886B2/en</a></p>
+<p>Fries, J., Matezki, Y., Bose, R. y Mohan, N. (2026). Looking at stars: Analyzing real-time video conferencing over Starlink. En Proceedings of the 2026 ACM Internet Measurement Conference (pp. 1143–1152). ACM. <a href="https://doi.org/10.1145/3777912.3839805" target="_blank" rel="noopener">https://doi.org/10.1145/3777912.3839805</a></p>
+<p>Gobierno Regional de Huancavelica. (2026, 16 de noviembre). Localidad de Marcas en Castrovirreyna ya cuenta con internet satelital gratuito. <a href="https://regionhuancavelica.gob.pe/localidad-de-marcas-en-castrovirreyna-ya-cuenta-con-internet-satelital-gratuito/" target="_blank" rel="noopener">https://regionhuancavelica.gob.pe/localidad-de-marcas-en-castrovirreyna-ya-cuenta-con-internet-satelital-gratuito/</a></p>
+<p>Internet Engineering Task Force. (2026, 19 de noviembre). Minutes IETF 127: CCWG (versión 00). <a href="https://datatracker.ietf.org/doc/minutes-127-ccwg/00/" target="_blank" rel="noopener">https://datatracker.ietf.org/doc/minutes-127-ccwg/00/</a></p>
+<p>Jesup, R. y Sarker, Z. (2021). Congestion control requirements for interactive real-time media (RFC 8836). Internet Engineering Task Force. <a href="https://doi.org/10.17487/RFC8836" target="_blank" rel="noopener">https://doi.org/10.17487/RFC8836</a></p>
+<p>Karimi, P., Fouladi, S., Sivaraman, V. y Alizadeh, M. (2026). Tight loops, smooth streams: Responsive congestion control for real-time video. En 1st New Ideas in Networked Systems (NINeS 2026) (Vol. 139, pp. 9:1–9:29). Schloss Dagstuhl. <a href="https://doi.org/10.4230/OASIcs.NINeS.2026.9" target="_blank" rel="noopener">https://doi.org/10.4230/OASIcs.NINeS.2026.9</a></p>
+<p>Meng, H., Zhuang, Y., Noushirvani, Y., Huang, X. y Meng, Z. (2026). MAE: More adaptive video encoder for consistent low latency in high-quality real-time communication. En 23rd USENIX Symposium on Networked Systems Design and Implementation (pp. 1417–1430). USENIX Association. <a href="https://www.usenix.org/conference/nsdi26/presentation/meng" target="_blank" rel="noopener">https://www.usenix.org/conference/nsdi26/presentation/meng</a></p>
+<p>Ministerio de Justicia y Derechos Humanos. (2024). Decreto Supremo N.º 016-2024-JUS: Reglamento de la Ley N.º 29733, Ley de Protección de Datos Personales. <a href="https://www.gob.pe/institucion/smv/normas-legales/6426760-016-2024-jus" target="_blank" rel="noopener">https://www.gob.pe/institucion/smv/normas-legales/6426760-016-2024-jus</a></p>
+<p>Ministerio de Salud. (2026). Resolución Ministerial N.º 293-2026-MINSA: Plan Nacional de Telesalud 2026. <a href="https://www.gob.pe/institucion/minsa/normas-legales/7942097-293-2026-minsa" target="_blank" rel="noopener">https://www.gob.pe/institucion/minsa/normas-legales/7942097-293-2026-minsa</a></p>
+<p>Ministerio de Transportes y Comunicaciones. (2007). Decreto Supremo N.º 020-2007-MTC: Texto Único Ordenado del Reglamento General de la Ley de Telecomunicaciones. <a href="https://www.gob.pe/institucion/mtc/normas-legales/10005-020-2007-mtc" target="_blank" rel="noopener">https://www.gob.pe/institucion/mtc/normas-legales/10005-020-2007-mtc</a></p>
+<p>Organismo Supervisor de Inversión Privada en Telecomunicaciones. (2024). Resolución N.º 214-2024-CD/OSIPTEL: Reglamento General de Calidad de los Servicios Públicos de Telecomunicaciones. <a href="https://www.osiptel.gob.pe/n-214-2024-cd-osiptel/" target="_blank" rel="noopener">https://www.osiptel.gob.pe/n-214-2024-cd-osiptel/</a></p>
+<p>Presidencia de la República del Perú. (2021). Decreto Supremo N.º 005-2021-SA: Reglamento de la Ley Marco de Telesalud. <a href="https://www.gob.pe/institucion/presidencia/normas-legales/1599291-005-2021-sa" target="_blank" rel="noopener">https://www.gob.pe/institucion/presidencia/normas-legales/1599291-005-2021-sa</a></p>
+<p>Twilio. (s. f.). Network Traversal Service pricing. Recuperado el 8 de diciembre de 2026 de <a href="https://www.twilio.com/en-us/stun-turn/pricing" target="_blank" rel="noopener">https://www.twilio.com/en-us/stun-turn/pricing</a></p>
+<p>Unión Internacional de Telecomunicaciones. (2008). Requisitos relacionados con la calidad de funcionamiento técnica de las interfaces radioeléctricas IMT-Avanzadas (Informe UIT-R M.2134). <a href="https://www.itu.int/pub/R-REP-M.2134-2008/es" target="_blank" rel="noopener">https://www.itu.int/pub/R-REP-M.2134-2008/es</a></p>
+<p>Unión Internacional de Telecomunicaciones. (2017). Requisitos mínimos de calidad de funcionamiento técnico de las interfaces radioeléctricas IMT-2020 (Informe UIT-R M.2410-0). <a href="https://www.itu.int/pub/R-REP-M.2410-2017/es" target="_blank" rel="noopener">https://www.itu.int/pub/R-REP-M.2410-2017/es</a></p>
+<p>Unión Internacional de Telecomunicaciones. (2026). P.910: Subjective video quality assessment methods for multimedia applications. <a href="https://www.itu.int/rec/T-REC-P.910/en" target="_blank" rel="noopener">https://www.itu.int/rec/T-REC-P.910/en</a></p>
+<p>Villanueva Napurí, J. O. (2026). Servicios e innovación en telecomunicaciones: Proyecto integrador (IT-SI-01) [Guía docente]. Universidad Nacional Mayor de San Marcos.</p>
+<p>World Wide Web Consortium. (2025a). Identifiers for WebRTC’s Statistics API [Candidate Recommendation Draft]. <a href="https://www.w3.org/TR/webrtc-stats/" target="_blank" rel="noopener">https://www.w3.org/TR/webrtc-stats/</a></p>
+<p>World Wide Web Consortium. (2025b). WebRTC: Real-time communication in browsers. <a href="https://www.w3.org/TR/webrtc/" target="_blank" rel="noopener">https://www.w3.org/TR/webrtc/</a></p>
+</div></section>
+
+<footer class="band"><div class="w">
+<p>Grupo 12 · OVTT Nexus · Universidad Nacional Mayor de San Marcos · Servicios e Innovación en Telecomunicaciones, 2026-II. Prototipo académico en TRL 3, probado en red emulada: no es un servicio clínico ni ha sido validado en campo.</p>
+</div></footer>
+
+<dialog id="lb" aria-label="Visor"><div class="bar"><span id="lbc" style="font-size:14px;font-weight:700"></span><div class="row"><button class="btn s ghost" id="lbp" type="button">← Anterior</button><span id="lbn" class="sm mut"></span><button class="btn s ghost" id="lbx" type="button">Siguiente →</button><button class="btn s" id="lbq" type="button">Cerrar</button></div></div><div class="img"><img id="lbi" alt=""></div></dialog>
+<dialog id="dd" aria-label="Documento"><div class="bar"><span id="ddt" style="font-size:14px;font-weight:700"></span><button class="btn s" id="ddq" type="button">Cerrar</button></div><div class="img doc" id="ddb" style="padding:20px 24px;max-height:80vh;overflow:auto"></div></dialog>
+<div id="toast" role="status"></div>
+
+<script id="data" type="application/json">[{"id": "RL-BUS-002", "title": "Captura IEEE Xplore, Q01 (31 resultados)", "sec": "cap", "orig": "03_Evidencias_visuales/RL-BUS-002_IEEE_Q01_20261206.webp", "sha": "84b87a9da32878fb29c0dd0e39f4721bbdc4e1a429ee2fdb221fdf74e3c1aa05", "size": 182146, "kind": "orig", "note": "", "hist": false, "file": "ev/03/RL-BUS-002_IEEE_Q01_20261206.webp", "fsize": 182146}, {"id": "RL-BUS-003", "title": "Captura Scopus, Q02 (65 resultados)", "sec": "cap", "orig": "03_Evidencias_visuales/RL-BUS-003_SCOPUS_Q02_20261206.webp", "sha": "915882c276bbb9e297404d51d565ba69e3caaea34d3132421f4009b8b6e80e3a", "size": 82640, "kind": "orig", "note": "", "hist": false, "file": "ev/03/RL-BUS-003_SCOPUS_Q02_20261206.webp", "fsize": 82640}, {"id": "RL-BUS-004", "title": "Captura Lens (363 publicaciones, 214 familias simples)", "sec": "cap", "orig": "03_Evidencias_visuales/RL-BUS-004_LENS_Q05_20261206.webp", "sha": "55867a70da1f08d302bddfccf50a3b7d7d2b9211c2720c3912d547bf0e7d7b63", "size": 229532, "kind": "orig", "note": "", "hist": false, "file": "ev/03/RL-BUS-004_LENS_Q05_20261206.webp", "fsize": 229532}, {"id": "RL-BUS-005", "title": "Captura WIPO Patentscope (294 registros)", "sec": "cap", "orig": "03_Evidencias_visuales/RL-BUS-005_WIPO_Q04_20261206.png", "sha": "43a599c094acacbe3404d3eabc43a2a880c43028d2d08cbd01b575d3b3c73ec8", "size": 160326, "kind": "orig", "note": "", "hist": false, "file": "ev/03/RL-BUS-005_WIPO_Q04_20261206.png", "fsize": 160326}, {"id": "RL-BIB-001", "title": "VOSviewer: red de coocurrencia", "sec": "cap", "orig": "03_Evidencias_visuales/RL-BIB-001_Network.webp", "sha": "8ad60264e3beac5d3795e2afdac509e97a1263407b989da61c2d32be1f07dd8f", "size": 67662, "kind": "orig", "note": "", "hist": false, "file": "ev/03/RL-BIB-001_Network.webp", "fsize": 67662}, {"id": "RL-BIB-001", "title": "VOSviewer: mapa de densidad", "sec": "cap", "orig": "03_Evidencias_visuales/RL-BIB-001_Density.webp", "sha": "685996fc81a6937e459950a70f08fa8c647ef7847ffeeb5276727dd5e7c97b86", "size": 47158, "kind": "orig", "note": "", "hist": false, "file": "ev/03/RL-BIB-001_Density.webp", "fsize": 47158}, {"id": "P01", "title": "NotebookLM: análisis de fuentes cargadas", "sec": "cap", "orig": "03_Evidencias_visuales/notebookcap.webp", "sha": "45a3de250d770768462392d4bcf8457d43dcfaae43fc33cfa0c26c2836110730", "size": 184846, "kind": "orig", "note": "", "hist": false, "file": "ev/03/notebookcap.webp", "fsize": 184846}, {"id": "P02", "title": "Perplexity: contraste de señales débiles", "sec": "cap", "orig": "03_Evidencias_visuales/perplexitycap.webp", "sha": "7ab1bbe9660e0fae9f0907c28e2f57e0fb8e32974f33f71ef0032e6afa1107ec", "size": 144024, "kind": "orig", "note": "", "hist": false, "file": "ev/03/perplexitycap.webp", "fsize": 144024}, {"id": "RL-BUS-002", "title": "Exportación IEEE Xplore Q01 (BibTeX, servido como .txt)", "sec": "vig", "orig": "04_Vigilancia_datos_originales/RL-BUS-002_IEEE_Q01_2024-2026.bib", "sha": "054d1d75e8915aeabc64dc356b2d8f800dd100a42dcc4851a08646e950aa1e2b", "size": 59293, "kind": "orig", "note": "", "hist": false, "file": "ev/04/RL-BUS-002_IEEE_Q01_2024-2026.bib.txt", "fsize": 59293}, {"id": "RL-BUS-003", "title": "Exportación Scopus Q02 (CSV)", "sec": "vig", "orig": "04_Vigilancia_datos_originales/RL-BUS-003_SCOPUS_Q02_2024-2026.csv", "sha": "913c90859b7e4a6e73b4cd66df26d2cba7250cda5f4e1143bb4a0fb3e86818c7", "size": 560193, "kind": "orig", "note": "", "hist": false, "file": "ev/04/RL-BUS-003_SCOPUS_Q02_2024-2026.csv", "fsize": 560193}, {"id": "RL-BUS-004", "title": "Exportación Lens Q05 (CSV)", "sec": "vig", "orig": "04_Vigilancia_datos_originales/rl-bus-004-lens-q05-2024-2026.csv", "sha": "9ca1616c5a05044bcd02e0f00fc8200dcde1138e57b37d9673f9a869f25af14e", "size": 977123, "kind": "orig", "note": "", "hist": false, "file": "ev/04/rl-bus-004-lens-q05-2024-2026.csv", "fsize": 977123}, {"id": "RL-BUS-005", "title": "Exportación WIPO Patentscope Q04 (XLS convertido a CSV sin alterar celdas)", "sec": "vig", "orig": "04_Vigilancia_datos_originales/RL-BUS-005_WIPO_Q04_2024-2026.xls", "sha": "12b004dcbe35ebe4a0859704b62b65b99373cdc24c201cd0a038426f41c2b94b", "size": 147456, "kind": "conv", "note": "SHA-256 del XLS original", "hist": false, "file": "ev/04/RL-BUS-005_WIPO_Q04_2024-2026.conv.csv", "fsize": 47263}, {"id": "RL-PAT-344", "title": "Cotejo Lens–WIPO: 344 solicitudes únicas", "sec": "vig", "orig": "04_Vigilancia_datos_originales/Cotejo_344_solicitudes.csv", "sha": "38f39944a9630d7901e20cb54bed4a47aabf0edbcbe29759ab5f2778c6922922", "size": 25359, "kind": "orig", "note": "", "hist": false, "file": "ev/04/Cotejo_344_solicitudes.csv", "fsize": 25359}, {"id": "RL-CRAAP-R7", "title": "Evaluación CRAAP de 12 fuentes", "sec": "vig", "orig": "04_Vigilancia_datos_originales/CRAAP_R7_12_entradas.csv", "sha": "acb1533fe09f8d7d37cab19c5854f3df3800cce61db543aebbe1c292df9e6109", "size": 3382, "kind": "orig", "note": "", "hist": false, "file": "ev/04/CRAAP_R7_12_entradas.csv", "fsize": 3382}, {"id": "RL-BIB-001", "title": "VOSviewer: LEEME.txt", "sec": "bib", "orig": "04_Vigilancia_datos_originales/VOSviewer/LEEME.txt", "sha": "bde3e616bebf830bc8a0f1f20814738fbfaa667e74c4146eabb61b32f3dcc818", "size": 1378, "kind": "orig", "note": "", "hist": false, "file": "ev/04/VOSviewer/LEEME.txt", "fsize": 1378}, {"id": "RL-BIB-001", "title": "VOSviewer: cobertura.csv", "sec": "bib", "orig": "04_Vigilancia_datos_originales/VOSviewer/cobertura.csv", "sha": "a79ef2cb70254717415c8efcc801405440d97f853d3e2f17dddd2ae4333e12f0", "size": 1996, "kind": "orig", "note": "", "hist": false, "file": "ev/04/VOSviewer/cobertura.csv", "fsize": 1996}, {"id": "RL-BIB-001", "title": "VOSviewer: incidencia.csv", "sec": "bib", "orig": "04_Vigilancia_datos_originales/VOSviewer/incidencia.csv", "sha": "7b4eef8711d0c9a6b840b3b2ae1806c16e418641cc3080501330b91f15f67f19", "size": 14532, "kind": "orig", "note": "", "hist": false, "file": "ev/04/VOSviewer/incidencia.csv", "fsize": 14532}, {"id": "RL-BIB-001", "title": "VOSviewer: normalizacion.csv", "sec": "bib", "orig": "04_Vigilancia_datos_originales/VOSviewer/normalizacion.csv", "sha": "41079de0256468f89603b53e5c0f98164a9f59b6fde2d4d03e5a1cc99ff1ed61", "size": 11133, "kind": "orig", "note": "", "hist": false, "file": "ev/04/VOSviewer/normalizacion.csv", "fsize": 11133}, {"id": "RL-BIB-001", "title": "VOSviewer: principal_frecuencias.csv", "sec": "bib", "orig": "04_Vigilancia_datos_originales/VOSviewer/principal_frecuencias.csv", "sha": "900ae5463600881fc89100364a8806874d04ea7430bf2af9d01ffc61ac2a32ad", "size": 2563, "kind": "orig", "note": "", "hist": false, "file": "ev/04/VOSviewer/principal_frecuencias.csv", "fsize": 2563}, {"id": "RL-BIB-001", "title": "VOSviewer: principal_mapa.txt", "sec": "bib", "orig": "04_Vigilancia_datos_originales/VOSviewer/principal_mapa.txt", "sha": "f0e2ef4d0dec5cf710200819f04409bb230f0a618d27130d20d0e722ad74cd46", "size": 684, "kind": "orig", "note": "", "hist": false, "file": "ev/04/VOSviewer/principal_mapa.txt", "fsize": 684}, {"id": "RL-BIB-001", "title": "VOSviewer: principal_red.txt", "sec": "bib", "orig": "04_Vigilancia_datos_originales/VOSviewer/principal_red.txt", "sha": "99c61a597d132fe0787f512245b146ddaf54ce366896f51a3805564f3f8c56ec", "size": 938, "kind": "orig", "note": "", "hist": false, "file": "ev/04/VOSviewer/principal_red.txt", "fsize": 938}, {"id": "RL-BIB-001", "title": "VOSviewer: reproducir.py", "sec": "bib", "orig": "04_Vigilancia_datos_originales/VOSviewer/reproducir.py", "sha": "2e132c59c9605579fe4ee9acd86705cfcaad915afffc298bb66adc6367377cdb", "size": 3858, "kind": "orig", "note": "", "hist": false, "file": "ev/04/VOSviewer/reproducir.py.txt", "fsize": 3858}, {"id": "RL-BIB-001", "title": "VOSviewer: sensibilidad_frecuencias.csv", "sec": "bib", "orig": "04_Vigilancia_datos_originales/VOSviewer/sensibilidad_frecuencias.csv", "sha": "fd50bcfbcf62cc7ac3173c9fda8b94683def997ec5728c6c3c87d6b575cdc745", "size": 3101, "kind": "orig", "note": "", "hist": false, "file": "ev/04/VOSviewer/sensibilidad_frecuencias.csv", "fsize": 3101}, {"id": "RL-BIB-001", "title": "VOSviewer: sensibilidad_mapa.txt", "sec": "bib", "orig": "04_Vigilancia_datos_originales/VOSviewer/sensibilidad_mapa.txt", "sha": "d95ce5c86c695321003543c06a52ebb0c69d5e2c60c240359e26e59ebbf0c9f1", "size": 846, "kind": "orig", "note": "", "hist": false, "file": "ev/04/VOSviewer/sensibilidad_mapa.txt", "fsize": 846}, {"id": "RL-BIB-001", "title": "VOSviewer: sensibilidad_red.txt", "sec": "bib", "orig": "04_Vigilancia_datos_originales/VOSviewer/sensibilidad_red.txt", "sha": "319290323e38dc9ab320b999e902ef495036aa2ce08caf859d672a1c2e22dba6", "size": 1452, "kind": "orig", "note": "", "hist": false, "file": "ev/04/VOSviewer/sensibilidad_red.txt", "fsize": 1452}, {"id": "P01", "title": "Prompt P01: NotebookLM (ejecutado)", "sec": "ia", "orig": "05_IA_prompts_originales/P01_NotebookLM_original.txt", "sha": "d167588602983bcd00eb38a7301483345bf215472014f034082a47da76c107e7", "size": 1639, "kind": "orig", "note": "", "hist": false, "file": "ev/05/P01_NotebookLM_original.txt", "fsize": 1639}, {"id": "P02", "title": "Prompt P02: Perplexity (ejecutado)", "sec": "ia", "orig": "05_IA_prompts_originales/P02_Perplexity_original.txt", "sha": "7c21967ed050cec818951de03e410b474fa3539af8a4e18832b10aa2058a4670", "size": 1486, "kind": "orig", "note": "", "hist": false, "file": "ev/05/P02_Perplexity_original.txt", "fsize": 1486}, {"id": "P03", "title": "Prompt P03: ChatGPT, viabilidad (ejecutado)", "sec": "ia", "orig": "05_IA_prompts_originales/P03_ChatGPT_viabilidad_original.txt", "sha": "797d1e4740db51d60cd64442f69e28a25cd9c67ca7ba8e274d8a9a42d28d1509", "size": 1997, "kind": "orig", "note": "", "hist": false, "file": "ev/05/P03_ChatGPT_viabilidad_original.txt", "fsize": 1997}, {"id": "P01", "title": "Sesión NotebookLM exportada (15 páginas, vista en imágenes)", "sec": "ia", "orig": "05_IA_prompts_originales/notebook-s.pdf", "sha": "1c382e8e71858c300b705cbe326041445fff8346fe62f2984a3e4fb4f584f5f8", "size": 4209001, "kind": "pdf", "note": "", "hist": false, "pages": ["hist/notebook-s-01.webp", "hist/notebook-s-02.webp", "hist/notebook-s-03.webp", "hist/notebook-s-04.webp", "hist/notebook-s-05.webp", "hist/notebook-s-06.webp", "hist/notebook-s-07.webp", "hist/notebook-s-08.webp", "hist/notebook-s-09.webp", "hist/notebook-s-10.webp", "hist/notebook-s-11.webp", "hist/notebook-s-12.webp", "hist/notebook-s-13.webp", "hist/notebook-s-14.webp", "hist/notebook-s-15.webp"]}, {"id": "P02", "title": "Sesión Perplexity exportada (10 páginas, vista en imágenes)", "sec": "ia", "orig": "05_IA_prompts_originales/perplexity-s.pdf", "sha": "22ec6fec0e448b3719457180c363c70b4a09f4d1cbbd6833ee163e9aff7e136a", "size": 135552, "kind": "pdf", "note": "", "hist": false, "pages": ["hist/perplexity-s-01.webp", "hist/perplexity-s-02.webp", "hist/perplexity-s-03.webp", "hist/perplexity-s-04.webp", "hist/perplexity-s-05.webp", "hist/perplexity-s-06.webp", "hist/perplexity-s-07.webp", "hist/perplexity-s-08.webp", "hist/perplexity-s-09.webp", "hist/perplexity-s-10.webp"]}, {"id": "RL-BOL-001", "title": "Boletín tecnológico N.º 1 (06/12/2026)", "sec": "prod", "orig": "06_Productos_OVTT_R5_historicos/evidencias/boletin1.pdf", "sha": "5d4ace3c65bb8ec04dcfa60be464327aa8a9f819d91f8c1a014260b088fa3ee0", "size": 165495, "kind": "pdf", "note": "", "hist": false, "pages": ["hist/boletin1-01.webp", "hist/boletin1-02.webp"]}, {"id": "Piloto V0.4", "title": "INFORME_PILOTO_V04.md", "sec": "a", "orig": "07_Frente_A_ingenieria/INFORME_PILOTO_V04.md", "sha": "7293683cfa0fbc423222be2f95ff018a7d3b955e643152c36cebf76200dafc0f", "size": 6338, "kind": "orig", "note": "", "hist": false, "file": "ev/07/INFORME_PILOTO_V04.md", "fsize": 6338}, {"id": "Piloto V0.4", "title": "reproduccion.txt", "sec": "a", "orig": "07_Frente_A_ingenieria/reproduccion.txt", "sha": "b0633b6bbc105cdb91b78e38509c6da159096776d081db74f9d6d3afebf78633", "size": 1903, "kind": "orig", "note": "", "hist": false, "file": "ev/07/reproduccion.txt", "fsize": 1903}, {"id": "Piloto V0.4", "title": "analizar_piloto.py", "sec": "a", "orig": "07_Frente_A_ingenieria/analizar_piloto.py", "sha": "0d3d84e628e09ff7db6070c484da1d5e50e22f9513612084dc4db6ca34e5c75f", "size": 5040, "kind": "orig", "note": "", "hist": false, "file": "ev/07/analizar_piloto.py.txt", "fsize": 5040}, {"id": "Piloto V0.4", "title": "auditar_piloto.py", "sec": "a", "orig": "07_Frente_A_ingenieria/auditar_piloto.py", "sha": "7d1665bb5ff3c2a011d0fa07fc519097874b1ac276491f0b5340d08456bc8a05", "size": 4730, "kind": "orig", "note": "", "hist": false, "file": "ev/07/auditar_piloto.py.txt", "fsize": 4730}, {"id": "Piloto V0.4", "title": "metricas_piloto.csv", "sec": "a", "orig": "07_Frente_A_ingenieria/resultados/metricas_piloto.csv", "sha": "0cce0c14c6d735becafbe14530870b2d07428dfe26473d3dbd5607c0f1c77e35", "size": 4846, "kind": "orig", "note": "", "hist": false, "file": "ev/07/resultados/metricas_piloto.csv", "fsize": 4846}, {"id": "Piloto V0.4", "title": "resolucion_intervalos.csv", "sec": "a", "orig": "07_Frente_A_ingenieria/resultados/resolucion_intervalos.csv", "sha": "150d02fbc9f9d6131f2b97ddd0957267d0596c9c094caf56c84c00b09c615c01", "size": 1748, "kind": "orig", "note": "", "hist": false, "file": "ev/07/resultados/resolucion_intervalos.csv", "fsize": 1748}, {"id": "Piloto V0.4", "title": "diagnostico_control.csv", "sec": "a", "orig": "07_Frente_A_ingenieria/resultados/diagnostico_control.csv", "sha": "8848ede5768c504b4286f4b4538466a0eae32a79e7f06f0d358669d5dbcfcb76", "size": 274, "kind": "orig", "note": "", "hist": false, "file": "ev/07/resultados/diagnostico_control.csv", "fsize": 274}, {"id": "Piloto V0.4", "title": "auditoria_piloto.json", "sec": "a", "orig": "07_Frente_A_ingenieria/resultados/auditoria_piloto.json", "sha": "30d1703f7bb442c8d3e03eec76800f3914ce7f799a2303e39ceec39d4b503d6d", "size": 1845, "kind": "orig", "note": "", "hist": false, "file": "ev/07/resultados/auditoria_piloto.json", "fsize": 1845}, {"id": "V0.5 candidata", "title": "replay_v05.csv", "sec": "a", "orig": "07_Frente_A_ingenieria/resultados/replay_v05.csv", "sha": "4a02eba4fcfb47e04d7b7f96c527c3500194068fb24c5feec9e95dc01de72da3", "size": 26590, "kind": "orig", "note": "", "hist": false, "file": "ev/07/resultados/replay_v05.csv", "fsize": 26590}, {"id": "V0.5 candidata", "title": "cambio.diff", "sec": "a", "orig": "07_Frente_A_ingenieria/candidato_v05/cambio.diff", "sha": "39711df89e7b4a0e73a14f3909b9cbc2bf7dc6cd72a7840c23e144d80c871f4d", "size": 1360, "kind": "orig", "note": "", "hist": false, "file": "ev/07/candidato_v05/cambio.diff.txt", "fsize": 1360}, {"id": "V0.5 candidata", "title": "controlador_v05.py", "sec": "a", "orig": "07_Frente_A_ingenieria/candidato_v05/controlador_v05.py", "sha": "055d19375a6f20e1c5972294e8edfbbf26121bc425d779ad048c2d8bd45ce076", "size": 5053, "kind": "orig", "note": "", "hist": false, "file": "ev/07/candidato_v05/controlador_v05.py.txt", "fsize": 5053}, {"id": "V0.5 candidata", "title": "test_v05.py", "sec": "a", "orig": "07_Frente_A_ingenieria/candidato_v05/test_v05.py", "sha": "3fb57dc1645251d9a44d13e5ac1c12cb52bca2e4072e84e3d4343cf032c7bafb", "size": 2966, "kind": "orig", "note": "", "hist": false, "file": "ev/07/candidato_v05/test_v05.py.txt", "fsize": 2966}, {"id": "V0.5 candidata", "title": "pruebas.txt", "sec": "a", "orig": "07_Frente_A_ingenieria/candidato_v05/pruebas.txt", "sha": "e3d2a2e9e8c97daf97b0ed5586a70378c2eff3b0d60d5356d8d709d434d96de0", "size": 756, "kind": "orig", "note": "", "hist": false, "file": "ev/07/candidato_v05/pruebas.txt", "fsize": 756}, {"id": "Modelo C1", "title": "Informe de viabilidad integral y sostenibilidad", "sec": "c", "orig": "09_Frente_C_viabilidad_C1/01_Informe_Frente_C1.md", "sha": "50c3e1f70fd74443dc771d63d02704a21a7aff9755e821ab9eeee963c7394e0e", "size": 36008, "kind": "orig", "note": "", "hist": false, "file": "ev/09/01_Informe_Frente_C1.md", "fsize": 36008}, {"id": "Modelo C1", "title": "Modelo financiero (4 hojas exportadas a CSV con valores calculados)", "sec": "c", "orig": "09_Frente_C_viabilidad_C1/02_Modelo_financiero_C1.xlsx", "sha": "7f61e1b8d3cbe9d8988e50dbca859d13ed155797ad40280830d90fd05ddf947f", "size": 10551, "kind": "conv", "note": "SHA-256 del XLSX original", "hist": false, "files": ["ev/09/Modelo_C1_Supuestos.csv", "ev/09/Modelo_C1_Flujo.csv", "ev/09/Modelo_C1_Sensibilidad.csv", "ev/09/Modelo_C1_Energia.csv"]}]</script>
+<script id="pdata" type="application/json">[{"id": "P01", "label": "NotebookLM (ejecutado)", "file": "ev/05/P01_NotebookLM_original.txt", "text": "ROL: Actúa como analista de vigilancia tecnológica e inteligencia competitiva especializado en Ingeniería de Telecomunicaciones.\n\nCONTEXTO: Proyecto Integrador RuralLink, FIEE-UNMSM. Se propone diseñar y evaluar un sistema de transmisión audiovisual adaptativa orientado a QoS y QoE para telemedicina rural, basado en WebRTC y una política de adaptación según condiciones de red y modos de interacción.\n\nOBJETIVO: Transformar las fuentes cargadas en inteligencia tecnológica que fundamente la selección y diseño de RuralLink, aplicando los métodos de vigilancia tecnológica enseñados en los materiales docentes.\n\nRealiza:\n1. Identifica tendencias tecnológicas y señales débiles candidatas respaldadas por las fuentes. Distingue líneas de investigación de tendencias temporales demostradas.\n2. Compara RAW, WebRTC nativo y los antecedentes patentarios en una matriz funcional.\n3. Identifica coincidencias, contradicciones, limitaciones y posibles brechas tecnológicas.\n4. Determina qué mecanismos conviene incorporar, descartar o investigar en RuralLink.\n5. Vincula cada hallazgo con una decisión concreta de ingeniería.\n\nFORMATO: Tabla con identificador, hallazgo, clasificación, fuente exacta, página/sección/reivindicación, evidencia, limitación e implicación para RuralLink.\n\nRESTRICCIONES: Utiliza exclusivamente las fuentes cargadas. Distingue hechos, inferencias e hipótesis. No inventes referencias, datos ni resultados. No afirmes novedad mundial, patentabilidad, eficacia clínica ni superioridad experimental de RuralLink. Si una afirmación carece de evidencia suficiente, indícalo expresamente."}, {"id": "P02", "label": "Perplexity (ejecutado)", "file": "ev/05/P02_Perplexity_original.txt", "text": "ROL: Analista de vigilancia tecnológica e inteligencia competitiva en telecomunicaciones.\n\nCONTEXTO: Proyecto Integrador OVTT Nexus – RuralLink, FIEE-UNMSM. Sistema de transmisión audiovisual adaptativa mediante WebRTC para telemedicina rural, con horizonte 2026–2030.\n\nOBJETIVO: Identificar evidencia reciente que permita contrastar tres señales débiles candidatas previamente identificadas mediante vigilancia científica, patentaria y NotebookLM.\n\nInvestiga exclusivamente:\n1. Adaptación de comunicaciones audiovisuales en tiempo real sobre redes satelitales LEO, especialmente Starlink y WebRTC.\n2. Aplicación experimental de L4S al control de congestión y las comunicaciones multimedia interactivas.\n3. Adaptación audiovisual dependiente del contexto o modo de interacción, especialmente en teleasistencia y telesalud.\n\nPrioriza publicaciones de 2024–2026, artículos científicos, estándares, patentes y resultados de experimentos documentados.\n\nPresenta una tabla con:\n• Señal débil candidata.\n• Acontecimiento concreto.\n• Fecha.\n• Evidencia técnica verificable.\n• Fuente primaria y DOI, número de patente o URL.\n• Fuente independiente de contraste.\n• Limitación.\n• Posible implicación para RuralLink hacia 2030.\n• Indicador que debería monitorear el OVTT.\n\nDistingue una señal débil de una tendencia consolidada. No inventes resultados, referencias ni cifras. Si no existe evidencia suficiente para una señal, indícalo expresamente."}, {"id": "P03", "label": "ChatGPT, viabilidad (ejecutado)", "file": "ev/05/P03_ChatGPT_viabilidad_original.txt", "text": "Actúa como investigador senior en ingeniería de telecomunicaciones, evaluación económica de proyectos, vigilancia tecnológica, regulación y sostenibilidad.\n\nEste chat continúa el Proyecto Integrador OVTT Nexus – RuralLink, correspondiente al curso Servicios e Innovación en Telecomunicaciones de la FIEE-UNMSM.\n\nUtiliza exclusivamente las fuentes, instrucciones docentes y avances de este proyecto.\n\nLa investigación estratégica, prospectiva, comparación tecnológica, diseño del prototipo y evaluación experimental de RuralLink V0.3 ya se desarrollaron. Se ejecutaron los 30 ensayos definitivos y se procesaron sus resultados mediante Python. Adjunto el acta de transferencia y los archivos experimentales consolidados.\n\nNo reinicies actividades ya realizadas ni modifiques los resultados experimentales.\n\nContinúa directamente con la evaluación de viabilidad económica, normativa, ambiental y social, considerando:\n- Ficha Maestra RuralLink V1.0.\n- Plan de Vigilancia Tecnológica V1.0.\n- Sílabo, guía Capstone e indicaciones docentes de la Semana 15.\n- Materiales académicos de las clases correspondientes.\n- Resultados experimentales reales y sus limitaciones.\n- CAPEX, OPEX, flujo de caja, VAN, TIR y análisis de sensibilidad.\n- Marco normativo peruano y estándares internacionales aplicables.\n- Indicadores cuantificables de contribución a los ODS.\n- Matriz de viabilidad integral.\n\nPrioriza la ejecución efectiva sobre la planificación repetitiva. Desarrolla cálculos reproducibles, utiliza fuentes verificables y distingue datos reales, estimaciones y supuestos.\n\nNo atribuyas al prototipo superioridad global, validación clínica ni recuperación ante interrupciones totales, porque los resultados experimentales no lo respaldan.\n\nNuestro objetivo es completar la Fase 2 y posteriormente consolidar el informe final, portfolio digital y sustentación con el máximo rigor académico posible.\n\nComienza directamente con la evaluación de viabilidad económica."}]</script>
+<script>
+{
+const M=JSON.parse(document.getElementById('data').textContent);
+const PR=JSON.parse(document.getElementById('pdata').textContent);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const nf=(v,d=0)=>v.toLocaleString('es-PE',{minimumFractionDigits:d,maximumFractionDigits:d}).replace(/ |,(?=\d{3})/g,' ');
+const toast=t=>{const e=$('toast');e.textContent=t;e.style.display='block';clearTimeout(toast.h);toast.h=setTimeout(()=>e.style.display='none',2600)};
+const bars=(rows,max)=>rows.map(([l,v,t,c,hl])=>`<div class="r${hl?' hl':''}"><span>${esc(l)}</span><div class="t"><i style="width:${(100*Math.abs(v)/max).toFixed(1)}%;${c?'background:'+c:''}"></i></div><b>${t??v}</b></div>`).join('');
+/* lightbox */
+const lb=$('lb');let set=[],cur=0;
+const show=()=>{$('lbi').src=set[cur].src;$('lbi').alt=set[cur].cap;$('lbc').textContent=set[cur].cap;$('lbn').textContent=set.length>1?(cur+1)+' / '+set.length:'';$('lbp').hidden=$('lbx').hidden=set.length<2};
+const open=(s,i)=>{set=s;cur=i||0;show();try{lb.showModal()}catch(e){lb.setAttribute('open','')}};
+$('lbp').onclick=()=>{cur=(cur-1+set.length)%set.length;show()};$('lbx').onclick=()=>{cur=(cur+1)%set.length;show()};$('lbq').onclick=()=>lb.close();
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+document.addEventListener('keydown',e=>{if(!lb.open||set.length<2)return;if(e.key==='ArrowRight')$('lbx').click();if(e.key==='ArrowLeft')$('lbp').click()});
+const capsAll=M.filter(x=>x.sec==='cap');
+document.body.addEventListener('click',e=>{const b=e.target.closest('[data-pages]');if(b){const it=M[+b.dataset.pages];open(it.pages.map((p,i)=>({src:p,cap:it.title+' · p. '+(i+1)})),0)}const c=e.target.closest('[data-cap-i]');if(c)open(capsAll.map(x=>({src:x.file,cap:x.id+' · '+x.title})),+c.dataset.capI)});
+const capFig=(x,i)=>`<figure data-cap-i="${i}"><img src="${esc(x.file)}" alt="${esc(x.title)}" loading="lazy"><figcaption><span class="tag">${esc(x.id)}</span> ${esc(x.title)}</figcaption></figure>`;
+$('caps').innerHTML=capsAll.map((x,i)=>[x,i]).filter(([x])=>!x.file.includes('RL-BIB')&&!x.file.includes('cap.webp')).map(([x,i])=>capFig(x,i)).join('');
+$('vos').innerHTML=capsAll.map((x,i)=>[x,i]).filter(([x])=>x.file.includes('RL-BIB')).map(([x,i])=>capFig(x,i)).join('');
+/* 1 */
+const fun=(rows)=>rows.map(([b,s,w,c])=>`<div style="width:${w}%;background:${c}"><b>${b}</b><span>${s}</span></div>`).join('');
+const T=[['WebRTC',32],['QoE',26],['Congestion control',10],['Real-time communication',10],['5G',6],['Video conferencing',6],['Adaptive bitrate',5],['L4S',5],['Deep reinforcement learning',4],['Machine learning',4]];
+$('terms').innerHTML=bars(T.map(([l,v],i)=>[l,v,v,i<2?'var(--s1)':'#9dbbe9',i<2]),32);
+$('years').innerHTML=bars([['2024',22],['2025',15],['2026',30]],30);
+/* 2 venn */
+{const s=$('venn');const draw=()=>{const W=s.clientWidth,H=s.clientHeight,r=Math.min(H*0.42,W*0.26),cy=H/2,cx=W/2,o=r*0.42;
+s.innerHTML=`<svg viewBox="0 0 ${W} ${H}"><circle cx="${cx-o}" cy="${cy}" r="${r}" fill="#0f9a8f" fill-opacity=".55"/><circle cx="${cx+o}" cy="${cy}" r="${r}" fill="#2f6fd0" fill-opacity=".45"/>
+<text x="${cx-o-r*0.62}" y="${cy-6}" text-anchor="middle" font-family="Space Grotesk" font-weight="700" font-size="22" fill="#06323a">50</text><text x="${cx-o-r*0.62}" y="${cy+14}" text-anchor="middle" font-size="12.5" fill="#06323a">solo Lens</text>
+<text x="${cx}" y="${cy-2}" text-anchor="middle" font-family="Space Grotesk" font-weight="700" font-size="28" fill="#fff">251</text><text x="${cx}" y="${cy+18}" text-anchor="middle" font-size="12.5" fill="#fff">en ambas</text>
+<text x="${cx+o+r*0.62}" y="${cy-6}" text-anchor="middle" font-family="Space Grotesk" font-weight="700" font-size="22" fill="#06323a">43</text><text x="${cx+o+r*0.62}" y="${cy+14}" text-anchor="middle" font-size="12.5" fill="#06323a">solo WIPO</text>
+<text x="${cx-o}" y="${cy-r-8}" text-anchor="middle" font-weight="700" font-size="14" fill="#0f9a8f">Lens 301</text><text x="${cx+o}" y="${cy+r+20}" text-anchor="middle" font-weight="700" font-size="14" fill="#2f6fd0">WIPO 294</text></svg>`};
+const ro1=new ResizeObserver(draw);ro1.observe(s)}
+$('juris').innerHTML=bars([['EE. UU.',223],['PCT (WO)',67],['EPO',38],['China',7],['Australia',6],['Canadá',2],['R. Unido',1]].map(([l,v],i)=>[l,v,v,i?'#7cc9c1':null,!i]),223);
+$('appl').innerHTML=bars([['Adeia',41],['Qualcomm',34],['Synamedia',22],['Ericsson',13],['Tencent',12]],41);
+const CL=[['US12316886B2','Proximie','Telesalud con servidores híbridos','Solo emisor; sin grabación'],['US12309388B2','Tata','Codificación foveal/periférica','Resolución y FPS globales'],['US12069121B1','RingCentral','Eventos con superresolución','Dos terminales'],['WO2026080367A1','Stats','Sensores fijan tasas','Modo por tarea, sin sensores'],['US20250159034A1','Vonage','Padding en SFU','Sin SFU ni padding'],['US20240205274A1','Qualcomm','Modo de paquetes en la RAN','Capa de aplicación'],['US12041303B1','Amazon','Estimación por pérdidas','Límites sobre el nativo']];
+$('claims').innerHTML=CL.map(c=>`<div class="claim"><span class="id">${c[0]}</span><h4>${c[1]}</h4><div class="vs"><span class="mut">Reivindica</span><span>${c[2]}</span><b>RuralLink</b><span>${c[3]}</span></div></div>`).join('');
+const AC=[['MINSA – DIGTEL',3,3],['DIRESA Huancavelica',3,3],['GORE / DRTC Huancavelica',3,3],['Personal sanitario',2,3],['UNMSM / OVTT Nexus',2,3],['W3C / IETF',3,2],['Starlink',3,2],['MTC',3,2],['OSIPTEL',3,2],['Proximie',2,1],['Zoom / Microsoft',2,1],['LiveKit',2,1],['Población rural',1,3]];
+const cellBg=(i,n)=>i*n>=9?'#0f9a8f':i*n>=6?'#bfe6e2':'var(--soft)';
+let mh='<span></span><span class="ax">Interés bajo</span><span class="ax">Interés medio</span><span class="ax">Interés alto</span>';
+for(const inf of [3,2,1]){mh+=`<span class="ax" style="writing-mode:vertical-rl;transform:rotate(180deg)">Influencia ${['','baja','media','alta'][inf]}</span>`;for(const int of [1,2,3]){const a=AC.filter(x=>x[1]===inf&&x[2]===int);const dark=inf*int>=9;mh+=`<div class="c" style="background:${cellBg(inf,int)};${dark?'color:#fff':''}">${a.map(x=>`<span>${esc(x[0])}</span>`).join('')}</div>`}}
+$('actors').innerHTML=mh;
+const b1=M.findIndex(x=>x.id==='RL-BOL-001');
+/* Piezas de producto OVTT: diseño común */
+const pzCov=o=>`<header class="pz-cov" style="--c:${o.c};--c2:${o.c2}"><svg class="pz-orn" viewBox="0 0 200 200" aria-hidden="true"><circle cx="150" cy="50" r="80" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="18"/><circle cx="150" cy="50" r="38" fill="#fff" fill-opacity=".12"/></svg>
+<div class="pz-top"><span>OVTT NEXUS · RURALLINK</span><span>UNMSM · FIEE · Grupo 12</span></div>
+<div class="pz-kind"><span class="pz-code">${o.code}</span>${o.kind}</div>
+<h1>${o.title}</h1>${o.lead?`<p class="pz-lead">${o.lead}</p>`:''}
+<div class="pz-meta">${o.meta.map(m=>`<span>${m}</span>`).join('')}</div>
+${o.chips?`<div class="pz-chips">${o.chips.map(c=>`<span>${c}</span>`).join('')}</div>`:''}</header>`;
+const pzKp=(a,c)=>`<div class="pz-kp" style="--c:${c}">${a.map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('')}</div>`;
+const pzH=(n,t,c)=>`<h2 class="pz-h" style="--c:${c}"><b>${n}</b>${t}</h2>`;
+const pzCall=(k,t,c)=>`<div class="pz-call" style="--c:${c}"><span>${k}</span><p>${t}</p></div>`;
+const pzBars=(rows,max,c,unit='')=>`<div class="pz-bars" style="--c:${c}">${rows.map(([l,v,s])=>`<div><span>${l}</span><i><em style="width:${Math.max(2,v/max*100)}%;${s?'background:'+s:''}"></em></i><b>${String(v).replace('.',',')}${unit}</b></div>`).join('')}</div>`;
+const pzFoot=(t,c)=>`<footer class="pz-foot" style="--c:${c}">${t}</footer>`;
+const pzRefs=a=>`<div class="pz-refs"><h4>Referencias (APA 7)</h4>${a.map(r=>`<p>${r}</p>`).join('')}</div>`;
+const S1='#2f6fd0',S2='#0f9a8f',S3='#7b3fa0',S4='#e8771e',S5='#23955a',CO='#ff6f59',NI='#06323a';
+
+const DOCS={
+plan:{t:'Plan de Vigilancia Tecnológica · RL-OVTT-02.1',h:pzCov({c:S1,c2:NI,code:'RL-OVTT-02.1',kind:'Plan de Vigilancia Tecnológica · V1.0',title:'Qué vigilar, dónde, cada cuánto y para decidir qué',lead:'Identificar, evaluar y sistematizar información científica, tecnológica, competitiva y normativa para diseñar una política de transmisión audiovisual adaptativa sobre WebRTC en conectividad rural variable.',meta:['4 de diciembre de 2026','Semana 15','Versión 1.0'],chips:['FCV','KIT · KIQ','Matriz de fuentes','Ecuaciones','CRAAP','IA verificada']})+
+`<div class="pz-body">`+pzKp([['7','factores críticos'],['6','KIT → KIQ'],['13','fuentes vigiladas'],['7','ecuaciones'],['5','roles OVTT']],S1)+
+pzH(1,'Alcance',S1)+`<div class="pz-g3">${[['Tecnológico','WebRTC, RTP/RTCP, control de congestión, adaptación audiovisual'],['Geográfico','Perú; referencia: Marcas, Huancavelica'],['Aplicación','Control dermatológico programado, no crítico, simulado'],['Científico','Publicaciones y patentes recientes; antecedentes fundamentales aparte'],['Prospectivo','Horizonte 2026–2030'],['Fuera','Validación clínica, RA, SDN, codificación ROI']].map(([a,b],i)=>`<div class="pz-card"${i===5?' style="--c:#9aa4ab"':''}><h4>${a}</h4><p>${b}</p></div>`).join('')}</div>`+
+pzH(2,'Factores críticos de vigilancia',S1)+`<div class="pz-fcv">${[['FCV-01','Desempeño de red','Bitrate · RTT · jitter · pérdida','Alta'],['FCV-02','Adaptación multimedia','Resolución · FPS · bitrate · histéresis','Alta'],['FCV-03','Calidad audiovisual','SSIM · congelamientos · QoE','Alta'],['FCV-04','Conectividad rural','Cobertura · capacidad · terrestre y LEO','Alta'],['FCV-05','Propiedad intelectual','Patentes · familias · reivindicaciones','Alta'],['FCV-06','Regulación e interoperabilidad','Estándares · privacidad','Alta'],['FCV-07','Competitividad y sostenibilidad','Costos · datos · energía','Media']].map(([c,t,v,p])=>`<div><span class="pz-pill ${p==='Alta'?'hi':'md'}">${p}</span><small>${c}</small><h4>${t}</h4><p>${v}</p></div>`).join('')}</div>`+
+pzH(3,'De la pregunta a la decisión: KIT → KIQ',S1)+`<div class="pz-flow">${[['Adaptación audiovisual','¿Qué mecanismos complementan el control nativo de WebRTC?','Seleccionar la política adaptativa'],['QoS y QoE','¿Qué métricas evalúan la calidad con conectividad variable?','Definir indicadores experimentales'],['Banda ancha rural','¿Qué condiciones presentan los accesos terrestres y satelitales?','Sustentar perfiles de emulación'],['Innovación','¿Qué soluciones y patentes son similares?','Delimitar la diferenciación'],['Estándares y regulación','¿Qué requisitos condicionan la operación?','Fijar restricciones de diseño'],['Viabilidad','¿Qué alternativa exige menos recursos?','Orientar costos y sostenibilidad']].map(([k,q,d],i)=>`<div><b>KIT-0${i+1}</b><span class="k">${k}</span><span class="q">${q}</span><span class="d">${d}</span></div>`).join('')}</div>`+
+pzH(4,'Matriz de fuentes',S1)+`<div class="pz-g3">${[['Académica',S1,[['IEEE Xplore','Semanal'],['Scopus','Semanal'],['Web of Science','Quincenal']],'R1'],['Patentes',S2,[['PATENTSCOPE','Quincenal'],['Lens','Quincenal'],['Google Patents','Quincenal']],'R2'],['Institucional y mercado',S3,[['UIT','Mensual'],['INEI','Trimestral'],['MINSA','Mensual'],['OSIPTEL','Mensual']],'R3'],['Normativa',S4,[['MTC','Semanal']],'R5'],['Técnica',S5,[['W3C WebRTC','Semanal'],['IETF RFC','Semanal']],'R5']].map(([t,c,a,r])=>`<div class="pz-card" style="--c:${c}"><h4>${t} <small>${r}</small></h4><ul class="pz-src">${a.map(([n,f])=>`<li>${n}<span>${f}</span></li>`).join('')}</ul></div>`).join('')}</div>`+
+pzH(5,'Ecuaciones de búsqueda',S1)+`<div class="pz-q">${[['Q01','IEEE Xplore','("All Metadata":WebRTC) AND ("All Metadata":"congestion control" OR "All Metadata":"adaptive video" OR "All Metadata":QoE)'],['Q02','Scopus','TITLE-ABS-KEY(WebRTC AND ("congestion control" OR "video adaptation" OR QoE))'],['Q03','Web of Science','TS=(WebRTC AND ("congestion control" OR "video adaptation" OR QoE))'],['Q04','WIPO PATENTSCOPE','EN_ALLTXT:(WebRTC AND ("congestion control" OR "adaptive bitrate" OR "video adaptation"))'],['Q05','Lens','WebRTC AND ("adaptive bitrate" OR "congestion control")'],['Q06','Google Patents','(WebRTC OR "real-time video") AND ("bitrate adaptation" OR "congestion control")'],['Q07','Institucionales','site:inei.gob.pe · site:gob.pe/minsa · site:osiptel.gob.pe · site:gob.pe/mtc · site:itu.int · site:w3.org/TR/ · site:rfc-editor.org']].map(([q,b,e])=>`<div><b>${q}</b><span>${b}</span><code>${esc(e)}</code></div>`).join('')}</div>`+
+pzCall('Ejecución','Q01, Q02, Q04 y Q05 se ejecutaron el 06/12/2026 con ventana 2024–2026. Inclusión: estudios pertinentes, documentos oficiales, publicaciones arbitradas y patentes identificables. Exclusión: duplicados, publicidad sin respaldo y estudios solo clínicos.',S1)+
+pzH(6,'Roles e indicadores',S1)+`<div class="pz-g2"><div class="pz-roles">${[['R1','Coordinador','Planificación y literatura'],['R2','Analista de patentes','Propiedad intelectual'],['R3','Analista de mercado','Competencia y contexto'],['R4','Editor de boletines','Síntesis y trazabilidad'],['R5','Gestor de alertas','Estándares, regulación y señales']].map(([a,b,c])=>`<div><b>${a}</b><span><strong>${b}</strong>${c}</span></div>`).join('')}</div><div><p class="pz-mini">Metas operativas</p>${pzBars([['Cumplimiento',95],['Trazabilidad',100],['Pertinencia',80],['Verificación humana',100],['Triangulación',100]],100,S1,' %')}</div></div>`+
+pzH(7,'CRAAP aplicado: RFC 8836 (IETF, 2021)',S1)+`<div class="pz-g2"><div class="pz-gauge" style="--c:${S5}"><b>24<small>/25</small></b><span>Aprobada</span></div><div>${pzBars([['Actualidad',4],['Relevancia',5],['Autoridad',5],['Exactitud',5],['Propósito',5]],5,S5)}</div></div>`+
+pzH(8,'Primer hallazgo registrado',S1)+`<div class="pz-find"><div><small>RL-H001 · KIT-01 · 04/12/2026</small><h4>El control de congestión debe responder a variaciones de capacidad y retardo</h4><p>Fuente: RFC 8836, sección 2, requisitos 1 y 4. Implicación: fundamentar la adaptación dinámica de RuralLink. No demuestra mejoras experimentales.</p></div></div>`+
+pzH(9,'IA con verificación humana',S1)+`<div class="pz-g3">${[['2','fuentes independientes por hallazgo'],['3','fuentes por alerta'],['7','campos de registro por uso de IA']].map(([n,t])=>`<div class="pz-big" style="--c:${S1}"><b>${n}</b><span>${t}</span></div>`).join('')}</div>`+
+`</div>`+pzFoot('RL-OVTT-02.1 · Plan de Vigilancia Tecnológica · Grupo 12 · OVTT Nexus',S1)},
+
+bol1:{t:'Boletín tecnológico N.º 1 · RL-BOL-001',h:pzCov({c:S1,c2:S2,code:'RL-BOL-001',kind:'Boletín tecnológico N.º 01 · Vigilancia 2024–2026',title:'Transmisión audiovisual adaptativa para comunicaciones rurales',lead:'Codificador y control de congestión se coordinan para sostener la videollamada en redes variables.',meta:['6 de diciembre de 2026','Fuentes consultadas el 06/12/2026'],chips:['WebRTC','QoE','Control de congestión','LEO','Telesalud']})+
+`<div class="pz-body">`+pzKp([['67','registros científicos únicos'],['344','solicitudes de patente únicas'],['81','solicitudes candidatas']],S1)+
+pzH(1,'Tendencia identificada',S1)+`<div class="pz-g2"><div><p>La coordinación entre el control de congestión y la codificación de video cobra relevancia en redes variables. RAW integra bitrate, resolución, FPS, recuperación de pérdidas y búfer en escenarios rurales (Barrak et al., 2026); MAE acelera la respuesta del codificador (Meng et al., 2026).</p><p class="pz-mini">Frecuencia en el mapa (52 publicaciones)</p>${pzBars([['WebRTC',32],['QoE',26],['Control de congestión',10]],32,S1)}<p class="pz-note">WebRTC–QoE: 18 coocurrencias. Asociación del corpus, no tasa de mercado.</p></div><figure class="pz-fig"><img src="ev/03/RL-BIB-001_Network.webp" alt="Red de coocurrencias VOSviewer"><figcaption>Red de coocurrencias (VOSviewer)</figcaption></figure></div>`+
+pzH(2,'Análisis de impacto',S1)+`<div class="pz-g3">${[['Técnico',S1,'En Starlink, Teams no alcanzó 2,5 Mbps de subida hasta el 34,9 % del tiempo (Fries et al., 2026): medir bitrate, RTT, jitter, pérdida y congelamientos.'],['Económico',S4,'Menos tráfico innecesario podría bajar datos o sesiones repetidas. Beneficio hipotético: no se estiman ahorros.'],['Regulatorio',S3,'Plan Nacional de Telesalud 2026 y Reglamento de Protección de Datos (2024). Prototipo con material sintético, sin pacientes.']].map(([a,c,b])=>`<div class="pz-card" style="--c:${c}"><h4>${a}</h4><p>${b}</p></div>`).join('')}</div>`+
+pzH(3,'Implicaciones para el Perú',S1)+`<div class="pz-g2"><div class="pz-big" style="--c:${S2}"><b>10–15</b><span>teleconsultas mensuales reportadas en el puesto de salud de Marcas, con Starlink desde el 16/11/2026 (Gobierno Regional de Huancavelica, 2026)</span></div><div><p>Tener acceso no garantiza estabilidad audiovisual. La patente de Proximie (Carter y Vizgaitis, 2025) ya ajusta FPS, bitrate y resolución en telesalud: RuralLink delimita su aporte a la política de aplicación y su evaluación reproducible, sin afirmar novedad patentaria.</p></div></div>`+
+pzH(4,'Recomendaciones',S1)+`<div class="pz-steps">${[['01','Diseñar','Política en el terminal con getStats() y setParameters(): conversación, inspección y conectividad degradada, con histéresis y control nativo activo.'],['02','Evaluar','Comparar WebRTC nativo y RuralLink en perfiles emulados, con QoS, métricas asociadas a QoE y trazas reproducibles.'],['03','Validar','Contrastar necesidades con personal sanitario en una fase autorizada y completar la revisión de reivindicaciones.']].map(([n,t,d])=>`<div><b>${n}</b><h4>${t}</h4><p>${d}</p></div>`).join('')}</div>`+
+pzRefs(['Barrak, A. S., Hussein, A. A., Safey, H. y Meftin, N. K. (2026). Optimizing WebRTC protocol for seamless video conferencing in rural areas. <i>Proceedings of the International Conference on Applied Innovations in IT, 14</i>(1), 1213–1219. https://doi.org/10.25673/123721','Carter, C. R. y Vizgaitis, A. (2025). <i>Hybrid media distribution for telehealth sessions</i> (Patente de EE. UU. N.º 12,316,886). USPTO. https://patents.google.com/patent/US12316886B2/en','Fries, J., Matezki, Y., Bose, R. y Mohan, N. (2026). Looking at stars: Analyzing real-time video conferencing over Starlink. En <i>Proceedings of the 2026 ACM Internet Measurement Conference</i> (pp. 1143–1152). ACM. https://doi.org/10.1145/3777912.3839805','Gobierno Regional de Huancavelica. (2026, 16 de noviembre). <i>Localidad de Marcas en Castrovirreyna ya cuenta con internet satelital gratuito</i>. https://regionhuancavelica.gob.pe/localidad-de-marcas-en-castrovirreyna-ya-cuenta-con-internet-satelital-gratuito/','Meng, H., Zhuang, Y., Noushirvani, Y., Huang, X. y Meng, Z. (2026). MAE: More adaptive video encoder for consistent low latency in high-quality real-time communication. En <i>23rd USENIX Symposium on Networked Systems Design and Implementation</i> (pp. 1417–1430). USENIX Association.','Ministerio de Justicia y Derechos Humanos. (2024). <i>Decreto Supremo N.º 016-2024-JUS</i>. El Peruano.','Ministerio de Salud. (2026). <i>Resolución Ministerial N.º 293-2026-MINSA: Plan Nacional de Telesalud 2026</i>.'])+
+`</div>`+pzFoot('RL-BOL-001 · 06.12.2026 · Grupo 12 · OVTT Nexus',S1)},
+
+bol2:{t:'Boletín tecnológico N.º 2 · RL-BOL-002',h:pzCov({c:S2,c2:NI,code:'RL-BOL-002',kind:'Boletín tecnológico N.º 02',title:'Adaptación audiovisual bajo enlaces variables',lead:'WebRTC y QoE son el eje; la red, el transporte y el codificador deben medirse por separado.',meta:['8 de diciembre de 2026','Rol: Editor de boletines (R4)'],chips:['WebRTC–QoE','Codificador','LEO','ICE','L4S']})+
+`<div class="pz-body">`+pzKp([['32','documentos WebRTC'],['26','documentos QoE'],['18','coocurrencias'],['344','solicitudes precribadas']],S2)+
+pzH(1,'Titular y resumen',S2)+`<div class="pz-g2"><p>WebRTC y QoE forman el eje de la red de 52 documentos. De 67 registros científicos únicos, 22 son de 2024, 15 de 2025 y 30 de 2026. La vigilancia patentaria precribó 344 solicitudes únicas de Lens y WIPO.</p><div><p class="pz-mini">Registros únicos por año</p>${pzBars([['2024',22],['2025',15],['2026',30]],30,S2)}</div></div>`+
+pzH(2,'Hallazgo principal',S2)+`<div class="pz-g2"><div class="pz-card" style="--c:${S2}"><h4>Codificador · Meng et al. (2026)</h4><p>MAE acelera la reacción del codificador ante cambios de capacidad.</p></div><div class="pz-card" style="--c:${CO}"><h4>Acceso LEO · Fries et al. (2026)</h4><p>Miden cómo responde WebRTC a las perturbaciones del enlace satelital.</p></div></div>
+<p class="pz-mini" style="margin-top:16px">Prueba propia V0.4 frente al nativo (un ensayo por celda)</p><div class="pz-duel">${[['Inspección a 720p (intervalos)','P2 y P3','0/45','35/45'],['FPS global P2','fluidez','24,98','20,58'],['FPS global P3','fluidez','19,87','10,28'],['Recuperación P3 (s)','tras el corte','12,99','4,98'],['RTP recibido P2 (MB)','carga','7,82','8,16']].map(([a,b,n,v])=>`<div><span>${a}<small>${b}</small></span><em class="n">Nativo <b>${n}</b></em><em class="v">V0.4 <b>${v}</b></em></div>`).join('')}</div>`+
+pzH(3,'Evidencia de IA',S2)+pzCall('Human+AI','Señales candidatas propuestas con NotebookLM (P01) y Perplexity (P02) y verificadas en el DOI y en el acta de IETF 127 antes de publicarse.',S2)+
+pzH(4,'Relevancia estratégica y agenda',S2)+`<p>Una IPRESS rural puede usar FTTH, móvil/FWA o LEO: el valor depende de capacidad efectiva, continuidad, energía y autorización. La conectividad sola no prueba demanda ni utilidad clínica.</p><div class="pz-agenda">${[['Alta','Variación LEO','Registrar transitorios de capacidad y recuperación'],['Alta','Reacción del codificador','Medir FPS, SSIM y cobertura'],['Alta','Feedback ICE','Validar V0.5 con protocolo independiente'],['Media','SCReAMv2 / L4S','Revisar interoperabilidad; no integrar aún']].map(([p,s,a])=>`<div><span class="pz-pill ${p==='Alta'?'hi':'md'}">${p}</span><b>${s}</b><span>${a}</span></div>`).join('')}</div>`+
+pzRefs(['Fries, J., Matezki, Y., Bose, R. y Mohan, N. (2026). Looking at stars: Analyzing real-time video conferencing over Starlink. En <i>Proceedings of the 2026 ACM Internet Measurement Conference</i> (pp. 1143–1152). ACM. https://doi.org/10.1145/3777912.3839805','Internet Engineering Task Force. (2026, 19 de noviembre). <i>Minutes IETF 127: CCWG</i>. https://datatracker.ietf.org/doc/minutes-127-ccwg/00/','Meng, H., Zhuang, Y., Noushirvani, Y., Huang, X. y Meng, Z. (2026). MAE: More adaptive video encoder for consistent low latency in high-quality real-time communication. En <i>23rd USENIX Symposium on Networked Systems Design and Implementation</i> (pp. 1417–1430).'])+
+`</div>`+pzFoot('RL-BOL-002 · 08.12.2026 · Grupo 12 · OVTT Nexus · Editor de boletines',S2)},
+
+alt:{t:'Alerta tecnológica · RL-ALT-001',h:pzCov({c:'#e2483a',c2:'#8a1d2c',code:'RL-ALT-001',kind:'Alerta tecnológica',title:'La variabilidad del acceso LEO afecta a WebRTC',lead:'Impacto potencial ALTO · Confianza media-alta en el hallazgo externo',meta:['8 de diciembre de 2026','Rol: Gestor de alertas (R5)'],chips:['LEO','WebRTC','Codificador','SCReAMv2','L4S']})+
+`<div class="pz-body"><div class="pz-g2"><div class="pz-big" style="--c:#e2483a"><b>34,9 %</b><span>del tiempo, como máximo, Teams no alcanzó el objetivo de subida de 2,5 Mbps sobre Starlink (Fries et al., 2026)</span></div><div class="pz-sem"><div class="on"><b>Impacto</b>Alto</div><div><b>Confianza</b>Media-alta</div><div><b>Vigilancia</b>Mensual</div></div></div>`+
+pzH(1,'Señal',CO)+`<p>En IMC 2026 se midió WebRTC sobre Starlink: reconfiguraciones y traspasos satelitales son perturbaciones relevantes. Meng et al. (2026) estudian la respuesta lenta del codificador. El 19 de noviembre de 2026, IETF 127 discutió SCReAMv2 y pruebas de interoperabilidad L4S.</p>`+
+pzH(2,'Relevancia para RuralLink',CO)+`<div class="pz-g2"><p>RuralLink opera sobre IP y no controla el acceso. En V0.4 la inspección llegó a 720p en 35 de 45 intervalos por perfil, con menos FPS y más carga RTP.</p>${pzBars([['Nativo',0,'#9aa4ab'],['V0.4',35]],45,CO,'/45')}</div>`+
+pzH(3,'Acciones recomendadas',CO)+`<ul class="pz-check">${['Verificar la respuesta ante cambios de enlace con reinicio ICE idéntico en ambos brazos.','Vigilar L4S y SCReAMv2 cada mes; adoptarlos solo con compatibilidad demostrada.','Registrar potencia, continuidad de energía y RTP por sesión antes de evaluar carbono o costo.','No usar datos de pacientes.'].map(x=>`<li>${x}</li>`).join('')}</ul>`+
+`<div class="pz-gl">${[['LEO','órbita baja'],['RTC','comunicación en tiempo real'],['ICE','establecimiento de conectividad'],['L4S','baja latencia y pérdida, rendimiento escalable']].map(([a,b])=>`<span><b>${a}</b> ${b}</span>`).join('')}</div>`+
+pzRefs(['Fries, J., Matezki, Y., Bose, R. y Mohan, N. (2026). Looking at stars: Analyzing real-time video conferencing over Starlink. ACM IMC. https://doi.org/10.1145/3777912.3839805','Internet Engineering Task Force. (2026, 19 de noviembre). <i>Minutes IETF 127: CCWG</i>. https://datatracker.ietf.org/doc/minutes-127-ccwg/00/','Meng, H. et al. (2026). MAE: More adaptive video encoder for consistent low latency in high-quality real-time communication. NSDI 26.'])+
+`</div>`+pzFoot('RL-ALT-001 · 08.12.2026 · Grupo 12 · OVTT Nexus · Gestor de alertas',CO)},
+
+ficha:{t:'Fichas técnicas · RL-COMP-001 y RL-STD-001',h:pzCov({c:S4,c2:'#a04a0c',code:'RL-COMP-001 · RL-STD-001',kind:'Fichas técnicas',title:'Redes de acceso y mapa de estándares',lead:'Qué red puede sostener la videoconsulta y qué estándar gobierna cada capa.',meta:['Diciembre de 2026','Fuentes: 3GPP · UIT · IETF · W3C'],chips:['4G LTE','5G NR','FTTH','FWA','LEO','IMT-2020']})+
+`<div class="pz-body">`+pzH(1,'4G frente a 5G (requisitos de radio)',S4)+
+`<div class="pz-vs"><div class="a"><h4>4G LTE / LTE-A</h4><small>3GPP TS 36.300 · UIT-R M.2134</small><p>eNodeB · EPC</p></div><div class="b"><h4>5G NR / IMT-2020</h4><small>3GPP TS 38.300 · UIT-R M.2410</small><p>gNodeB · 5GC en SA</p></div></div>
+<div class="pz-g2"><div><p class="pz-mini">Eficiencia espectral pico (bit/s/Hz)</p>${pzBars([['4G · bajada',15,'#f3b07a'],['5G · bajada',30],['4G · subida',6.75,'#f3b07a'],['5G · subida',15]],30,S4)}</div><div><p class="pz-mini">Latencia de plano de usuario (ms)</p>${pzBars([['4G',10,'#f3b07a'],['5G eMBB',4],['5G URLLC',1]],10,S4)}<p class="pz-note">4G: menos de 10 ms. 5G: 20/10 Gbit/s pico y 10⁶ dispositivos/km².</p></div></div>`+
+pzCall('Para RuralLink','4G basta si la subida, la continuidad y el RTT lo permiten; 5G da más capacidad, pero no asegura el RTT de extremo a extremo. Son requisitos de interfaz, no velocidades comerciales.',S4)+
+pzH(2,'Tecnologías de acceso en territorio',S4)+`<div class="pz-g4">${[['FTTH','Capacidad y estabilidad','Obra civil','Preferible si existe y es sostenible'],['HFC / DOCSIS','Reutiliza coaxial','Subida compartida','Verificar cobertura y congestión'],['4G/5G FWA','Despliegue inalámbrico','Espectro, señal, energía','Verificar la subida real'],['LEO','Llega a zonas remotas','Variabilidad y energía','Donde no hay acceso terrestre']].map(([t,p,m,d])=>`<div class="pz-card" style="--c:${S4}"><h4>${t}</h4><p><span class="pz-plus">+</span>${p}<br><span class="pz-minus">−</span>${m}</p><p class="pz-dec">${d}</p></div>`).join('')}</div>`+
+pzH(3,'Mapa de estándares por capa',S4)+`<div class="pz-stack">${[['Aplicación RTC','W3C WebRTC · WebRTC Stats','APIs de envío y estadísticas',S1],['Control','IETF RFC 8836','Congestión: el supervisor no reemplaza al nativo',S1],['Transporte','IETF RFC 3550 · 8834 · 8835','RTP/RTCP',S2],['Conectividad y seguridad','RFC 8445 (ICE) · RFC 8827','Reinicio ICE',S2],['Evaluación','UIT-T P.10/G.100 · P.910','Vocabulario QoE y evaluación subjetiva',S3],['Acceso móvil','3GPP TS 36.300 / 38.300','LTE/NR como red IP',S4],['Acceso fijo','UIT-T G.984 · DOCSIS','FTTH / HFC',S4],['Vigilancia futura','RFC 9330 / 9331 (L4S)','Experimental, no implementado','#9aa4ab'],['Radiodifusión (contexto)','ISDB-T · DVB-T2 · DRM','TDT y radio digital','#9aa4ab']].map(([l,s,u,c])=>`<div style="--c:${c}"><span>${l}</span><b>${s}</b><em>${u}</em></div>`).join('')}</div>`+
+`</div>`+pzFoot('RL-COMP-001 · RL-STD-001 · Grupo 12 · OVTT Nexus',S4)}
+};
+Object.assign(DOCS,{
+av1:{t:'Avance 1 · Problema y oportunidad',h:pzCov({c:S1,c2:NI,code:'AVANCE 1',kind:'Semana 13 · 5 %',title:'Tener cobertura no garantiza una videoconsulta útil',lead:'¿Qué compromisos de calidad presenta una política contextual sobre WebRTC frente al control nativo en redes variables, y bajo qué condiciones sería viable al 2030?',meta:['Caso simulado: Marcas, Castrovirreyna (Huancavelica)','Telemedicina rural no crítica'],chips:['5 preguntas','Objetivo general','OE1–OE4','ODS']})+
+`<div class="pz-body">`+pzKp([['5','preguntas del problema'],['4','objetivos específicos'],['5','metas ODS vinculadas']],S1)+
+pzH(1,'El problema en cinco preguntas',S1)+`<div class="pz-five">${[['¿Qué ocurre?','Capacidad, retardo, pérdida y energía fluctúan: la videoconsulta se degrada.'],['¿Dónde?','Zonas rurales andinas; referencia: Marcas (Huancavelica).'],['¿A quiénes?','Personal sanitario en control dermatológico no crítico, pacientes e IPRESS.'],['¿Por qué importa?','Conversar exige fluidez; inspeccionar exige detalle. El control nativo no distingue la tarea.'],['¿Por qué ahora?','Starlink gratuito en Marcas (nov. 2026) y Plan Nacional de Telesalud 2026.']].map(([q,a],i)=>`<div><b>${i+1}</b><h4>${q}</h4><p>${a}</p></div>`).join('')}</div>`+
+pzH(2,'Objetivos',S1)+pzCall('Objetivo general','Evaluar qué compromisos de calidad presenta una política contextual sobre WebRTC frente al control nativo en redes variables, y bajo qué condiciones sería viable al 2030.',S1)+
+`<div class="pz-g4">${[['OE1',S1,'Identificar información científica, patentaria, actores y señales'],['OE2',S3,'Caracterizar sistemas, estándares y futuros'],['OE3',S4,'Diseñar el prototipo y compararlo con el nativo'],['OE4',S5,'Evaluar la viabilidad económica, normativa y sostenible']].map(([a,c,b])=>`<div class="pz-big" style="--c:${c}"><b>${a}</b><span>${b}</span></div>`).join('')}</div>`+
+pzH(3,'ODS vinculados',S1)+`<div class="pz-ods">${[['3.8','Salud','#4c9f38'],['9.1','Infraestructura','#fd6925'],['10.2','Inclusión','#dd1367'],['12.5','Residuos','#bf8b2e'],['13.2','Clima','#3f7e44']].map(([n,t,c])=>`<div style="background:${c}"><b>ODS ${n}</b>${t}</div>`).join('')}</div>`+
+`</div>`+pzFoot('Avance 1 · Grupo 12 · OVTT Nexus',S1)},
+
+av2:{t:'Avance 2 · Solución y viabilidad',h:pzCov({c:S4,c2:S5,code:'AVANCE 2',kind:'Semana 14 · 5 %',title:'Una política por tarea clínica sobre WebRTC, viable con condiciones',lead:'RuralLink complementa, sin reemplazar, el control nativo: lee getStats(), decide el modo con histéresis y aplica setParameters().',meta:['Prototipo V0.4 · TRL 3','Flujo a 3 años'],chips:['Arquitectura','UIT · 3GPP · IETF · W3C','CAPEX · OPEX','VAN · TIR','MTC · OSIPTEL']})+
+`<div class="pz-body">`+pzKp([['S/ 6 000','CAPEX'],['S/ 153,07','OPEX mensual'],['S/ 1 117,13','VAN a 3 años'],['22,56 %','TIR vs COK 12 %']],S4)+
+pzH(1,'Solución',S4)+`<div class="pz-arch">${[['Medir','getStats()','RTT · pérdida · FPS · resolución'],['Decidir','Política por tarea','Conversación ↔ inspección, con histéresis'],['Aplicar','setParameters()','Resolución, FPS y bitrate máximos'],['Proteger','Control nativo activo','La congestión sigue en WebRTC']].map(([a,b,c],i)=>`<div><small>${i+1} · ${a}</small><b>${b}</b><span>${c}</span></div>`).join('')}</div>`+
+`<div class="pz-g2" style="margin-top:14px"><div class="pz-big" style="--c:${S4}"><b>35/45</b><span>intervalos de inspección a 720p con V0.4, frente a 0/45 del nativo, por perfil</span></div><div class="pz-big" style="--c:#9aa4ab"><b>−17,65 % / −48,28 %</b><span>de FPS en P2 / P3, con +4,27 % / +2,35 % de carga RTP. Detalle a cambio de fluidez.</span></div></div>`+
+pzH(2,'Viabilidad económica',S4)+`<div class="pz-g2"><div>${pzBars([['COK',12,'#9aa4ab'],['TIR',22.56]],25,S5,' %')}<p class="pz-note">Suscripción hipotética de S/ 400 mensuales a una IPRESS.</p></div>`+pzCall('Dictamen','Viabilidad condicionada: VAN y TIR se vuelven negativos con desviaciones del 20 %. No invertir sin contrato.',CO)+`</div>`+
+pzH(3,'Normativa y sostenibilidad',S4)+`<div class="pz-gl">${['MTC','OSIPTEL Res. 214-2024-CD','D.S. 005-2021-SA Telesalud','Plan Nacional de Telesalud 2026','D.S. 016-2024-JUS Datos','Ley 32069 Contrataciones','D.S. 009-2019-MINAM RAEE'].map(x=>`<span><b>●</b> ${x}</span>`).join('')}</div>`+
+`</div>`+pzFoot('Avance 2 · Grupo 12 · OVTT Nexus',S4)},
+
+av3:{t:'Avance 3 · Informe final y portafolio',h:pzCov({c:S5,c2:NI,code:'AVANCE 3',kind:'Semana 15 · 10 %',title:'Informe final de 15 páginas y portafolio activo',lead:'Todo lo trabajado en un informe APA 7 y en este sitio web con productos, dashboard, auditoría de IA y evidencias.',meta:['Informe: máx. 15 páginas','Portafolio: sitio web'],chips:['APA 7','Productos OVTT','Dashboard','Ética IA','SHA-256']})+
+`<div class="pz-body">`+pzKp([['15','páginas máximo'],['9','productos OVTT'],['20','referencias'],['4 × 25 %','criterios de la rúbrica']],S5)+
+pzH(1,'Estructura del informe',S5)+pzBars([['Resumen / Abstract',1],['Introducción y vigilancia OVTT',3],['Arquitectura y prospectiva',4],['Viabilidad y sostenibilidad',4],['Conclusiones, APA 7 y bitácora IA',3]],4,S5,' pág.')+
+pzH(2,'Qué contiene el portafolio',S5)+`<div class="pz-g3">${[['Productos semanales','Plan, boletines, alerta, fichas, actores, roadmap y TRL','#productos'],['Dashboard interactivo','16 indicadores con filtros','#dashboard'],['Human+AI','Declaración, registro de 7 campos y prompts','#ia'],['Evidencias','Archivos originales con SHA-256','#evidencias'],['Referencias','20, en APA 7','#referencias'],['Ruta del Capstone','5 etapas, de vigilar a viabilidad','#e1']].map(([t,d,h])=>`<a class="pz-card pz-link" href="${h}" style="--c:${S5}"><h4>${t} →</h4><p>${d}</p></a>`).join('')}</div>`+
+pzH(3,'Rúbrica, criterio por criterio',S5)+`<div class="pz-g4">${[['OVTT y patentes',S1,'Boletines, alerta, Lens/WIPO, señales'],['Diseño y prospectiva',S3,'UIT/3GPP, roadmap, TRL'],['Viabilidad',S5,'VAN/TIR 3 años, ODS'],['APA 7 y ética IA',CO,'Portafolio activo y auditoría IA']].map(([t,c,d])=>`<div class="pz-big" style="--c:${c}"><b>25 %</b><span><strong>${t}</strong><br>${d}</span></div>`).join('')}</div>`+
+`</div>`+pzFoot('Avance 3 · Grupo 12 · OVTT Nexus',S5)},
+
+av4:{t:'Avance 4 · Sustentación',h:pzCov({c:CO,c2:NI,code:'AVANCE 4',kind:'Semana 16 · 5 %',title:'Del problema a la decisión: resultados por objetivo',lead:'Una política contextual puede desplazar el compromiso entre detalle y fluidez en laboratorio; su valor, viabilidad e impacto dependen de evidencia futura.',meta:['Exposición de 15 min y 10 min de preguntas','Participan los cuatro integrantes'],chips:['OE1–OE4','Conclusiones','Limitaciones','Siguientes pasos']})+
+`<div class="pz-body">`+pzKp([['67 · 344','registros y solicitudes'],['35/45','inspección a 720p'],['TRL 3','madurez actual'],['VAN > 0','viabilidad condicionada']],CO)+
+pzH(1,'Hallazgos y conclusiones por objetivo',CO)+`<div class="pz-oe">${[['OE1','Vigilancia',S1,'67 registros · 344 solicitudes · 7 cotejos · 3 señales','La oportunidad es la adaptación por tarea; vigilar LEO, L4S y reivindicaciones','#e1'],['OE2','Sistemas y futuros',S3,'SPEET-LC · CLA · escenarios E1–E4 · roadmap · TRL','Adaptar exige continuidad y adopción; E2 guía el diseño','#e3'],['OE3','Prototipo',S4,'720p en 35/45 frente a 0/45 · FPS −17,65 % / −48,28 %','Más detalle a costa de fluidez; validar V0.5','#e4'],['OE4','Viabilidad',S5,'VAN S/ 1 117,13 · TIR 22,56 % > COK 12 %','Viable solo bajo supuestos; contrato antes de invertir','#e5']].map(([o,n,c,h,d,l])=>`<a href="${l}" style="--c:${c}"><b>${o}</b><span class="n">${n}</span><span class="h">${h}</span><span class="d">${d}</span></a>`).join('')}</div>`+
+pzH(2,'Limitaciones',CO)+`<div class="pz-g3">${[['Red emulada','tc/netem en laboratorio, sin mediciones en Marcas'],['Medios sintéticos','sin pacientes ni datos clínicos'],['Pocos ensayos','un par por perfil; resultados exploratorios']].map(([a,b])=>`<div class="pz-card" style="--c:#9aa4ab"><h4>${a}</h4><p>${b}</p></div>`).join('')}</div>`+
+pzH(3,'Siguientes pasos',CO)+`<div class="pz-steps">${[['01','Confirmar','Ejecutar P1–P3 con cinco pares por perfil y criterios fijados antes.'],['02','Validar','Contrastar con una IPRESS la necesidad, la privacidad y la contingencia.'],['03','Invertir con compromiso','Ningún gasto sin compromiso de compra; recalcular VAN con costos reales.']].map(([n,t,d])=>`<div><b>${n}</b><h4>${t}</h4><p>${d}</p></div>`).join('')}</div>`+
+`</div>`+pzFoot('Avance 4 · Grupo 12 · OVTT Nexus',CO)}
+});
+
+const PRODS=[
+['plan','RL-OVTT-02.1','Plan de Vigilancia','04/12/2026',S1,NI,['7 FCV','6 KIT/KIQ','7 ecuaciones'],'Leer plan'],
+['bol1','RL-BOL-001','Boletín N.º 1','06/12/2026',S1,S2,['Tendencia','Impacto','Perú'],'Leer boletín'],
+['bol2','RL-BOL-002','Boletín N.º 2','08/12/2026',S2,NI,['WebRTC–QoE','V0.4','Agenda'],'Leer boletín'],
+['alt','RL-ALT-001','Alerta tecnológica','08/12/2026','#e2483a','#8a1d2c',['LEO','Impacto alto'],'Leer alerta'],
+['ficha','RL-COMP-001','Fichas técnicas','Diciembre 2026',S4,'#a04a0c',['4G/5G','Acceso','Estándares'],'Leer fichas'],
+['#e2','RL-ACT-001','Matriz de actores','13 actores',S2,S5,['Influencia','Interés'],'Ver matriz'],
+['#e3','RL-ROAD-001','Roadmap 2026–2030','Puertas G1–G4',S3,NI,['3 carriles','Escenario E2'],'Ver roadmap'],
+['#e3','RL-TRL-001','Matriz TRL','TRL 3 alcanzado',S3,S1,['TRL 1–9','Evidencia'],'Ver TRL'],
+['#dashboard','RL-DASH-001','Dashboard','16 indicadores',NI,S1,['Filtros','Señales'],'Abrir dashboard']];
+$('prods').innerHTML=PRODS.map(([k,id,t,d,c,c2,ch,btn])=>{const link=k.startsWith('#');return `<${link?`a href="${k}"`:`button type="button" data-doc="${k}"`} class="pc" style="--c:${c};--c2:${c2}"><span class="pc-top"><span class="pc-code">${id}</span><span class="pc-t">${t}</span><span class="pc-d">${d}</span></span><span class="pc-b"><span class="pc-ch">${ch.map(x=>`<i>${x}</i>`).join('')}</span><span class="pc-go">${btn} →</span></span></${link?'a':'button'}>`}).join('');
+const dd=$('dd');$('ddq').onclick=()=>dd.close();dd.addEventListener('click',e=>{if(e.target===dd)dd.close()});
+document.body.addEventListener('click',e=>{const b=e.target.closest('[data-doc]');if(!b)return;const d=DOCS[b.dataset.doc];$('ddt').textContent=d.t;$('ddb').className='img doc pzw';$('ddb').innerHTML=d.h;$('ddb').scrollTop=0;try{dd.showModal()}catch(_){dd.setAttribute('open','')}});
+const IAR=[['NotebookLM','Convertir las fuentes cargadas en inteligencia para el diseño','P01','Señales candidatas y matriz funcional RAW · WebRTC · patentes','Fuentes cargadas y reivindicaciones','Se descartaron SFU, FEC, RTCDataChannel y jitterBufferTarget por no estar implementados','Delimitar el aporte a la política por tarea'],
+['Perplexity','Contrastar tres señales débiles con evidencia 2024–2026','P02','Eventos, fechas y fuentes para LEO, L4S y adaptación por tarea','DOI de Fries et al. (2026) y acta IETF 127','L4S se reclasificó como señal en seguimiento, no desplegada; S3 con evidencia indirecta','Alerta RL-ALT-001 y vigilancia mensual de L4S'],
+['ChatGPT','Evaluar la viabilidad económica, normativa, ambiental y social','P03','Modelo CAPEX/OPEX, flujo a 3 años, VAN, TIR y sensibilidad','Recálculo en el modelo financiero y tarifas publicadas','Se retiró el ahorro de tráfico no acreditado; COK, ingreso y costos quedan como supuestos','Viabilidad condicionada; no invertir sin contrato'],
+['Claude','Editar el informe final y maquetar este portafolio','Instrucción de edición: usar solo los archivos del equipo','Estructura de 15 páginas, figuras, formato APA y portafolio','Cifras cotejadas con los archivos fuente','Ajustes del equipo sobre estilo, rúbrica y contenido','El equipo aprueba el contenido final']];
+document.querySelector('#iareg tbody').innerHTML=IAR.map(r=>'<tr>'+r.map((c,i)=>`<td>${i===0?'<b>'+c+'</b>':i===2&&/^P0/.test(c)?'<span class="tag">'+c+'</span>':c}</td>`).join('')+'</tr>').join('');
+/* 3 TRL */
+const TR=['Principios','Concepto','Prueba de concepto','Validación en laboratorio','Entorno relevante','Demostración','Entorno operativo','Cualificado','Operación'];
+$('trl').innerHTML=TR.map((t,i)=>`<div class="${i<2?'done':i===2?'now':''}"><b>${i+1}</b><span>${t}${i===2?' · actual':''}</span></div>`).join('');
+/* 4 duel */
+const D={P2:[['FPS global','fps',24.98,20.58,'−17,65 %'],['FPS en inspección','fps',25.16,19.09,'−24 %'],['Inspección a 720p','int.',0,35,'0 → 35 de 45'],['Carga RTP (MB)','MB',7.82,8.16,'+4,27 %']],P3:[['FPS global','fps',19.87,10.28,'−48,28 %'],['FPS en inspección','fps',26.20,8.76,'−67 %'],['Inspección a 720p','int.',0,35,'0 → 35 de 45'],['Carga RTP (MB)','MB',3.59,3.67,'+2,35 %'],['Recuperación tras corte (s)','s',12.99,4.98,'12,99 → 4,98 s']]};
+const dec=v=>String(v).replace('.',',');
+const duel=p=>{$('duel').innerHTML='<div class="duel">'+D[p].map(([t,u,a,b,d])=>{const mx=Math.max(a,b,u==='int.'?45:0)||1;return `<div class="box"><h4>${t}<em>${d}</em></h4><div class="pair"><span>Nativo</span><div class="t"><i style="width:${100*a/mx}%;background:#9aa8ae"></i></div><b>${u==='int.'?a+'/45':dec(a)}</b></div><div class="pair"><span>V0.4</span><div class="t"><i style="width:${100*b/mx}%;background:var(--s4)"></i></div><b>${u==='int.'?b+'/45':dec(b)}</b></div></div>`}).join('')+'</div>';
+document.querySelectorAll('[data-p]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.p===p))};
+document.querySelectorAll('[data-p]').forEach(x=>x.addEventListener('click',()=>duel(x.dataset.p)));duel('P2');
+$('replay').innerHTML=bars([['P2 V0.4',27,null,'#f3b37f'],['P2 V0.5',3,null,'var(--s4)'],['P3 V0.4',30,null,'#f3b37f'],['P3 V0.5',8,null,'var(--s4)']],30);
+/* 5 finance */
+$('fk').innerHTML=[['S/ 1 117,13','VAN (COK 12 %)'],['22,56 %','TIR'],['2,47 años','recuperación descontada'],['S/ 361,24','precio mínimo mensual'],['9,69 %','margen sobre ese mínimo']].map(([b,s])=>`<div style="background:#fff"><b style="color:var(--s5)">${b}</b><span class="mut">${s}</span></div>`).join('');
+{const s=$('cash');const F=[-6000,2963.21,2963.21,2963.21],C=[-6000,-3354.28,-992.03,1117.13];
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight,ml=W<520?44:62,mr=24,mt=24,mb=44,lo=-7000,hi=4000;const y=v=>mt+(hi-v)/(hi-lo)*(H-mt-mb);const bw=(W-ml-mr)/4;const x=i=>ml+bw*i+bw/2;
+let g='';for(const t of [-6000,-4000,-2000,0,2000,4000]){if(W<520&&t%4000)continue;g+=`<line x1="${ml}" x2="${W-mr}" y1="${y(t)}" y2="${y(t)}" stroke="${t?'#e3e9eb':'#10202a'}" stroke-width="${t?1:1.5}"/><text x="${ml-8}" y="${y(t)+4}" text-anchor="end" font-size="12.5" fill="#51616b">${nf(t)}</text>`}
+F.forEach((v,i)=>{const top=Math.min(y(v),y(0)),h=Math.abs(y(v)-y(0));g+=`<rect x="${x(i)-bw*0.28}" width="${bw*0.56}" y="${top}" height="${h}" rx="5" fill="${v<0?'#d64541':'#23955a'}"/><text x="${x(i)}" y="${H-24}" text-anchor="middle" font-size="13" font-weight="600" fill="#10202a">Año ${i}</text>`});
+g+=`<polyline points="${C.map((v,i)=>x(i)+','+y(v)).join(' ')}" fill="none" stroke="#ff6f59" stroke-width="3.5"/>`;
+C.forEach((v,i)=>{g+=`<circle cx="${x(i)}" cy="${y(v)}" r="6" fill="#ff6f59" stroke="#fff" stroke-width="2"/><text x="${x(i)+(i===3?-10:10)}" y="${y(v)-12}" text-anchor="${i===3?'end':'start'}" font-size="13.5" font-weight="700" fill="#c4412f" style="paint-order:stroke;stroke:#fff;stroke-width:4px">${nf(Math.round(v))}</text>`});
+s.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${g}</svg>`};const ro2=new ResizeObserver(draw);ro2.observe(s)}
+const SN=[['Precio S/ 500',3999.32,'47,97 %'],['Referencia',1117.13,'22,56 %',1],['RTP +4,27 %',1083.67,'22,25 %'],['Costos +20 %',-965.21,'4,03 %'],['Ingreso −20 %',-1188.63,'0,08 %'],['Cumplimiento adicional',-1323.97,'0,64 %'],['Relay al 100 %',-2017.09,'−8,81 %'],['Pesimista combinado',-3270.97,'−16,97 %'],['Ventas desde 2029',-6995.12,'−40,92 %'],['Sin contrato',-10411.66,'no definida']];
+const mxn=10500,mxp=4200;
+$('tor').innerHTML=SN.map(([l,v,t,r])=>`<div class="r${r?' ref':''}"><span>${l}</span><div class="n">${v<0?`<i style="width:${100*-v/mxn}%"></i>`:''}</div><div class="p">${v>0?`<i style="width:${100*v/mxp}%"></i>`:''}</div><b>VAN ${nf(Math.round(v))} · TIR ${t}</b></div>`).join('');
+const stackC=(id,lid,items,tot)=>{const cs=['#23955a','#4bb07a','#86cca2','#b9e2c8','#dff2e7'];$(id).innerHTML=items.map(([l,v],i)=>`<i style="width:${100*v/tot}%;background:${cs[i]}" title="${esc(l)}"></i>`).join('');$(lid).innerHTML=items.map(([l,v,t],i)=>`<span><i style="background:${cs[i]}"></i>${esc(l)} <b>S/ ${t}</b></span>`).join('')};
+stackC('capex','capexL',[['Controlador y reconexión',2200,'2 200'],['Seguridad y pruebas',1600,'1 600'],['Interfaz e integración',1400,'1 400'],['Documentación y capacitación',600,'600'],['Reserva',200,'200']],6000);
+stackC('opex','opexL',[['Mantenimiento (2 h)',80,'80,00'],['Relay TURN',27.19,'27,19'],['Servidor (USD 6)',21.6,'21,60'],['Monitoreo y respaldo',20,'20,00'],['Reserva',4.28,'4,28']],153.07);
+const OD=[['3.8','Salud',"#4c9f38",[['Tiempo con cuadros nuevos (P2)','100 % → ≥ 95 %'],['Recuperación tras corte (P3)','1/1; 4,98 s → ≥ 19/20']]],['9.1','Infraestructura',"#dd6a2b",[['ΔRTP frente al nativo','+4,27 % → ≤ 0 %'],['Inspección a 720p','35/45 → ≥ 75 % con FPS mínimo'],['Terminales reutilizados','ND → ≥ 80 %']]],['10.2','Inclusión',"#dd1367",[['Sedes con piloto autorizado','0 → 1 con acta'],['Profesionales capacitados','0 → ≥ 4'],['Sedes con evaluación de barreras','ND → 100 %']]],['12.5','Residuos',"#bf8b2e",[['RAEE con comprobante','ND → 100 %']]],['13.2','Clima',"#3f7e44",[['Configuraciones con energía medida','ND → 100 %; ΔE ≤ 0']]]];
+$('ods').innerHTML=OD.map(([n,t,c,l])=>`<div style="background:${c}"><span class="n">ODS ${n}</span><b>${t}</b><ul>${l.map(([a,b])=>`<li>${a}<b>${b}</b></li>`).join('')}</ul></div>`).join('');
+$('reg').innerHTML=[['MTC · D.S. 020-2007-MTC','Software sobre acceso de terceros: confirmar si es valor añadido.'],['OSIPTEL · Res. 214-2024-CD','La calidad regulatoria es del operador; FPS y SSIM no la certifican.'],['Telesalud · D.S. 005-2021-SA y Plan 2026','La IPRESS define modalidad, consentimiento y contingencia.'],['Datos · D.S. 016-2024-JUS','Datos de salud sensibles: cifrado, minimización, sin grabación.'],['Contratación · Ley 32069','Presupuesto y procedimiento; el ingreso aún no está contratado.'],['RAEE · D.S. 009-2019-MINAM','Inventario y entrega a un operador autorizado.']].map(([a,b])=>`<div><b>${a}</b>${b}</div>`).join('');
+$('dict').innerHTML=[['Técnica','Exploratoria (TRL 3)','Campaña confirmatoria y seguridad (G1–G2)','var(--mid)'],['Económica','Condicionada','Contrato y costos reales; recalcular VAN','var(--mid)'],['Normativa','Compatible en laboratorio','Clasificación MTC y autorización IPRESS','var(--ok)'],['Social','Pertinencia potencial','Co-diseño, formación y consentimiento (G3)','var(--ok)'],['Ambiental','Por medir','Medir energía y gestionar RAEE','var(--mid)']].map(([a,b,c,col])=>`<div style="border-color:${col};background:var(--soft)"><b>${a}</b><em style="color:${col}">${b}</em><p>${c}</p></div>`).join('');
+/* dashboard */
+const DB={"ind": [["I01", "Vigilancia", "Registros científicos encontrados", 96, "registros", "96", "IEEE 31 + Scopus 65", "", "Ecuación 1"], ["I02", "Vigilancia", "Registros científicos únicos", 67, "registros", "67", "−28 DOI comunes, −1 duplicado", "", "Ecuación 1"], ["I03", "Vigilancia", "Registros pertinentes tras cribado", 60, "registros", "60", "25 A + 35 B", "", "Sección 2.3"], ["I04", "Vigilancia", "Fuentes clave evaluadas con CRAAP", 12, "fuentes", "12", "3 artículos, 3 patentes, 2 estándares, 4 contexto", "", "Sección 2.3"], ["I05", "Vigilancia", "Solicitudes de patente únicas", 344, "solicitudes", "344", "Lens 301 + WIPO 294 − 251", "", "Ecuación 2"], ["I06", "Vigilancia", "Solicitudes candidatas (precribado)", 81, "solicitudes", "81", "35 insuficientes, 228 no priorizadas", "", "Figura 4"], ["I07", "Vigilancia", "Reivindicaciones cotejadas", 7, "documentos", "7", "Reivindicación 1", "", "Tabla 2"], ["I08", "Vigilancia", "Señales débiles verificadas", 3, "señales", "3", "S1 LEO · S2 L4S · S3 tarea", "", "Sección 2.2"], ["I09", "Prototipo", "Inspección a 720p con V0.4", 77.8, "%", "35/45", "Nativo 0/45", "≥ 75 % con FPS mínimo", "Tabla 5"], ["I10", "Prototipo", "Variación de FPS global (P2)", -17.65, "%", "−17,65 %", "Nativo 24,98 → V0.4 20,58", "", "Tabla 5"], ["I11", "Prototipo", "Variación de RTP recibido (P2)", 4.27, "%", "+4,27 %", "Nativo 7,82 MB → 8,16 MB", "≤ 0 %", "Tabla 5"], ["I12", "Prototipo", "Recuperación tras corte (P3)", 4.98, "s", "4,98 s", "Nativo 12,99 s", "≥ 19/20 cortes", "Tabla 5"], ["I13", "Prototipo", "Nivel de madurez tecnológica", 3, "TRL", "TRL 3", "V0.3 (30 ensayos) y V0.4 (4)", "TRL 4 en G1 (2027)", "Tabla 7"], ["I14", "Viabilidad", "VAN a 3 años (COK 12 %)", 1117.13, "S/", "S/ 1 117,13", "> 0", "", "Ecuación 5"], ["I15", "Viabilidad", "TIR", 22.56, "%", "22,56 %", "COK 12 %", "", "Ecuación 6"], ["I16", "Viabilidad", "Precio de equilibrio mensual", 361.24, "S/", "S/ 361,24", "Supuesto S/ 400 (margen 9,69 %)", "", "Ecuación 7"]], "fun": [["Ciencia", 1, "IEEE Xplore (Q01)", 31], ["Ciencia", 1, "Scopus (Q02)", 65], ["Ciencia", 2, "Encontrados", 96], ["Ciencia", 3, "Únicos", 67], ["Ciencia", 4, "Pertinentes", 60], ["Ciencia", 5, "En VOSviewer", 52], ["Ciencia", 6, "Evaluadas con CRAAP", 12], ["Patentes", 1, "Lens (Q05)", 301], ["Patentes", 1, "WIPO (Q04)", 294], ["Patentes", 2, "Únicas", 344], ["Patentes", 3, "Candidatas", 81], ["Patentes", 4, "Cotejadas", 7]], "years": [["IEEE Xplore", 2024, 11], ["IEEE Xplore", 2025, 7], ["IEEE Xplore", 2026, 13], ["Scopus", 2024, 22], ["Scopus", 2025, 15], ["Scopus", 2026, 28], ["Únicos", 2024, 22], ["Únicos", 2025, 15], ["Únicos", 2026, 30]], "jur": [["EE. UU.", 223], ["PCT (WO)", 67], ["EPO", 38], ["China", 7], ["Australia", 6], ["Canadá", 2], ["Reino Unido", 1]], "app": [["Adeia", 41], ["Qualcomm", 34], ["Synamedia", 22], ["Ericsson", 13], ["Tencent", 12]], "pil": [["P2", "FPS global", "fps", 24.98, 20.58], ["P3", "FPS global", "fps", 19.87, 10.28], ["P2", "FPS en inspección", "fps", 25.16, 19.09], ["P3", "FPS en inspección", "fps", 26.2, 8.76], ["P2", "RTP recibido", "MB", 7.82, 8.16], ["P3", "RTP recibido", "MB", 3.59, 3.67], ["P2", "Intervalos de inspección a 720p", "de 45", 0, 35], ["P3", "Intervalos de inspección a 720p", "de 45", 0, 35], ["P3", "Recuperación tras corte", "s", 12.99, 4.98]], "flu": [[0, "Año 0", 0, -6000, -6000, -6000], [1, "Año 1", 4800, -1836.79, 2963.21, -3354.28], [2, "Año 2", 4800, -1836.79, 2963.21, -992.03], [3, "Año 3", 4800, -1836.79, 2963.21, 1117.13]], "sen": [["Precio S/ 500", 3999.32, 47.97], ["Referencia", 1117.13, 22.56], ["RTP +4,27 %", 1083.67, 22.25], ["Costos +20 %", -965.21, 4.03], ["Ingreso −20 %", -1188.63, 0.08], ["Cumplimiento adicional", -1323.97, 0.64], ["Relay al 100 %", -2017.09, -8.81], ["Pesimista combinado", -3270.97, -16.97], ["Ventas desde 2029", -6995.12, -40.92], ["Sin contrato", -10411.66, null]], "ods": [["3.8", "Salud", "Tiempo con cuadros nuevos (P2)", "100 %", "≥ 95 %"], ["3.8", "Salud", "Recuperación tras corte (P3)", "1/1; 4,98 s", "≥ 19/20 cortes"], ["9.1", "Infraestructura", "ΔRTP frente a nativo", "+4,27 %", "≤ 0 %"], ["9.1", "Infraestructura", "Inspección a 720p", "35/45", "≥ 75 % con FPS mínimo"], ["9.1", "Infraestructura", "Terminales reutilizados", "ND", "≥ 80 %"], ["10.2", "Inclusión", "Sedes con piloto autorizado", "0", "1 sede con acta"], ["10.2", "Inclusión", "Profesionales capacitados", "0", "≥ 4"], ["10.2", "Inclusión", "Sedes con evaluación de barreras", "ND", "100 %"], ["12.5", "Residuos", "RAEE con comprobante", "ND", "100 %"], ["13.2", "Clima", "Configuraciones con energía medida", "ND", "100 %; ΔE ≤ 0"]], "sig": [["Señal débil", "Variabilidad LEO", "Alta", "Vigilar transitorios y recuperación", "Fries et al. (2026)"], ["Tendencia", "Respuesta del codificador", "Alta", "Evaluar FPS y detalle juntos", "Meng et al. (2026)"], ["Hallazgo propio", "Feedback ICE", "Alta", "Confirmar V0.5 en campaña independiente", "Piloto V0.4"], ["Señal débil", "SCReAMv2 / L4S", "Media", "Vigilar interoperabilidad cada mes", "IETF 127 (nov. 2026)"]], "gates": [["Cierre académico", 2026, "Piloto V0.4 y V0.5 en pruebas", "Cumplido"], ["G1 validación integrada", 2027, "Integrar V0.5; P1–P3 con 5 pares; TRL 4", "Pendiente"], ["G2 privacidad, costos, energía", 2028, "Seguridad y datos; entorno representativo", "Pendiente"], ["G3 convenio y formación", 2029, "Piloto autorizado con una IPRESS", "Pendiente"], ["G4 escalar, rediseñar o parar", 2030, "Replicabilidad y mantenimiento", "Pendiente"]]};
+const LOOKER_URL='https://datastudio.google.com/reporting/82234504-ea62-4950-9dd8-45cdcc51ff45',SHEET_URL='https://docs.google.com/spreadsheets/d/1u7JwHhngGYwAeRDmjRZ8G5dFXdmtbPOt5lAOrzANDr8/edit?usp=sharing';
+const nfx=(v,d=2)=>{const s=Math.abs(v).toFixed(d).split('.');s[0]=s[0].replace(/\B(?=(\d{3})+(?!\d))/g,'\u202f');return (v<0?'−':'')+s.join(',')};
+const dimC={Vigilancia:'#6fa3ff',Prototipo:'#ffa45c',Viabilidad:'#5fd49a'};
+let DIM='Todas';
+const rk=()=>{$('dkp').innerHTML=DB.ind.filter(r=>DIM==='Todas'||r[1]===DIM).map(([id,d,n,v,u,tx,ref,meta,src])=>`<div style="--c:${dimC[d]}"><small>${id} · ${d}</small><b>${esc(tx)}</b><span>${esc(n)}</span><em>${esc(ref)}${meta?' · meta '+esc(meta):''}</em><i>Informe final · ${esc(src)}</i></div>`).join('');
+document.querySelectorAll('#dashboard .box[data-dim]').forEach(b=>b.hidden=!(DIM==='Todas'||b.dataset.dim===DIM));
+document.querySelectorAll('#ddim button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d===DIM))};
+document.querySelectorAll('#ddim button').forEach(b=>b.addEventListener('click',()=>{DIM=b.dataset.d;rk()}));rk();
+const fn=f=>{const r=DB.fun.filter(x=>x[0]===f),mx=Math.max(...r.map(x=>x[3])),src=r.filter(x=>x[1]===1),rest=r.filter(x=>x[1]>1);
+$('dfn').innerHTML=`<div class="dsrc">${src.map(x=>`<span><small>${esc(x[2])}</small><b>${x[3]}</b></span>`).join('<i>+</i>')}</div>`+rest.map((x,i)=>`<div class="dfr"><div style="width:${Math.max(34,100*x[3]/mx)}%;background:${f==='Ciencia'?'#6fa3ff':'#3fd0c3'};opacity:${1-i*.13}"><b>${x[3]}</b><span>${esc(x[2])}</span></div></div>`).join('');
+document.querySelectorAll('#dfun button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f))};
+document.querySelectorAll('#dfun button').forEach(b=>b.addEventListener('click',()=>fn(b.dataset.f)));fn('Ciencia');
+const yc=()=>{const s=$('dyb').value,r=DB.years.filter(x=>x[0]===s),mx=30;$('dyc').innerHTML=r.map(x=>`<div><b>${x[2]}</b><i style="height:${100*x[2]/mx}%"></i><span>${x[1]}</span></div>`).join('');$('dyt').textContent=`${s}: ${r.reduce((a,x)=>a+x[2],0)} registros en 2024–2026`};
+$('dyb').addEventListener('change',yc);yc();
+const pb=v=>{const r=v==='jur'?DB.jur:DB.app,mx=Math.max(...r.map(x=>x[1]));$('dpb').innerHTML=bars(r.map(([l,n],i)=>[l,n,n,i?null:'#ff8a75']),mx);document.querySelectorAll('#dpat button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===v))};
+document.querySelectorAll('#dpat button').forEach(b=>b.addEventListener('click',()=>pb(b.dataset.p)));pb('jur');
+const mets=[...new Set(DB.pil.map(x=>x[1]))];$('dpm').innerHTML=mets.map(m=>`<option>${m}</option>`).join('');
+const pd=()=>{const m=$('dpm').value,r=DB.pil.filter(x=>x[1]===m),mx=Math.max(...r.flatMap(x=>[x[3],x[4]]))||1;
+$('dpd').innerHTML=r.map(([p,_,u,n,v])=>`<div class="dduo"><span>${p}</span><div><i class="n" style="width:${100*n/mx}%"></i><em>Nativo ${nfx(n,u==='de 45'?0:2)} ${u}</em></div><div><i class="v" style="width:${100*v/mx}%"></i><em>V0.4 ${nfx(v,u==='de 45'?0:2)} ${u}</em></div></div>`).join('')};
+$('dpm').addEventListener('change',pd);pd();
+$('dgt').innerHTML=DB.gates.map(([g,y,h,e])=>`<div class="${e==='Cumplido'?'ok':''}"><b>${y}</b><strong>${esc(g)}</strong><span>${esc(h)}</span><em>${e}</em></div>`).join('');
+{const r=DB.flu,mn=-6000,mx=1500,H=150,z=H*mx/(mx-mn);$('dfl').innerHTML=r.map(([o,p,ing,c,fnet,acc])=>{const h=Math.abs(acc)/(mx-mn)*H;return `<div><span class="v ${acc<0?'neg':'pos'}">${nfx(acc,0)}</span><div class="col" style="height:${H}px"><i style="${acc<0?`top:${z}px`:`top:${z-h}px`};height:${h}px" class="${acc<0?'neg':'pos'}"></i><hr style="top:${z}px"></div><small>${p}</small></div>`}).join('')}
+{const mx=Math.max(...DB.sen.map(x=>Math.abs(x[1])));$('dsn').innerHTML=DB.sen.map(([l,v,ti])=>`<div class="dsr${l==='Referencia'?' ref':''}"><span>${esc(l)}</span><div class="n">${v<0?`<i style="width:${100*-v/mx}%"></i>`:''}</div><div class="p">${v>0?`<i style="width:${100*v/mx}%"></i>`:''}</div><b>${nfx(v,0)}</b></div>`).join('')}
+$('dods').innerHTML+=[...new Set(DB.ods.map(x=>x[0]))].map(o=>`<option value="${o}">ODS ${o}</option>`).join('');
+const od=()=>{const o=$('dods').value;$('dob').innerHTML=DB.ods.filter(x=>!o||x[0]===o).map(([n,tm,i,lb,mt])=>`<tr><td><b>ODS ${n}</b> ${esc(tm)}</td><td>${esc(i)}</td><td>${esc(lb)}</td><td><b>${esc(mt)}</b></td></tr>`).join('')};
+$('dods').addEventListener('change',od);od();
+const fl=()=>{const p=$('prio').value;$('ds').innerHTML=DB.sig.filter(x=>p==='Todas'||x[2]===p).map(([tp,s,pr,a,f])=>`<tr><td>${esc(tp)}</td><td><b>${esc(s)}</b></td><td><span class="pz-pill ${pr==='Alta'?'hi':'md'}">${pr}</span></td><td>${esc(a)}</td><td>${esc(f)}</td></tr>`).join('')};
+$('prio').addEventListener('change',fl);fl();
+$('dcsv').innerHTML=['01_indicadores','02_embudo','03_registros_por_anio','04_patentes_jurisdiccion','05_patentes_solicitantes','06_piloto_v04','07_flujo_caja','08_sensibilidad','09_ods','10_senales','11_roadmap'].map(f=>`<a href="ev/dashboard/${f}.csv" target="_blank" rel="noopener">${f.slice(3).replace(/_/g,' ')}</a>`).join(' · ');
+if(LOOKER_URL)$('dlook').innerHTML=`<a href="${SHEET_URL}" target="_blank" rel="noopener">Hoja de datos (Google Sheets)</a>`;
+$('dlk').innerHTML=`<a class="lkb" href="${LOOKER_URL}" target="_blank" rel="noopener"><b>Abrir dashboard en Looker Studio ↗</b><span>Mismos 16 indicadores · datos en Google Sheets</span></a>`;
+/* IA */
+$('prompts').innerHTML=PR.map(p=>`<details><summary>${esc(p.id)} · ${esc(p.label)}</summary><div class="row" style="margin-top:8px"><button class="btn s" type="button" data-copy="${esc(p.id)}">Copiar</button><a class="btn s ghost" href="${esc(p.file)}" target="_blank" rel="noopener">Abrir .txt</a></div><pre>${esc(p.text)}</pre></details>`).join('');
+$('prompts').addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const p=PR.find(x=>x.id===b.dataset.copy);try{await navigator.clipboard.writeText(p.text);toast('Prompt '+p.id+' copiado')}catch(_){toast('No se pudo copiar')}});
+$('sessions').innerHTML=M.map((x,i)=>[x,i]).filter(([x])=>x.sec==='ia'&&x.pages).map(([x,i])=>`<div class="card"><img src="${esc(x.pages[0])}" alt="Primera página de ${esc(x.title)}" loading="lazy" data-pages="${i}"><div class="b"><span class="tag">${esc(x.id)}</span><h4>${esc(x.title.replace(/ \(.*\)/,''))}</h4><button class="btn s" type="button" data-pages="${i}">Ver ${x.pages.length} páginas</button></div></div>`).join('')+capsAll.map((x,i)=>[x,i]).filter(([x])=>x.file.includes('cap.webp')).map(([x,i])=>`<div class="card"><img src="${esc(x.file)}" alt="${esc(x.title)}" loading="lazy" data-cap-i="${i}"><div class="b"><span class="tag">${esc(x.id)}</span><h4>Captura: ${esc(x.title)}</h4></div></div>`).join('');
+/* evidencias */
+const SEC={cap:'Capturas',vig:'Vigilar · datos',bib:'Vigilar · VOSviewer',prod:'Productos OVTT',a:'Diseñar y probar',c:'Viabilidad',ia:'Human+AI'};
+const fmt=n=>n>=1048576?(n/1048576).toFixed(1).replace('.',',')+' MB':n>=1024?Math.round(n/1024)+' KB':n+' B';
+const base=p=>p.split('/').pop();
+$('sec').innerHTML+=Object.entries(SEC).map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join('');
+$('ncount').textContent=M.length;
+let dl=null;
+const acc=(x,i)=>{if(x.pages)return `<button class="btn s" type="button" data-pages="${i}">Ver ${x.pages.length} p.</button>`;const fs=x.files||[x.file];return fs.map(f=>`<a class="btn s ghost" href="${esc(f)}" target="_blank" rel="noopener">Abrir${fs.length>1?' '+esc(base(f).replace('Modelo_C1_','').replace('.csv','')):''}</a><button class="btn s dlb" type="button" data-f="${esc(f)}" hidden>Descargar</button>`).join(' ')};
+const render=()=>{const q=$('q').value.trim().toLowerCase(),s=$('sec').value;
+document.querySelector('#dl tbody').innerHTML=M.map((x,i)=>[x,i]).filter(([x])=>(!s||x.sec===s)&&(!q||(x.id+' '+x.title+' '+x.orig).toLowerCase().includes(q))).map(([x,i])=>`<tr><td><span class="tag">${esc(x.id)}</span></td><td>${esc(x.title)}</td><td>${esc(SEC[x.sec])}</td><td class="n">${fmt(x.size)}</td><td><span class="sha" title="${x.sha}">${x.sha.slice(0,12)}…</span> <button class="btn s ghost" type="button" data-sha="${x.sha}" aria-label="Copiar SHA-256">Copiar</button></td><td><div class="row">${acc(x,i)}</div></td></tr>`).join('')||'<tr><td colspan="6">Sin resultados.</td></tr>';
+if(dl)document.querySelectorAll('.dlb').forEach(b=>b.hidden=false)};
+$('q').addEventListener('input',render);$('sec').addEventListener('change',render);render();
+$('dl').addEventListener('click',async e=>{const h=e.target.closest('[data-sha]');if(h){try{await navigator.clipboard.writeText(h.dataset.sha);toast('SHA-256 copiado')}catch(_){toast('No se pudo copiar')}return}
+const b=e.target.closest('.dlb');if(!b||!dl)return;try{const r=await fetch(b.dataset.f);const blob=await r.blob();await dl.save({filename:base(b.dataset.f),data:blob});toast('Descarga iniciada')}catch(err){if(err&&err.code==='declined')return;toast('No se pudo descargar; use Abrir')}});
+if(window.claude&&window.claude.use){window.claude.use('downloads').then(d=>{if(d){dl=d;document.querySelectorAll('.dlb').forEach(b=>b.hidden=false)}}).catch(()=>{})}
+/* stars */
+{let s=7,g='';const r=()=>(s=s*16807%2147483647)/2147483647;for(let i=0;i<90;i++)g+=`<circle cx="${(r()*1440).toFixed(0)}" cy="${(r()*330).toFixed(0)}" r="${(r()*1.4+.3).toFixed(2)}" opacity="${(r()*.6+.2).toFixed(2)}"/>`;$('stars').innerHTML=g}
+}
+</script>
+</body>
+</html>

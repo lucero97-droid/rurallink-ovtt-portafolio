@@ -1,0 +1,333 @@
+id,categoria,anio_exportado,campo,termino
+RL-AC-002,B,2024,Scopus author,data fusion
+RL-AC-002,B,2024,Scopus author,facial expressions
+RL-AC-002,B,2024,Scopus author,machine learning
+RL-AC-002,B,2024,Scopus author,qoe
+RL-AC-002,B,2024,Scopus author,speech
+RL-AC-002,B,2024,Scopus author,webrtc
+RL-AC-003,A,2025,Scopus author,congestion control
+RL-AC-003,A,2025,Scopus author,real-time communication
+RL-AC-003,A,2025,Scopus author,testing framework
+RL-AC-003,A,2025,Scopus author,webrtc
+RL-AC-004,B,2025,Scopus author,adaptive streaming
+RL-AC-004,B,2025,Scopus author,multi-view deep learning
+RL-AC-004,B,2025,Scopus author,point cloud quality
+RL-AC-004,B,2025,Scopus author,qoe
+RL-AC-004,B,2025,Scopus author,webrtc
+RL-AC-005,A,2025,Scopus author,gcc
+RL-AC-005,A,2025,Scopus author,mos
+RL-AC-005,A,2025,Scopus author,qoe
+RL-AC-005,A,2025,Scopus author,sfu
+RL-AC-005,A,2025,Scopus author,webrtc
+RL-AC-006,B,2024,Scopus author,frame rate stability
+RL-AC-006,B,2024,Scopus author,latency management
+RL-AC-006,B,2024,Scopus author,performance optimization
+RL-AC-006,B,2024,Scopus author,video conferencing
+RL-AC-006,B,2024,Scopus author,web applications
+RL-AC-006,B,2024,Scopus author,webrtc
+RL-AC-007,A,2024,Scopus author,5g
+RL-AC-007,A,2024,Scopus author,data transmission
+RL-AC-007,A,2024,Scopus author,deep reinforcement learning
+RL-AC-007,A,2024,Scopus author,network simulator
+RL-AC-007,A,2024,Scopus author,real-time communication
+RL-AC-007,A,2024,Scopus author,webrtc
+RL-AC-008,A,2026,Scopus author,congestion control
+RL-AC-008,A,2026,Scopus author,low-latency video communication
+RL-AC-008,A,2026,Scopus author,real-time video
+RL-AC-008,A,2026,Scopus author,tight feedback loop
+RL-AC-008,A,2026,Scopus author,transport protocols
+RL-AC-008,A,2026,Scopus author,video rate control
+RL-AC-009,B,2024,Scopus author,congestion control
+RL-AC-009,B,2024,Scopus author,quic
+RL-AC-009,B,2024,Scopus author,real-time
+RL-AC-009,B,2024,Scopus author,rtp
+RL-AC-009,B,2024,Scopus author,webrtc
+RL-AC-009,B,2024,Scopus author,webtransport
+RL-AC-011,A,2026,Scopus author,satellite network
+RL-AC-011,A,2026,Scopus author,starlink
+RL-AC-011,A,2026,Scopus author,video conferencing
+RL-AC-011,A,2026,Scopus author,webrtc
+RL-AC-012,A,2024,Scopus author,explainable ai
+RL-AC-012,A,2024,Scopus author,machine learning
+RL-AC-012,A,2024,Scopus author,mos
+RL-AC-012,A,2024,Scopus author,qoe
+RL-AC-012,A,2024,Scopus author,webrtc
+RL-AC-012,A,2024,Scopus author,wi-fi
+RL-AC-013,B,2025,Scopus author,access networks
+RL-AC-013,B,2025,Scopus author,encrypted traffic
+RL-AC-013,B,2025,Scopus author,qoe
+RL-AC-013,B,2025,Scopus author,video conferencing
+RL-AC-014,A,2025,Scopus author,psnr
+RL-AC-014,A,2025,Scopus author,qoe
+RL-AC-014,A,2025,Scopus author,ssim
+RL-AC-014,A,2025,Scopus author,video streaming
+RL-AC-016,B,2025,Scopus author,adaptive bitrate streaming
+RL-AC-016,B,2025,Scopus author,low-bandwidth network optimization
+RL-AC-016,B,2025,Scopus author,packet loss resilience
+RL-AC-016,B,2025,Scopus author,propagation fault modeling
+RL-AC-016,B,2025,Scopus author,qoe
+RL-AC-016,B,2025,Scopus author,real-time streaming protocols
+RL-AC-017,A,2026,Scopus author,bandwidth recovery
+RL-AC-017,A,2026,Scopus author,congestion control
+RL-AC-017,A,2026,Scopus author,real-time communication
+RL-AC-018,A,2026,Scopus author,ai agent
+RL-AC-018,A,2026,Scopus author,l4s
+RL-AC-018,A,2026,Scopus author,qoe
+RL-AC-018,A,2026,Scopus author,real-time video streaming
+RL-AC-019,A,2025,Scopus author,in-band telemetry
+RL-AC-019,A,2025,Scopus author,network measurement
+RL-AC-019,A,2025,Scopus author,qoe
+RL-AC-019,A,2025,Scopus author,webrtc
+RL-AC-021,B,2026,Scopus author,qoe
+RL-AC-021,B,2026,Scopus author,super-resolution
+RL-AC-021,B,2026,Scopus author,tensorflow.js
+RL-AC-021,B,2026,Scopus author,webgpu
+RL-AC-021,B,2026,Scopus author,webrtc
+RL-AC-022,A,2024,Scopus author,5g
+RL-AC-022,A,2024,Scopus author,adaptive bitrate streaming
+RL-AC-022,A,2024,Scopus author,congestion control
+RL-AC-022,A,2024,Scopus author,deep reinforcement learning
+RL-AC-022,A,2024,Scopus author,organic computing
+RL-AC-022,A,2024,Scopus author,real-time communication
+RL-AC-022,A,2024,Scopus author,remote-controlled device
+RL-AC-022,A,2024,Scopus author,webrtc
+RL-AC-023,B,2024,Scopus author,cloud computing
+RL-AC-023,B,2024,Scopus author,congestion control
+RL-AC-023,B,2024,Scopus author,l4s
+RL-AC-023,B,2024,Scopus author,mixed reality
+RL-AC-023,B,2024,Scopus author,real-time communication
+RL-AC-024,A,2026,Scopus author,adaptive bitrate
+RL-AC-024,A,2026,Scopus author,congestion control
+RL-AC-024,A,2026,Scopus author,fec/rtx
+RL-AC-024,A,2026,Scopus author,jitter buffer
+RL-AC-024,A,2026,Scopus author,qoe
+RL-AC-024,A,2026,Scopus author,rural connectivity
+RL-AC-024,A,2026,Scopus author,video conferencing
+RL-AC-024,A,2026,Scopus author,webrtc
+RL-AC-025,A,2024,Scopus author,deep learning
+RL-AC-025,A,2024,Scopus author,qoe
+RL-AC-025,A,2024,Scopus author,vqa
+RL-AC-025,A,2024,Scopus author,webrtc
+RL-AC-027,B,2024,Scopus author,leo satellite networks
+RL-AC-027,B,2024,Scopus author,loss recovery
+RL-AC-027,B,2024,Scopus author,web application
+RL-AC-028,B,2026,Scopus author,benchmark
+RL-AC-028,B,2026,Scopus author,qoe
+RL-AC-028,B,2026,Scopus author,super-resolution
+RL-AC-028,B,2026,Scopus author,webgl
+RL-AC-028,B,2026,Scopus author,webgpu
+RL-AC-028,B,2026,Scopus author,webrtc
+RL-AC-029,B,2026,Scopus author,adaptive bitrate
+RL-AC-029,B,2026,Scopus author,low-latency live streaming
+RL-AC-029,B,2026,Scopus author,webrtc
+RL-AC-033,B,2026,Scopus author,cloud gaming
+RL-AC-033,B,2026,Scopus author,webrtc
+RL-AC-035,A,2024,Scopus author,4g and 5g measurements
+RL-AC-035,A,2024,Scopus author,qoe
+RL-AC-035,A,2024,Scopus author,real-time uplink video streaming
+RL-AC-036,B,2025,Scopus author,av drift
+RL-AC-036,B,2025,Scopus author,cpu usage
+RL-AC-036,B,2025,Scopus author,http-flv
+RL-AC-036,B,2025,Scopus author,live streaming
+RL-AC-036,B,2025,Scopus author,qoe
+RL-AC-036,B,2025,Scopus author,user engagement
+RL-AC-036,B,2025,Scopus author,webrtc
+RL-AC-037,B,2026,Scopus author,congestion control
+RL-AC-037,B,2026,Scopus author,frame-level control
+RL-AC-037,B,2026,Scopus author,large-scale deployment
+RL-AC-037,B,2026,Scopus author,low-latency live streaming
+RL-AC-038,B,2026,Scopus author,adaptive video streaming
+RL-AC-038,B,2026,Scopus author,co-simulation
+RL-AC-038,B,2026,Scopus author,deep reinforcement learning
+RL-AC-038,B,2026,Scopus author,unmanned aerial vehicles
+RL-AC-039,B,2024,Scopus author,5g
+RL-AC-039,B,2024,Scopus author,atsss
+RL-AC-039,B,2024,Scopus author,heterogeneous wireless access
+RL-AC-039,B,2024,Scopus author,mp-dccp
+RL-AC-039,B,2024,Scopus author,multi-path transport layer tunneling
+RL-AC-039,B,2024,Scopus author,packet scheduling
+RL-AC-039,B,2024,Scopus author,transport layer
+RL-AC-039,B,2024,Scopus author,unreliable traffic
+RL-AC-040,B,2025,Scopus author,ecn
+RL-AC-040,B,2025,Scopus author,gcc
+RL-AC-040,B,2025,Scopus author,l4s
+RL-AC-040,B,2025,Scopus author,rtcp
+RL-AC-040,B,2025,Scopus author,rtp
+RL-AC-040,B,2025,Scopus author,webrtc
+RL-AC-041,A,2026,Scopus author,http/3
+RL-AC-041,A,2026,Scopus author,machine learning
+RL-AC-041,A,2026,Scopus author,qoe
+RL-AC-041,A,2026,Scopus author,quic
+RL-AC-041,A,2026,Scopus author,real-time communication
+RL-AC-041,A,2026,Scopus author,shapley additive explanation (shap)
+RL-AC-041,A,2026,Scopus author,transport protocols
+RL-AC-041,A,2026,Scopus author,webrtc
+RL-AC-042,B,2026,Scopus author,adaptive video streaming
+RL-AC-042,B,2026,Scopus author,congestion control
+RL-AC-042,B,2026,Scopus author,ecn
+RL-AC-042,B,2026,Scopus author,l4s
+RL-AC-042,B,2026,Scopus author,real-time communication
+RL-AC-042,B,2026,Scopus author,rfc 8888
+RL-AC-042,B,2026,Scopus author,webrtc
+RL-AC-043,B,2026,Scopus author,adaptive bitrate
+RL-AC-043,B,2026,Scopus author,live video streaming
+RL-AC-043,B,2026,Scopus author,qoe
+RL-AC-044,B,2025,Scopus author,cloud gaming
+RL-AC-044,B,2025,Scopus author,qoe
+RL-AC-044,B,2025,Scopus author,qos
+RL-AC-044,B,2025,Scopus author,webrtc
+RL-AC-045,B,2026,Scopus author,chunked transfer encoding
+RL-AC-045,B,2026,Scopus author,cmaf
+RL-AC-045,B,2026,Scopus author,cte
+RL-AC-045,B,2026,Scopus author,dash
+RL-AC-045,B,2026,Scopus author,hesp
+RL-AC-045,B,2026,Scopus author,hls
+RL-AC-045,B,2026,Scopus author,http adaptive streaming
+RL-AC-045,B,2026,Scopus author,ll-dash
+RL-AC-045,B,2026,Scopus author,ll-hls
+RL-AC-045,B,2026,Scopus author,lll
+RL-AC-045,B,2026,Scopus author,low latency
+RL-AC-045,B,2026,Scopus author,moq
+RL-AC-045,B,2026,Scopus author,ott
+RL-AC-045,B,2026,Scopus author,p2p
+RL-AC-045,B,2026,Scopus author,qoe
+RL-AC-045,B,2026,Scopus author,webrtc
+RL-AC-046,A,2025,IEEE mixed,bandwidth
+RL-AC-046,A,2025,IEEE mixed,bit rate
+RL-AC-046,A,2025,IEEE mixed,estimation
+RL-AC-046,A,2025,IEEE mixed,internet
+RL-AC-046,A,2025,IEEE mixed,video on demand
+RL-AC-046,A,2025,IEEE mixed,web sites
+RL-AC-046,A,2025,IEEE mixed,webrtc
+RL-AC-047,A,2024,Scopus author,cellular network
+RL-AC-047,A,2024,Scopus author,gcc
+RL-AC-047,A,2024,Scopus author,real-time video
+RL-AC-047,A,2024,Scopus author,webrtc
+RL-AC-048,B,2026,Scopus author,data channels
+RL-AC-048,B,2026,Scopus author,multiplexing
+RL-AC-048,B,2026,Scopus author,quic
+RL-AC-048,B,2026,Scopus author,rtp
+RL-AC-048,B,2026,Scopus author,webrtc
+RL-AC-049,B,2024,Scopus author,5g
+RL-AC-049,B,2024,Scopus author,mobile network
+RL-AC-049,B,2024,Scopus author,multipath redundant communication
+RL-AC-049,B,2024,Scopus author,udp streaming
+RL-AC-049,B,2024,Scopus author,vehicular communication
+RL-AC-050,A,2026,Scopus author,machine learning
+RL-AC-050,A,2026,Scopus author,qoe
+RL-AC-050,A,2026,Scopus author,vqa
+RL-AC-050,A,2026,Scopus author,webrtc
+RL-AC-051,A,2025,Scopus author,congestion control
+RL-AC-051,A,2025,Scopus author,lstm
+RL-AC-051,A,2025,Scopus author,reinforcement learning
+RL-AC-051,A,2025,Scopus author,webrtc
+RL-AC-052,B,2025,Scopus author,5g
+RL-AC-052,B,2025,Scopus author,mobile network
+RL-AC-052,B,2025,Scopus author,multipath redundant communication
+RL-AC-052,B,2025,Scopus author,udp streaming
+RL-AC-052,B,2025,Scopus author,vehicular communication
+RL-AC-053,B,2024,Scopus author,fec
+RL-AC-053,B,2024,Scopus author,in-network content replacement
+RL-AC-053,B,2024,Scopus author,programmable switches
+RL-AC-053,B,2024,Scopus author,real-time communication
+RL-AC-054,A,2024,Scopus author,cellular network
+RL-AC-054,A,2024,Scopus author,measurement
+RL-AC-054,A,2024,Scopus author,video conferencing
+RL-AC-056,A,2024,Scopus author,facial expressions
+RL-AC-056,A,2024,Scopus author,network impairments
+RL-AC-056,A,2024,Scopus author,qoe
+RL-AC-056,A,2024,Scopus author,speech
+RL-AC-056,A,2024,Scopus author,webrtc
+RL-AC-056,A,2024,Scopus author,webrtc-internals
+RL-AC-057,A,2026,Scopus author,adaptive bitrate
+RL-AC-057,A,2026,Scopus author,application-layer reward
+RL-AC-057,A,2026,Scopus author,interactive video streaming
+RL-AC-057,A,2026,Scopus author,loose coupling
+RL-AC-057,A,2026,Scopus author,multi-head network
+RL-AC-058,A,2026,Scopus author,adaptive bitrate
+RL-AC-058,A,2026,Scopus author,deep reinforcement learning
+RL-AC-058,A,2026,Scopus author,qoe
+RL-AC-058,A,2026,Scopus author,sfu
+RL-AC-058,A,2026,Scopus author,soft actor-critic
+RL-AC-058,A,2026,Scopus author,video conferencing
+RL-AC-058,A,2026,Scopus author,webrtc
+RL-AC-059,B,2025,Scopus author,load testing
+RL-AC-059,B,2025,Scopus author,qoe
+RL-AC-059,B,2025,Scopus author,real-time communication
+RL-AC-059,B,2025,Scopus author,stress testing
+RL-AC-059,B,2025,Scopus author,webrtc
+RL-AC-060,B,2026,Scopus author,5g
+RL-AC-060,B,2026,Scopus author,ai/ml
+RL-AC-060,B,2026,Scopus author,autonomous vehicles
+RL-AC-060,B,2026,Scopus author,latency
+RL-AC-060,B,2026,Scopus author,measurement
+RL-AC-060,B,2026,Scopus author,performance
+RL-AC-060,B,2026,Scopus author,phy/mac layers
+RL-AC-060,B,2026,Scopus author,qoe
+RL-AC-060,B,2026,Scopus author,teleoperation
+RL-AC-061,B,2025,Scopus author,l4s
+RL-AC-061,B,2025,Scopus author,virtual conferencing
+RL-AC-061,B,2025,Scopus author,virtual reality
+RL-AC-061,B,2025,Scopus author,volumetric video
+RL-AC-061,B,2025,Scopus author,webrtc
+RL-AC-062,A,2024,IEEE mixed,bandwidth
+RL-AC-062,A,2024,IEEE mixed,bit rate
+RL-AC-062,A,2024,IEEE mixed,degradation
+RL-AC-062,A,2024,IEEE mixed,estimation
+RL-AC-062,A,2024,IEEE mixed,fluctuations
+RL-AC-062,A,2024,IEEE mixed,real-time systems
+RL-AC-062,A,2024,IEEE mixed,streaming media
+RL-AC-063,B,2024,Scopus author,qoe
+RL-AC-063,B,2024,Scopus author,qos
+RL-AC-063,B,2024,Scopus author,telerobotics
+RL-AC-063,B,2024,Scopus author,video streaming
+RL-AC-064,B,2024,Scopus author,qoe
+RL-AC-064,B,2024,Scopus author,real-time communication
+RL-AC-064,B,2024,Scopus author,webrtc
+RL-AC-065,A,2026,IEEE mixed,broadcasting
+RL-AC-065,A,2026,IEEE mixed,circuits
+RL-AC-065,A,2026,IEEE mixed,communication systems
+RL-AC-065,A,2026,IEEE mixed,computer networks
+RL-AC-065,A,2026,IEEE mixed,congestion control
+RL-AC-065,A,2026,IEEE mixed,feedback
+RL-AC-065,A,2026,IEEE mixed,feeds
+RL-AC-065,A,2026,IEEE mixed,internet
+RL-AC-065,A,2026,IEEE mixed,networking
+RL-AC-065,A,2026,IEEE mixed,qoe
+RL-AC-065,A,2026,IEEE mixed,rate adaptation
+RL-AC-065,A,2026,IEEE mixed,real-time communication
+RL-AC-065,A,2026,IEEE mixed,reinforcement learning
+RL-AC-065,A,2026,IEEE mixed,videos
+RL-AC-065,A,2026,IEEE mixed,webrtc
+RL-AC-066,B,2026,IEEE mixed,5g
+RL-AC-066,B,2026,IEEE mixed,autonomous ferry
+RL-AC-066,B,2026,IEEE mixed,cellular network
+RL-AC-066,B,2026,IEEE mixed,dataset
+RL-AC-066,B,2026,IEEE mixed,joining processes
+RL-AC-066,B,2026,IEEE mixed,leo satellite networks
+RL-AC-066,B,2026,IEEE mixed,maritime
+RL-AC-066,B,2026,IEEE mixed,measurement
+RL-AC-066,B,2026,IEEE mixed,qoe
+RL-AC-066,B,2026,IEEE mixed,qos
+RL-AC-066,B,2026,IEEE mixed,real-time systems
+RL-AC-066,B,2026,IEEE mixed,remote control
+RL-AC-066,B,2026,IEEE mixed,satellite constellations
+RL-AC-066,B,2026,IEEE mixed,streams
+RL-AC-066,B,2026,IEEE mixed,timing
+RL-AC-066,B,2026,IEEE mixed,twamp
+RL-AC-066,B,2026,IEEE mixed,videos
+RL-AC-066,B,2026,IEEE mixed,webrtc
+RL-AC-067,B,2026,IEEE mixed,5g
+RL-AC-067,B,2026,IEEE mixed,bandwidth
+RL-AC-067,B,2026,IEEE mixed,cross-layer protocol
+RL-AC-067,B,2026,IEEE mixed,delays
+RL-AC-067,B,2026,IEEE mixed,mobile networks
+RL-AC-067,B,2026,IEEE mixed,open-ran
+RL-AC-067,B,2026,IEEE mixed,printing
+RL-AC-067,B,2026,IEEE mixed,radio access networks
+RL-AC-067,B,2026,IEEE mixed,real-time communication
+RL-AC-067,B,2026,IEEE mixed,regional area networks
+RL-AC-067,B,2026,IEEE mixed,scheduling
+RL-AC-067,B,2026,IEEE mixed,timing
+RL-AC-067,B,2026,IEEE mixed,videos
+RL-AC-067,B,2026,IEEE mixed,webrtc

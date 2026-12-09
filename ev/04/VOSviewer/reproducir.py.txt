@@ -1,0 +1,36 @@
+import csv, sys, re, unicodedata, itertools, collections, pathlib, json
+base=pathlib.Path(sys.argv[1] if len(sys.argv)>1 else '..'); out=pathlib.Path(__file__).parent
+read=lambda p:list(csv.DictReader(p.open(encoding='utf-8-sig',newline='')))
+a=read(base/'RL-CORPUS-001_IEEE_SCOPUS_2024-2026.csv'); b={r['corpus_id']:r['categoria'] for r in read(base/'RL-CRIBADO-001_67_registros.csv')}
+assert len(a)==len(b)==67 and {r['corpus_id'] for r in a}==set(b)
+# Only unambiguous spelling, acronym and morphology variants; distinct concepts stay distinct.
+alias={ 'quality of experience':'qoe','quality of experience (qoe)':'qoe','additional key words and phrasesquality of experience':'qoe','web real-time communication':'webrtc','real-time communications':'real-time communication','real time video streaming':'real-time video streaming','real-time':'real-time','video calling':'video conferencing','google congestion control':'gcc','mean opinion score':'mos','selective forwarding unit':'sfu','video quality assessment':'vqa','bitrate adaptation':'adaptive bitrate','rate adaptation':'rate adaptation','5g networks':'5g','5g mobile communication':'5g','cellular networks':'cellular network','low earth orbit satellites':'leo satellite networks','leo':'leo satellite networks','forward error correction':'fec'}
+def norm(s):
+ s=unicodedata.normalize('NFKC',s).casefold().strip().strip('.'); s=re.sub(r'\s+',' ',s);return alias.get(s,s)
+def write(name,header,rows,sep='\t'):
+ with (out/name).open('w',encoding='utf-8',newline='') as f:
+  w=csv.writer(f,delimiter=sep,lineterminator='\n');
+  if header:w.writerow(header)
+  w.writerows(rows)
+records=[]; variants=collections.Counter()
+for r in a:
+ if b[r['corpus_id']]=='C':continue
+ source='Scopus author' if r['scopus_Author Keywords'].strip() else ('IEEE mixed' if r['ieee_keywords'].strip() else 'Missing')
+ raw=r['scopus_Author Keywords'] if source=='Scopus author' else r['ieee_keywords'] if source=='IEEE mixed' else ''
+ terms=set()
+ for term in raw.split(';'):
+  if term.strip():
+   n=norm(term);terms.add(n);variants[(source,term.strip(),n)]+=1
+ records.append((r['corpus_id'],b[r['corpus_id']],r['year'],source,terms))
+write('incidencia.csv',['id','categoria','anio_exportado','campo','termino'],[(i,c,y,s,t) for i,c,y,s,ts in records for t in sorted(ts)],',')
+write('cobertura.csv',['id','categoria','anio_exportado','campo','n_terminos'],[(i,c,y,s,len(ts)) for i,c,y,s,ts in records],',')
+write('normalizacion.csv',['campo','variante_original','termino_normalizado','frecuencia_variante'],[(s,t,n,v) for (s,t,n),v in sorted(variants.items())],',')
+def calc(name,rows):
+ freq=collections.Counter(t for *_,ts in rows for t in ts); links=collections.Counter(pair for *_,ts in rows for pair in itertools.combinations(sorted(ts),2)); print(name,'n',len(rows),'unique',len(freq),'top',freq.most_common(16)); print('pairs',links.most_common(12));
+ for th in (2,3):
+  terms=sorted(t for t,v in freq.items() if v>=th); ids={t:i+1 for i,t in enumerate(terms)}; edge=[(ids[x],ids[y],v) for (x,y),v in sorted(links.items()) if x in ids and y in ids]; print('threshold',th,'nodes',len(terms),'edges',len(edge),'tls',sum(v for _,_,v in edge),'documents with selected terms',sum(bool(ts&set(terms)) for *_,ts in rows));
+  if th==2:
+   write(name+'_mapa.txt',['id','label','weight<Occurrences>'],[(ids[t],t,freq[t]) for t in terms]);write(name+'_red.txt',None,edge);write(name+'_frecuencias.csv',['termino','documentos'],sorted(freq.items(),key=lambda x:(-x[1],x[0])),',');
+ return freq,links
+print('coverage',collections.Counter(r[3] for r in records)); print('missing',[(i,c) for i,c,y,s,ts in records if not ts]);print('coverage categories',collections.Counter((c,s) for i,c,y,s,ts in records));
+f,l=calc('principal',[r for r in records if r[3]=='Scopus author']);g,m=calc('sensibilidad',[r for r in records if r[4]]);

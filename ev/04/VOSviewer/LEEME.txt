@@ -1,0 +1,9 @@
+RL-BIB-001 | RuralLink | 06/12/2026
+Datos de entrada: RL-CORPUS-001_IEEE_SCOPUS_2024-2026.csv y RL-CRIBADO-001_67_registros.csv.
+Ejecutar: python reproducir.py RUTA_CARPETA_CON_AMBOS_CSV
+Se incluyen categorías A/B, se excluye C solo del análisis. Mapa principal: 52 documentos con palabras clave de autor Scopus; sensibilidad: 57 documentos, cinco con palabras clave IEEE de tipo mixto. Tres sin palabras clave no se imputan.
+Normalización conservadora documentada en normalizacion.csv. Conteo completo por documento, coocurrencia no dirigida por pares de términos distintos. Umbral 2 documentos; los archivos de mapa no contienen coordenadas ni clústeres: deben calcularse en VOSviewer. El script también imprime prueba con umbral 3.
+principal_mapa.txt y principal_red.txt: archivos TSV compatibles con estructura de VOSviewer (id, label, weight<Occurrences>; pares id1 id2 fuerza sin encabezado). No se ha ejecutado VOSviewer ni verificado importación en su interfaz.
+Archivos de sensibilidad solo para contraste.
+Método docente: 3.2 pp. 6–7 y 9 PDF; 3.1 p.13. Formato técnico: https://app.vosviewer.com/docs/file-types/map-and-network-file-type/
+Bitácora RL-IA-006: ChatGPT y Python, instrucción del usuario «continua» tras el análisis RAW. Procesamiento de palabras clave, normalización, frecuencias y enlaces; revisión humana y visualización pendientes.

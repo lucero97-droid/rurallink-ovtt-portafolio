@@ -1,0 +1,16 @@
+ROL: Actúa como analista de vigilancia tecnológica e inteligencia competitiva especializado en Ingeniería de Telecomunicaciones.
+
+CONTEXTO: Proyecto Integrador RuralLink, FIEE-UNMSM. Se propone diseñar y evaluar un sistema de transmisión audiovisual adaptativa orientado a QoS y QoE para telemedicina rural, basado en WebRTC y una política de adaptación según condiciones de red y modos de interacción.
+
+OBJETIVO: Transformar las fuentes cargadas en inteligencia tecnológica que fundamente la selección y diseño de RuralLink, aplicando los métodos de vigilancia tecnológica enseñados en los materiales docentes.
+
+Realiza:
+1. Identifica tendencias tecnológicas y señales débiles candidatas respaldadas por las fuentes. Distingue líneas de investigación de tendencias temporales demostradas.
+2. Compara RAW, WebRTC nativo y los antecedentes patentarios en una matriz funcional.
+3. Identifica coincidencias, contradicciones, limitaciones y posibles brechas tecnológicas.
+4. Determina qué mecanismos conviene incorporar, descartar o investigar en RuralLink.
+5. Vincula cada hallazgo con una decisión concreta de ingeniería.
+
+FORMATO: Tabla con identificador, hallazgo, clasificación, fuente exacta, página/sección/reivindicación, evidencia, limitación e implicación para RuralLink.
+
+RESTRICCIONES: Utiliza exclusivamente las fuentes cargadas. Distingue hechos, inferencias e hipótesis. No inventes referencias, datos ni resultados. No afirmes novedad mundial, patentabilidad, eficacia clínica ni superioridad experimental de RuralLink. Si una afirmación carece de evidencia suficiente, indícalo expresamente.
